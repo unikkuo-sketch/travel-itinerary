@@ -8,7 +8,7 @@
  */
 import assert from 'node:assert/strict';
 import { execSync, spawn } from 'node:child_process';
-import { readFileSync } from 'node:fs';
+import { existsSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { sortTrips, tripIsPast } from '../js/hub-cards.js';
 import { tripUrl } from '../js/load-trip.js';
@@ -291,8 +291,27 @@ function sleep(ms) {
   return new Promise((r) => setTimeout(r, ms));
 }
 
+function resolveChromePath() {
+  if (process.env.CHROME_PATH && existsSync(process.env.CHROME_PATH)) {
+    return process.env.CHROME_PATH;
+  }
+  if (process.platform === 'win32') {
+    const candidates = [
+      join(process.env.PROGRAMFILES || 'C:\\Program Files', 'Google', 'Chrome', 'Application', 'chrome.exe'),
+      join(process.env['PROGRAMFILES(X86)'] || 'C:\\Program Files (x86)', 'Google', 'Chrome', 'Application', 'chrome.exe'),
+      join(process.env.LOCALAPPDATA || '', 'Google', 'Chrome', 'Application', 'chrome.exe'),
+    ];
+    const hit = candidates.find((p) => p && existsSync(p));
+    if (hit) return hit;
+  }
+  if (existsSync('/usr/bin/google-chrome')) return '/usr/bin/google-chrome';
+  if (existsSync('/usr/bin/chromium')) return '/usr/bin/chromium';
+  throw new Error('Chrome not found; set CHROME_PATH or install Google Chrome');
+}
+
 async function withChrome(run) {
-  const chrome = spawn('/usr/bin/google-chrome', [
+  const chromeBin = resolveChromePath();
+  const chrome = spawn(chromeBin, [
     '--headless=new',
     '--disable-gpu',
     '--no-sandbox',

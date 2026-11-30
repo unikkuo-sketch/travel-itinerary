@@ -17,10 +17,13 @@ js/load-trip.js         fetch trips/{id}/itinerary.json；path／query trip id
 js/seo.js               title／OG／canonical 同步
 js/render.js            渲染 hero、票券、每日、預算等
 js/map.js               行程路線圖（分日配色、編號標記、圖例）
+js/basemap.js           Hub／行程共用底圖（OpenFreeMap Positron；勿回 CARTO light_all）
 js/nav.js               動態導覽（依 days 長度）
 scripts/gen-seo.mjs     sitemap + llms.txt / llms-full.txt（讀 js/site.js SITE_ORIGIN）
 scripts/prerender-trips.mjs  build 後寫 dist/trips/{id}/*.html
 scripts/check.mjs       路徑／縣市解析的單一 assert 檢查
+scripts/check-nav.mjs   靜態導航／hydration 斷言（先 `npm run build`＋`npm run preview`，再 `npm run check:nav`；Chrome 路徑可用 `CHROME_PATH`）
+scripts/check-affiliate-links.mjs  住宿 CJ 深層連結形狀（`npm run check:affiliate`）
 trips/manifest.json     行程索引（Hub 卡片）
 trips/{id}/itinerary.json   單趟行程資料（source of truth）
 trips/{id}/photos/          選填，行程封面／每日代表照／風土・飲食章節照
@@ -52,6 +55,8 @@ ATTRIBUTIONS.md         照片素材授權紀錄（新增圖片必須補列）
 - GA4：gtag `G-S3N7T50JZN` 緊接各頁 `<head>` 後方，每頁一組（含 `public/404.html`）；預渲染沿用頁殼、勿再插一次
 - 預算：`budget.partySize`（換算用、不顯示）+ `budget.fx`（台銀即期賣出月平均）+ `categories`／`total.amount` 一律每人 `NT$` 字串
 - 地圖點：`map.locations[]` 需 `name`、`number`、`day`、`coords`；標記與路線依 day 上色；不綁 timeline 編號
+- 底圖：`js/basemap.js` 的 OpenFreeMap Positron（Leaflet + MapLibre）；Hub 與行程路線圖共用。勿回 CARTO `light_all`（會畫 API KEY REQUIRED）
+- 住宿訂房連結：`hotelUrl` 選填；有才顯示按鈕。CJ 深層連結：`www.kqzyfj.com/click-101911030-17293139?url=` + `encodeURIComponent` 乾淨 Booking 繁中住宿頁（`.zh-tw.html`、無查詢參數）。禁止 Agoda 與舊聯盟參數。無 Booking 頁則不放連結。細節見 `docs/add-trip.md`、`docs/decisions/2026-11-12-booking-cj-affiliate.md`
 - 行程總覽 `overview[].transport`：已訂班次寫 `車次 · HH:MM`；當日多段用全形 `／` 分隔（渲染成多行 tag）
 - 風土：`stories[]` → `/trips/{id}/stories.html`（`theme`=`place`｜`history`｜`culture`）；滿版章節＋下緣疊文；空陣列顯示空狀態
 - 飲食：`foods[]` → `/trips/{id}/food.html`（`theme`=`food`｜`sake`）；呈現同構風土；空陣列顯示空狀態
@@ -79,6 +84,8 @@ npm run build
 npm run preview
 npm run gen-seo
 npm run check
+npm run check:nav
+npm run check:affiliate
 ```
 
 ## 部署
@@ -91,6 +98,6 @@ npm run check
 
 - Static frontend only (Vite + vanilla JS). No backend, database, env vars, or secrets required (no `.env`; see `.env.example`).
 - Package manager is npm (`package-lock.json`). Commands are in `package.json` / README.
-- Verification: `npm run check` then `npm run dev` (or `npm run build`) plus manual browser check.
+- Verification: `npm run check`；改導航再 `npm run check:nav`；改住宿連結再 `npm run check:affiliate`；然後 `npm run dev`（或 `npm run build`）加手動瀏覽。
 - Dev server serves at `http://localhost:5173/` — root base; do not use `/travel-itinerary/`.
 - `trips/*.json` and photos are served in dev/build by the `tripsStatic` vite plugin in `vite.config.js` (not by importing them), so trip data loads via `fetch` at `/trips/...` paths. Dev also serves trip/stories/food shells for `/trips/{id}/` paths; production HTML is written by `scripts/prerender-trips.mjs` after Vite build.

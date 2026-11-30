@@ -14,6 +14,7 @@
 ```powershell
 npm install
 npm run check
+npm run check:affiliate
 npm run dev
 ```
 

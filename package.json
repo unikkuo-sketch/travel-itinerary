@@ -10,7 +10,8 @@
     "preview": "vite preview",
     "gen-seo": "node scripts/gen-seo.mjs",
     "check": "node scripts/check.mjs",
-    "check:nav": "node scripts/check-nav.mjs"
+    "check:nav": "node scripts/check-nav.mjs",
+    "check:affiliate": "node scripts/check-affiliate-links.mjs"
   },
   "devDependencies": {
     "vite": "^7.3.0"
