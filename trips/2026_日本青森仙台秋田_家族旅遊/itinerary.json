@@ -1629,6 +1629,17 @@
     "partySize": 4,
     "categories": [
       {
+        "icon": "✈️",
+        "title": "機票",
+        "items": [
+          {
+            "label": "桃園⇄仙台來回（跟3月關東賞櫻一起買，兩趟每人合計約 NT$28,000，這裡先各算一半）",
+            "amount": "NT$14,000"
+          }
+        ],
+        "subtotal": "NT$14,000"
+      },
+      {
         "icon": "🚄",
         "title": "交通費用",
         "items": [
@@ -1641,15 +1652,11 @@
             "amount": "NT$583"
           },
           {
-            "label": "桃園⇄仙台 來回機票（每人參考）",
-            "amount": "NT$3,580"
-          },
-          {
             "label": "當地巴士/計程車",
             "amount": "NT$597"
           }
         ],
-        "subtotal": "NT$11,721"
+        "subtotal": "NT$8,142"
       },
       {
         "icon": "🏨",
@@ -1703,7 +1710,7 @@
       }
     ],
     "total": {
-      "amount": "約 NT$32,805"
+      "amount": "約 NT$43,225"
     },
     "fx": {
       "month": "2026-06",
