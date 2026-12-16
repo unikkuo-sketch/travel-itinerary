@@ -99,6 +99,7 @@ export default defineConfig({
         shopping: resolve(rootDir, 'shopping.html'),
         stories: resolve(rootDir, 'stories.html'),
         food: resolve(rootDir, 'food.html'),
+        privacy: resolve(rootDir, 'privacy.html'),
       },
     },
   },

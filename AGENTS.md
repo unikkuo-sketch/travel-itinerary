@@ -6,6 +6,7 @@
 index.html              Hub 行程總覽
 trip.html / stories.html / food.html  頁殼（legacy；正式見 path）
 shopping.html           購物清單（?trip=；noindex）
+privacy.html            隱私說明（GA4；無同意視窗；頁尾連結）
 js/hub.js               Hub 渲染
 js/hub-cards.js         行程卡 HTML（Hub 與 prerender 共用）
 js/photo.js             共用圖片元件（lazy、skeleton、fallback、署名）
@@ -52,7 +53,9 @@ ATTRIBUTIONS.md         照片素材授權紀錄（新增圖片必須補列）
 - 旅程色：`meta.theme`（`sakura` / `ocean`），未填用預設蜜桃色
 - 票券狀態：`tickets[].status` = `purchased`｜`pending`｜`reservation`；JSON 為預設，本機可點狀態 pill 切換（`travelTicketStatus:{tripId}`）；UI 標「作者端參考／僅存本機」
 - 正式站文案：對外參考站口徑；OG／sitemap 用 `js/site.js` `SITE_ORIGIN`
-- GA4：gtag `G-S3N7T50JZN` 緊接各頁 `<head>` 後方，每頁一組（含 `public/404.html`）；預渲染沿用頁殼、勿再插一次
+- GA4：gtag `G-S3N7T50JZN` 緊接各頁 `<head>` 後方，每頁一組（含 `privacy.html`、`public/404.html`）；預渲染沿用頁殼、勿再插一次。進站即載入，不做同意視窗。說明頁 `/privacy.html`，各頁頁尾連結；選擇退出連到 Google 的 Analytics opt-out
+- 安全標頭在 `vercel.json` `headers`（全路徑）：CSP、HSTS、`X-Content-Type-Options`、`Referrer-Policy`、`X-Frame-Options`＋CSP `frame-ancestors`、`Permissions-Policy`。CSP 需放行 gtag、Google Fonts、`tiles.openfreemap.org`；inline gtag 與圖片 `onload` 使用 `script-src 'unsafe-inline'`
+- 每日 `days[].tips`：先 `esc()` 再只還原成對的 `<strong>`（行程 JSON 現有粗體）。`day.id` 進 HTML 前同樣 `esc()`
 - 預算：`budget.partySize`（換算用、不顯示）+ `budget.fx`（台銀即期賣出月平均）+ `categories`／`total.amount` 一律每人 `NT$` 字串
 - 地圖點：`map.locations[]` 需 `name`、`number`、`day`、`coords`；標記與路線依 day 上色；不綁 timeline 編號
 - 底圖：`js/basemap.js` 的 OpenFreeMap Positron（Leaflet + MapLibre）；Hub 與行程路線圖共用。勿回 CARTO `light_all`（會畫 API KEY REQUIRED）
@@ -73,7 +76,7 @@ ATTRIBUTIONS.md         照片素材授權紀錄（新增圖片必須補列）
   - **選圖**：只從對應該章的下載資料夾挑，不從別夾借、不從整包相簿自配。看了要認得是哪（街道、整棟、招牌、成排燈籠）。看不出是什麼就換。同一章不要連放幾乎同一張；夠好的只有一張就只放一張
   - **排版**：有圖的風土／飲食都走 essay。沒有相關圖（如七夕）仍加 `photo.objectFit: "contain"` 維持 essay，不要退回滿版。每日代表照若會被寬幅卡裁掉主體，檔案裁 **16:9** 並設 `photo.aspectRatio: "16 / 9"`
   - **張數**：相關圖最多 4（連主圖共 5，4 張為 2×2）。作者說再多幾張時補進 `relatedPhotos`，不要另做版面
-- SEO：build 預渲染每趟 meta（含 cover OG）＋行程／風土／飲食正文；shopping `noindex`；機器入口 `/llms.txt`、`/llms-full.txt`、`/trips/manifest.json`、`/trips/{id}/itinerary.json`；評估見 `docs/seo-assessment-2026-07-30.md`
+- SEO：build 預渲染每趟 meta（含 cover OG）＋行程／風土／飲食正文；shopping `noindex`；`/privacy.html` 進 sitemap 與 llms.txt；機器入口 `/llms.txt`、`/llms-full.txt`、`/trips/manifest.json`、`/trips/{id}/itinerary.json`；評估見 `docs/seo-assessment-2026-07-30.md`
 
 ## 常用指令
 

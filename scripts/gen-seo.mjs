@@ -18,8 +18,11 @@ function tripPath(id, page = 'trip') {
   return `${origin}/trips/${enc}/`;
 }
 
-/** Sitemap: Hub + trip / stories / food (no shopping). */
-const urls = [{ loc: `${origin}/`, lastmod: isoDay('trips/manifest.json') }];
+/** Sitemap: Hub + privacy + trip / stories / food (no shopping). */
+const urls = [
+  { loc: `${origin}/`, lastmod: isoDay('trips/manifest.json') },
+  { loc: `${origin}/privacy.html`, lastmod: isoDay('privacy.html') },
+];
 for (const id of trips) {
   const itinerary = join('trips', id, 'itinerary.json');
   const lastmod = isoDay(itinerary);
@@ -55,6 +58,7 @@ const llms = `# 宇宙碎片集散地
 - ${origin}/trips/{id}/stories.html — 風土
 - ${origin}/trips/{id}/food.html — 飲食
 - ${origin}/shopping.html?trip={id} — 購物工具（noindex；勾選僅存本機）
+- ${origin}/privacy.html — 隱私說明（GA4 匯總流量與選擇退出；進站即載入，沒有同意視窗）
 
 ## 注意
 - 票券 status 與購物勾選為訪客本機狀態，勿當權威資料

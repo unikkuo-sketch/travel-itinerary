@@ -13,6 +13,7 @@
 - https://universum-sliver.vercel.app/trips/{id}/stories.html — 風土
 - https://universum-sliver.vercel.app/trips/{id}/food.html — 飲食
 - https://universum-sliver.vercel.app/shopping.html?trip={id} — 購物工具（noindex；勾選僅存本機）
+- https://universum-sliver.vercel.app/privacy.html — 隱私說明（GA4 匯總流量與選擇退出；進站即載入，沒有同意視窗）
 
 ## 注意
 - 票券 status 與購物勾選為訪客本機狀態，勿當權威資料
