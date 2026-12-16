@@ -10,6 +10,13 @@ const TICKET_STATUS = {
 
 const TICKET_STATUS_ORDER = ['purchased', 'pending', 'reservation'];
 
+/** Author tips use bare <strong>. Escape first so any other markup stays text. */
+export function tipHtml(text) {
+  const escaped = esc(text);
+  if (!escaped.includes('&lt;strong&gt;')) return escaped;
+  return escaped.replaceAll('&lt;strong&gt;', '<strong>').replaceAll('&lt;/strong&gt;', '</strong>');
+}
+
 function ticketStatusKey(tripId) {
   return `travelTicketStatus:${tripId}`;
 }
@@ -335,11 +342,10 @@ function parseMoneyAmount(str) {
 }
 
 function renderDay(day, tripId) {
-  // ponytail: tips are author HTML in itinerary.json (trusted); not visitor input
   const tipsHtml = day.tips?.length
     ? `<div class="tips-box">
         <h4>${icon('lightbulb')} 旅遊重點</h4>
-        <ul>${day.tips.map((t) => `<li>${t}</li>`).join('')}</ul>
+        <ul>${day.tips.map((t) => `<li>${tipHtml(t)}</li>`).join('')}</ul>
       </div>`
     : '';
   // Main/hero day.photo only — day.photos[] strip removed from itinerary UI (data kept).
@@ -350,7 +356,7 @@ function renderDay(day, tripId) {
       )
     : '';
   return `
-    <section id="${day.id}" class="section day-section${photo ? ' day-section--photo' : ''}">
+    <section id="${esc(day.id)}" class="section day-section${photo ? ' day-section--photo' : ''}">
       ${photo}
       <div class="day-body">
         <div class="day-header">

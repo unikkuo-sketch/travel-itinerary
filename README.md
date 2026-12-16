@@ -70,7 +70,7 @@ traveling/                 # 根目錄：共用程式、Hub、建置設定
 
 ## Analytics
 
-正式站使用 GA4（`G-S3N7T50JZN`）。gtag 片段緊接在各頁 `<head>` 後方，每頁一組；build 預渲染行程頁會沿用頁殼，不會再插一次。
+正式站使用 GA4（`G-S3N7T50JZN`）。gtag 片段緊接在各頁 `<head>` 後方，每頁一組；build 預渲染行程頁會沿用頁殼，不會再插一次。進站即載入，沒有同意視窗。說明見 [/privacy.html](privacy.html)（頁尾連結）。安全標頭在 `vercel.json`。
 
 ## SEO／Agent 易取性
 

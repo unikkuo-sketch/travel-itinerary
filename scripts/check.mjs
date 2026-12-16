@@ -7,6 +7,7 @@ import { tripIdFromPath, tripUrl } from '../js/load-trip.js';
 import { isJapanTrip, manholeMapUrl, resolvePrefectures } from '../js/manhole.js';
 import { tripPageMeta } from '../js/seo.js';
 import { SITE_ORIGIN } from '../js/site.js';
+import { tipHtml } from '../js/render.js';
 
 assert.equal(tripIdFromPath('/trips/foo_bar/', ''), 'foo_bar');
 assert.equal(tripIdFromPath('/trips/foo_bar', ''), 'foo_bar');
@@ -68,5 +69,13 @@ assert.deepEqual(tripPageMeta(seoMeta, 'food'), {
   title: 'SEO 飲食標題',
   description: 'SEO 飲食描述',
 });
+
+assert.equal(tipHtml('✅ <strong>栗林公園</strong>：預留兩小時'), '✅ <strong>栗林公園</strong>：預留兩小時');
+assert.equal(tipHtml('<img src=x onerror=alert(1)>'), '&lt;img src=x onerror=alert(1)&gt;');
+assert.equal(
+  tipHtml('<strong onclick="alert(1)">x</strong>'),
+  '&lt;strong onclick=&quot;alert(1)&quot;&gt;x&lt;/strong&gt;'
+);
+assert.equal(tipHtml('a & b < c'), 'a &amp; b &lt; c');
 
 console.log('check: ok');
