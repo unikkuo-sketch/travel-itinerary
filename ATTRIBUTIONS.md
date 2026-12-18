@@ -194,11 +194,11 @@ CC BY / CC BY-SA 圖片依授權條款標示作者、來源與授權；CC BY-SA 
 | `cover.webp` | 退潮時的小豆島天使之路沙洲與前島（與 `day2.webp`／`story-angel-road.webp` 同檔） | 宇宙碎片拍攝 | 本人拍攝 | 本趟旅程自拍照 |
 | `day1.webp` | 栗林公園池畔松樹與倒影（與 `day1-ritsurin-pond.webp` 同檔） | 宇宙碎片拍攝 | 本人拍攝 | 本趟旅程自拍照（構圖重裁：松與倒影置中，裁掉過半天空） |
 | `day1-ritsurin-pond.webp` | 栗林公園池畔松樹與倒影 | 宇宙碎片拍攝 | 本人拍攝 | 本趟旅程自拍照（構圖重裁：松與倒影置中） |
-| `story-ritsurin-bridge.webp` | 栗林公園園內松與木橋／水面 | 宇宙碎片拍攝 | 本人拍攝 | 本趟旅程自拍照 |
+| `story-ritsurin-bridge.webp` | 栗林公園池泉與松林 | 宇宙碎片拍攝 | 本人拍攝 | 本趟旅程自拍照 |
 | `story-ritsurin-stone.webp` | 栗林公園園內石碑近景 | 宇宙碎片拍攝 | 本人拍攝 | 本趟旅程自拍照 |
 | `day2.webp` | 退潮時的小豆島天使之路沙洲與前島（與 `story-angel-road.webp` 同檔） | 宇宙碎片拍攝 | 本人拍攝 | 本趟旅程自拍照 |
 | `story-angel-road.webp` | 退潮時的小豆島天使之路沙洲與前島 | 宇宙碎片拍攝 | 本人拍攝 | 本趟旅程自拍照 |
-| `story-shodoshima-ferry.webp` | 高松往小豆島渡輪船尾甲板與航跡 | 宇宙碎片拍攝 | 本人拍攝 | 本趟旅程自拍照 |
+| `story-shodoshima-ferry.webp` | 從海上拍的小豆島渡輪 | 宇宙碎片拍攝 | 本人拍攝 | 本趟旅程自拍照 |
 | `story-kankakei-rocks.webp` | 寒霞溪奇岩峭壁與山林 | 宇宙碎片拍攝 | 本人拍攝 | 本趟旅程自拍照 |
 | `story-olive-windmill.webp` | 小豆島橄欖公園白色風車 | 宇宙碎片拍攝 | 本人拍攝 | 本趟旅程自拍照（構圖重裁：風車置中，裁掉上空） |
 | `story-olive-magic-book.webp` | 橄欖公園魔法書造景 | 宇宙碎片拍攝 | 本人拍攝 | 本趟旅程自拍照（構圖重裁：書本置中） |
