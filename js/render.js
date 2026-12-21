@@ -483,7 +483,7 @@ export function renderHero(meta, days = [], tripId = meta?.slug || '') {
     ${back}
     <div class="hero-content">
       <span class="hero-badge">${esc(meta.badge || '')}</span>
-      <h1>${esc(meta.title || '')}</h1>
+      <h1>${esc(meta.pageTitle || meta.title || '')}</h1>
       <p class="hero-subtitle">${esc(meta.subtitle || '')}</p>
       <div class="hero-info">
         <div class="info-item"><span class="info-icon">${icon('calendar')}</span><span>${esc(meta.dateRange || '')}</span></div>
