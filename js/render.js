@@ -506,6 +506,60 @@ function showSection(id, visible) {
   el.hidden = !visible;
 }
 
+function faqAnswerLines(item) {
+  if (Array.isArray(item?.a)) return item.a.filter(Boolean);
+  if (item?.a) return [item.a];
+  return [];
+}
+
+/** FAQ cards reuse the existing events-grid / event-card pattern. */
+export function faqCardsHtml(faq) {
+  return (faq || [])
+    .filter((item) => item?.q && faqAnswerLines(item).length)
+    .map(
+      (item) => `
+      <div class="event-card">
+        <h3>${esc(item.q)}</h3>
+        <ul>${faqAnswerLines(item).map((line) => `<li>${esc(line)}</li>`).join('')}</ul>
+      </div>`
+    )
+    .join('');
+}
+
+export function faqSectionHtml(faq) {
+  const cards = faqCardsHtml(faq);
+  if (!cards) return '';
+  return `<section id="faq" class="section">
+            <div class="section-header section-header--editorial">
+                <span class="section-eyebrow">FAQ</span>
+                <h2>行程重點問答</h2>
+            </div>
+            <div id="faq-root" class="events-grid">${cards}</div>
+        </section>`;
+}
+
+function renderFaq(faq) {
+  const cards = faqCardsHtml(faq);
+  let section = document.getElementById('faq');
+  if (!cards) {
+    if (section) {
+      section.hidden = true;
+      const root = document.getElementById('faq-root');
+      if (root) root.innerHTML = '';
+    }
+    return;
+  }
+  if (!section) {
+    const overview = document.getElementById('overview');
+    if (!overview) return;
+    overview.insertAdjacentHTML('afterend', faqSectionHtml(faq));
+    return;
+  }
+  section.hidden = false;
+  const root = document.getElementById('faq-root');
+  if (root) root.innerHTML = cards;
+}
+
 export function renderExtras(data) {
   const eventsEl = document.getElementById('events-root');
   const weatherEl = document.getElementById('weather-root');
@@ -612,6 +666,7 @@ export function renderItinerary(data, tripId = data.meta?.slug || '') {
 
   mountOverviewHeader();
   if (overviewEl) overviewEl.innerHTML = renderOverview(data.overview || []);
+  renderFaq(data.faq);
 
   const stripHtml = renderRouteStrip(data.overview || [], data.meta);
   if (routeStripEl) routeStripEl.innerHTML = stripHtml;
