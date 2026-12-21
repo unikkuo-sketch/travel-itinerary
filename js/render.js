@@ -449,6 +449,22 @@ function renderBudgetHtml(budget) {
     ${summary}`;
 }
 
+/** Itinerary h1: optional pageTitleLines, otherwise the plain page/title string. */
+export function tripHeroTitleHtml(meta = {}) {
+  const lines = meta.pageTitleLines;
+  if (Array.isArray(lines) && lines.length) {
+    return lines
+      .map((line) => {
+        const segs = (Array.isArray(line) ? line : [line]).filter(Boolean);
+        return `<span class="hero-title-line">${segs
+          .map((seg) => `<span class="hero-title-keep">${esc(seg)}</span>`)
+          .join('')}</span>`;
+      })
+      .join('');
+  }
+  return esc(meta.pageTitle || meta.title || '');
+}
+
 export function renderHero(meta, days = [], tripId = meta?.slug || '') {
   const root = document.getElementById('hero-root');
   if (!root || !meta) return;
@@ -483,7 +499,7 @@ export function renderHero(meta, days = [], tripId = meta?.slug || '') {
     ${back}
     <div class="hero-content">
       <span class="hero-badge">${esc(meta.badge || '')}</span>
-      <h1>${esc(meta.pageTitle || meta.title || '')}</h1>
+      <h1>${tripHeroTitleHtml(meta)}</h1>
       <p class="hero-subtitle">${esc(meta.subtitle || '')}</p>
       <div class="hero-info">
         <div class="info-item"><span class="info-icon">${icon('calendar')}</span><span>${esc(meta.dateRange || '')}</span></div>

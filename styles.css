@@ -627,6 +627,14 @@ h3 { font-size: var(--text-lg); }
     margin-bottom: 0.75rem;
 }
 
+.hero-title-line {
+    display: block;
+}
+
+.hero-title-keep {
+    white-space: nowrap;
+}
+
 .hero-subtitle {
     font-size: var(--text-lg);
     color: var(--hero-text-muted);
