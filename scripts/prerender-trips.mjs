@@ -14,7 +14,7 @@ import {
   navSectionAnchorsHtml,
   sectionIsVisible,
 } from '../js/nav.js';
-import { faqSectionHtml } from '../js/render.js';
+import { elderGuideSectionHtml, faqSectionHtml, tripHeroTitleHtml } from '../js/render.js';
 const DIST = 'dist';
 
 function esc(text) {
@@ -138,7 +138,7 @@ function heroHtml(meta, days, tripId) {
     <a class="hero-back" href="/" aria-label="返回行程總覽"><span>返回總覽</span></a>
     <div class="hero-content">
       <span class="hero-badge">${esc(meta.badge || '')}</span>
-      <h1>${esc(meta.title || '')}</h1>
+      <h1>${tripHeroTitleHtml(meta)}</h1>
       <p class="hero-subtitle">${esc(meta.subtitle || '')}</p>
       <div class="hero-info">
         <div class="info-item"><span>${esc(meta.dateRange || '')}</span></div>
@@ -315,6 +315,12 @@ function writeTripPages(tripId, data, templates) {
       const highlightsOpen = '<section id="highlights" class="section" hidden>';
       if (!html.includes(highlightsOpen)) throw new Error('prerender: highlights section not found');
       html = html.replace(highlightsOpen, `${faqHtml}\n        ${highlightsOpen}`);
+    }
+    const elderGuideHtml = elderGuideSectionHtml(data.elderGuide);
+    if (elderGuideHtml) {
+      const highlightsOpen = '<section id="highlights" class="section" hidden>';
+      if (!html.includes(highlightsOpen)) throw new Error('prerender: highlights section not found');
+      html = html.replace(highlightsOpen, `${elderGuideHtml}\n        ${highlightsOpen}`);
     }
     html = html.replace(
       /<div id="days-root"><\/div>/,
