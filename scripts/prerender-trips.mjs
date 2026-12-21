@@ -14,7 +14,7 @@ import {
   navSectionAnchorsHtml,
   sectionIsVisible,
 } from '../js/nav.js';
-import { faqSectionHtml } from '../js/render.js';
+import { elderGuideSectionHtml, faqSectionHtml } from '../js/render.js';
 const DIST = 'dist';
 
 function esc(text) {
@@ -315,6 +315,12 @@ function writeTripPages(tripId, data, templates) {
       const highlightsOpen = '<section id="highlights" class="section" hidden>';
       if (!html.includes(highlightsOpen)) throw new Error('prerender: highlights section not found');
       html = html.replace(highlightsOpen, `${faqHtml}\n        ${highlightsOpen}`);
+    }
+    const elderGuideHtml = elderGuideSectionHtml(data.elderGuide);
+    if (elderGuideHtml) {
+      const highlightsOpen = '<section id="highlights" class="section" hidden>';
+      if (!html.includes(highlightsOpen)) throw new Error('prerender: highlights section not found');
+      html = html.replace(highlightsOpen, `${elderGuideHtml}\n        ${highlightsOpen}`);
     }
     html = html.replace(
       /<div id="days-root"><\/div>/,

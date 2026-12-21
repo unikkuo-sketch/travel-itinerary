@@ -538,6 +538,42 @@ export function faqSectionHtml(faq) {
         </section>`;
 }
 
+/** Optional note block; only trips with elderGuide render this section. */
+export function elderGuideSectionHtml(guide) {
+  const title = guide?.title;
+  const body = guide?.body;
+  if (!title || !body) return '';
+  return `<section id="elder-guide" class="section">
+            <div class="section-header section-header--editorial">
+                <span class="section-eyebrow">Notes</span>
+                <h2>${esc(title)}</h2>
+            </div>
+            <div class="weather-grid">
+              <div class="weather-card">
+                <p class="weather-note">${esc(body)}</p>
+              </div>
+            </div>
+        </section>`;
+}
+
+function renderElderGuide(guide) {
+  const html = elderGuideSectionHtml(guide);
+  let section = document.getElementById('elder-guide');
+  if (!html) {
+    if (section) section.remove();
+    return;
+  }
+  if (!section) {
+    const faq = document.getElementById('faq');
+    const overview = document.getElementById('overview');
+    const anchor = faq && !faq.hidden ? faq : overview;
+    if (!anchor) return;
+    anchor.insertAdjacentHTML('afterend', html);
+    return;
+  }
+  section.outerHTML = html;
+}
+
 function renderFaq(faq) {
   const cards = faqCardsHtml(faq);
   let section = document.getElementById('faq');
@@ -667,6 +703,7 @@ export function renderItinerary(data, tripId = data.meta?.slug || '') {
   mountOverviewHeader();
   if (overviewEl) overviewEl.innerHTML = renderOverview(data.overview || []);
   renderFaq(data.faq);
+  renderElderGuide(data.elderGuide);
 
   const stripHtml = renderRouteStrip(data.overview || [], data.meta);
   if (routeStripEl) routeStripEl.innerHTML = stripHtml;
