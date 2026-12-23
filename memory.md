@@ -1,6 +1,6 @@
 # memory — Travel Hub
 
-最後更新：2026-12-16
+最後更新：2026-12-23
 
 ## 待辦
 
@@ -29,6 +29,7 @@
 
 ## 近期
 
+- 2026-12-23：新增風土／飲食文章規格書 `docs/stories-food-spec.md`，融合 12/22 文章定稿。目錄、兩頁互連、實訪備註、正文分段只寫進規格，尚未開發，等作者同意
 - 2026-12-16：資安修補。Vite 7.3.8 與 rollup／postcss／picomatch／nanoid／source-map-js 升到 audit 0；`vercel.json` 加 CSP／HSTS／nosniff／Referrer／frame／Permissions-Policy（強制 CSP，放行 gtag、Google Fonts、OpenFreeMap）。`days[].tips` 與 `day.id` 先跳脫，只還原 `<strong>`。稻庭烏龍來源維持 http（對方 https 憑證名稱不符，改回可開啟的網址）。新增 `/privacy.html`：只說明 GA4 匯總流量與 Google 選擇退出，gtag 仍進站即載入、無同意視窗；頁尾連結。sitemap／llms 收入隱私頁
 - 2026-11-30：規則對照（pull `45e9dfc` 後）。補 `check:affiliate` script；AGENTS／README 對齊 OpenFreeMap、CJ 住宿連結、`check:nav`／`check:affiliate`；決策獨立檔 `2026-11-08-openfreemap-basemap`、`2026-11-12-booking-cj-affiliate`；`check-nav` 改可解析 Windows Chrome／`CHROME_PATH`；清靜態導航待辦（#49 已合併）。驗證：`npm run check`、`check:affiliate`、`build`＋`preview`＋`check:nav`（686／0）通過。portable-project 四件套齊；traveling 不在 agent-status registry（不寫 dashboard）
 - 2026-11-13：伊東 Hotel Yoshino 沒有 Booking 頁，決定停用 Agoda，這間不放訂房連結
@@ -39,7 +40,7 @@
 
 ## 決策
 
-有獨立檔：`docs/decisions/2026-07-25-public-vercel.md`、`2026-07-30-seo-assessment.md`、`2026-07-31-seo-phase-1-2.md`、`2026-08-14-google-analytics.md`、`2026-11-08-openfreemap-basemap.md`、`2026-11-12-booking-cj-affiliate.md`。
+有獨立檔：`docs/decisions/2026-07-25-public-vercel.md`、`2026-07-30-seo-assessment.md`、`2026-07-31-seo-phase-1-2.md`、`2026-08-14-google-analytics.md`、`2026-11-08-openfreemap-basemap.md`、`2026-11-12-booking-cj-affiliate.md`、`2026-12-23-stories-food-spec.md`。
 
 其餘（一行索引，細節曾寫於本檔舊版）：
 

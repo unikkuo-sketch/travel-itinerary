@@ -67,7 +67,7 @@
       "theme": "place",
       "title": "亮點名稱",
       "kicker": "地區・地名",
-      "body": "兩至四句精短中文，說明景點、歷史或文化重點。",
+      "body": "第一人稱遊記，寫法見 docs/stories-food-spec.md。目標 180–400 字，素材不夠就寫短。",
       "source": { "label": "官方來源名稱", "url": "https://example.com/" },
       "photo": {
         "src": "photos/cover.webp",
@@ -79,9 +79,9 @@
   "foods": [
     {
       "theme": "food",
-      "title": "在地料理或甜點",
+      "title": "店名＋品項",
       "kicker": "地區・品名",
-      "body": "兩至四句精短中文，說明食物由來或品嚐重點。",
+      "body": "第一人稱遊記，寫法見 docs/stories-food-spec.md。寫點了什麼、好吃在哪、跟哪家比。",
       "source": { "label": "官方來源名稱", "url": "https://example.com/" },
       "photo": {
         "src": "photos/cover.webp",
@@ -93,7 +93,7 @@
       "theme": "sake",
       "title": "地酒或酒藏",
       "kicker": "地區・酒造名",
-      "body": "兩至四句精短中文，說明酒藏或日本酒／地酒特色。",
+      "body": "第一人稱遊記，寫法見 docs/stories-food-spec.md。寫喝了哪支、口感、值不值得帶。",
       "source": { "label": "官方來源名稱", "url": "https://example.com/" },
       "photo": {
         "src": "photos/cover.webp",

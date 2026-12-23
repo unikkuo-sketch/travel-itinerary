@@ -31,6 +31,7 @@ trips/{id}/itinerary.json   單趟行程資料（source of truth）
 trips/{id}/photos/          選填，行程封面／每日代表照／風土・飲食章節照
 trips/_template/        新行程範本
 public/                 favicon、hub hero、robots、sitemap、llms、404
+docs/stories-food-spec.md   風土／飲食文章規格書（寫作、版面、流程、驗收）
 ATTRIBUTIONS.md         照片素材授權紀錄（新增圖片必須補列）
 ```
 
@@ -64,6 +65,7 @@ ATTRIBUTIONS.md         照片素材授權紀錄（新增圖片必須補列）
 - 行程總覽 `overview[].transport`：已訂班次寫 `車次 · HH:MM`；當日多段用全形 `／` 分隔（渲染成多行 tag）
 - 風土：`stories[]` → `/trips/{id}/stories.html`（`theme`=`place`｜`history`｜`culture`）；滿版章節＋下緣疊文；空陣列顯示空狀態
 - 飲食：`foods[]` → `/trips/{id}/food.html`（`theme`=`food`｜`sake`）；呈現同構風土；空陣列顯示空狀態
+- 風土／飲食文章一律照 `docs/stories-food-spec.md`（2026-12-23）：章節順序、標題、字數、流程、文字稿模板與驗收。新寫或改寫前先讀。事實只來自作者素材，缺的標「待補」去問，不湊字；文字稿經作者確認才改網站。其中目錄、兩頁互連、實訪備註、正文分段尚未開發，作者同意才動程式
 - 風土／飲食構圖標準（essay 主圖與相關圖，2026-09-28）：
   - 有 `relatedPhotos`、`reflection`，或 `photo.objectFit === "contain"` 的章節走 essay（主圖在標題下、可點開）。`objectFit: contain` 只用來改版面，不在 essay 框裡留白
   - 檔案先裁成 **4:3** WebP（長邊最多 1600、品質約 80），再由 CSS `aspect-ratio: 4 / 3` + `object-fit: cover` 鋪滿。主圖欄寬 100%；相關圖同一列同高
