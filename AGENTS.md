@@ -14,6 +14,7 @@ js/trip.js              行程頁入口
 js/shopping.js          購物頁入口
 js/stories.js           風土頁入口（滿版章節）
 js/food.js              飲食頁入口（滿版章節，同構風土）
+js/chapters.js          風土／飲食共用：正文分段、實訪備註、章節目錄、兩頁互連（前端與 prerender 共用）
 js/load-trip.js         fetch trips/{id}/itinerary.json；path／query trip id
 js/seo.js               title／OG／canonical 同步
 js/render.js            渲染 hero、票券、每日、預算等
@@ -45,7 +46,7 @@ ATTRIBUTIONS.md         照片素材授權紀錄（新增圖片必須補列）
 
 - 正式行程 URL：`/trips/{id}/`、`/trips/{id}/stories.html`、`/trips/{id}/food.html`；購物維持 `shopping.html?trip=`
 - 動態導覽：`js/nav.js`（僅行程頁）；hero 左上「返回總覽」；sticky 雙列（`nav-shell` 對齊 `.main-content` `max-width: 1200px`；上：行程→亮點→票券→住宿→路線→預算→風土→飲食→購物；下：Day chips＋捲動高亮／橫滑跟蹤）；購物／風土／飲食無 sticky，hero 左上「返回行程」連回本趟行程頁
-- 2026-11-08 靜態導航（不改版面）：建置輸出的初始 HTML 必須已有既有導航的 `<a href>`，不依賴 JS 才插入。範圍只含首頁行程卡 → `/trips/{id}/`，以及同一趟主頁 sticky 導航、風土／飲食 hero「返回行程」。風土與飲食彼此原本沒有連結，不新增可見區塊。外觀、位置、文章、title、description 維持；JS 仍可原位更新，不可變成第二條導航。hydration 逾時必須失敗，且不能用初始 HTML 已有的 href 當客戶端初始化證據。驗收見 `memory.md`
+- 2026-11-08 靜態導航（不改版面）：建置輸出的初始 HTML 必須已有既有導航的 `<a href>`，不依賴 JS 才插入。範圍只含首頁行程卡 → `/trips/{id}/`，以及同一趟主頁 sticky 導航、風土／飲食 hero「返回行程」。當時不新增可見區塊；2026-12-23 作者同意後，風土／飲食頁首下方加上兩頁互連與章節目錄（`#chapter-nav`，共用 `js/chapters.js`，同樣須在初始 HTML）。外觀、位置、文章、title、description 維持；JS 仍可原位更新，不可變成第二條導航。hydration 逾時必須失敗，且不能用初始 HTML 已有的 href 當客戶端初始化證據。驗收見 `memory.md`
 - 全站 UI token 在 `styles.css` `:root`（Palette 1：`#D0B8AC` → `#FBFEFB` 蜜桃奶油系；字級 `--text-*`、行距 `--leading-*`）
 - 改行程內容：只編輯 `trips/{id}/itinerary.json`
 - 新增行程：複製 `_template`、更新 `manifest.json`（見 docs/add-trip.md）；`npm run build` 會重跑 gen-seo＋預渲染
@@ -65,7 +66,7 @@ ATTRIBUTIONS.md         照片素材授權紀錄（新增圖片必須補列）
 - 行程總覽 `overview[].transport`：已訂班次寫 `車次 · HH:MM`；當日多段用全形 `／` 分隔（渲染成多行 tag）
 - 風土：`stories[]` → `/trips/{id}/stories.html`（`theme`=`place`｜`history`｜`culture`）；滿版章節＋下緣疊文；空陣列顯示空狀態
 - 飲食：`foods[]` → `/trips/{id}/food.html`（`theme`=`food`｜`sake`）；呈現同構風土；空陣列顯示空狀態
-- 風土／飲食文章一律照 `docs/stories-food-spec.md`（2026-12-23）：章節順序、標題、字數、流程、文字稿模板與驗收。新寫或改寫前先讀。事實只來自作者素材，缺的標「待補」去問，不湊字；文字稿經作者確認才改網站。其中目錄、兩頁互連、實訪備註、正文分段尚未開發，作者同意才動程式
+- 風土／飲食文章一律照 `docs/stories-food-spec.md`（2026-12-23）：章節順序、標題、字數、流程、文字稿模板與驗收。新寫或改寫前先讀。事實只來自作者素材，缺的標「待補」去問，不湊字；文字稿經作者確認才改網站
 - 風土／飲食構圖標準（essay 主圖與相關圖，2026-09-28）：
   - 有 `relatedPhotos`、`reflection`，或 `photo.objectFit === "contain"` 的章節走 essay（主圖在標題下、可點開）。`objectFit: contain` 只用來改版面，不在 essay 框裡留白
   - 檔案先裁成 **4:3** WebP（長邊最多 1600、品質約 80），再由 CSS `aspect-ratio: 4 / 3` + `object-fit: cover` 鋪滿。主圖欄寬 100%；相關圖同一列同高

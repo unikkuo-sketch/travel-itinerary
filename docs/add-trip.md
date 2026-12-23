@@ -167,7 +167,7 @@ Copy-Item -Recurse trips\_template trips\2027_義大利托斯卡尼_蜜月
 
 規劃用 PDF／xlsx／筆記留在本機即可，勿放進 `trips/`（會被打進 `dist`）。
 
-`itinerary.json` 可含兩組獨立章節陣列（欄位相同：`theme`、`title`、`kicker`、`body`、`source`（`label` + `url`，優先日文官方站）、`photo`（同 day photo：`src`／`alt`／`credit`））：
+`itinerary.json` 可含兩組獨立章節陣列（欄位相同：`theme`、`title`、`kicker`、`body`、`source`（`label` + `url`，優先日文官方站）、`photo`（同 day photo：`src`／`alt`／`credit`）；選填 `visit` 實訪備註，欄位見規格書第 4 節）：
 
 | 陣列 | 頁面 | `theme` | 定位 |
 |------|------|---------|------|
