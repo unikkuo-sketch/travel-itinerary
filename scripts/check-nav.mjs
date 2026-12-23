@@ -10,6 +10,7 @@ import assert from 'node:assert/strict';
 import { execSync, spawn } from 'node:child_process';
 import { existsSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
+import { bodyParagraphs } from '../js/chapters.js';
 import { sortTrips, tripIsPast } from '../js/hub-cards.js';
 import { tripUrl } from '../js/load-trip.js';
 import { esc } from '../js/photo.js';
@@ -242,12 +243,12 @@ for (const t of trips) {
   }
   for (const story of data.stories || []) {
     check(storiesHtml.includes(esc(story.title)), `story title kept ${t.id} ${story.title}`);
-    const snippet = String(story.body || '').slice(0, 24);
+    const snippet = (bodyParagraphs(story.body)[0] || '').slice(0, 24);
     if (snippet) check(storiesHtml.includes(esc(snippet)), `story body kept ${t.id} ${story.title}`);
   }
   for (const food of data.foods || []) {
     check(foodHtml.includes(esc(food.title)), `food title kept ${t.id} ${food.title}`);
-    const snippet = String(food.body || '').slice(0, 24);
+    const snippet = (bodyParagraphs(food.body)[0] || '').slice(0, 24);
     if (snippet) check(foodHtml.includes(esc(snippet)), `food body kept ${t.id} ${food.title}`);
   }
 
@@ -274,8 +275,17 @@ for (const t of trips) {
   check(foodBack.length === 1 && foodBack[0] === tripUrl(t.id), `food back ${t.id}`);
   check(resolved(tripCanonicalUrl(t.id, 'stories'), storyBack[0] || '') === tripCanonicalUrl(t.id, 'trip'), `stories back canonical ${t.id}`);
   check(resolved(tripCanonicalUrl(t.id, 'food'), foodBack[0] || '') === tripCanonicalUrl(t.id, 'trip'), `food back canonical ${t.id}`);
-  check(!anchorsIn(storiesHtml).some((a) => a.href.includes('/food.html')), `no new stories→food ${t.id}`);
-  check(!anchorsIn(foodHtml).some((a) => a.href.includes('/stories.html')), `no new food→stories ${t.id}`);
+  for (const [from, html, to, items] of [
+    ['stories', storiesHtml, 'food', data.stories],
+    ['food', foodHtml, 'stories', data.foods],
+  ]) {
+    const cross = hrefs(anchorsIn(html), (a) => a.href.includes(`/${to}.html`));
+    check(cross.join('|') === tripUrl(t.id, to), `one ${from}→${to} link ${t.id}`);
+    check(resolved(tripCanonicalUrl(t.id, from), cross[0] || '') === tripCanonicalUrl(t.id, to), `${from}→${to} canonical ${t.id}`);
+    const toc = hrefs(anchorsIn(html), (a) => a.className === 'chapter-toc-link');
+    check(toc.length === items.length, `${from} toc count ${t.id}`);
+    check(toc.every((h) => html.split(`id="${h.slice(1)}"`).length === 2), `${from} toc targets ${t.id}`);
+  }
   check(storiesHtml.indexOf('class="hero-back"') < storiesHtml.indexOf('id="stories-root"'), `stories back above chapters ${t.id}`);
   check(foodHtml.indexOf('class="hero-back"') < foodHtml.indexOf('id="food-root"'), `food back above chapters ${t.id}`);
   // route-chip 與購物頁不在這次靜態導航範圍，不斷言它們必須一直維持 JS-only。
@@ -371,6 +381,8 @@ const COLLECT = `(() => {
     sections: hrefs('#nav-container a'),
     days: hrefs('#nav-days a.nav-link--day'),
     heroBack: hrefs('a.hero-back'),
+    chapterNav: hrefs('#chapter-nav a'),
+    tocTargets: hrefs('a.chapter-toc-link').filter((h) => document.querySelectorAll(h).length === 1).length,
     shells: document.querySelectorAll('.nav-shell').length,
     sectionsCount: document.querySelectorAll('section').length,
     controls: document.querySelectorAll('input,select,textarea').length,
@@ -505,6 +517,10 @@ await withChrome(async ({ send, events }) => {
     check(normList(on.days) === expectDays, `js-on days ${label}`);
     check(normList(off.heroBack) === normList(staticBack), `js-off back ${label}`);
     check(normList(on.heroBack) === normList(staticBack), `js-on back ${label}`);
+    check(normList(on.chapterNav) === normList(off.chapterNav), `chapter nav stable after js ${label}`);
+    if (page.kind === 'stories' || page.kind === 'food') {
+      check(on.tocTargets > 0 && on.tocTargets === on.chapterNav.length - 1, `toc targets after js ${label}`);
+    }
     check(on.shells === off.shells, `shell count stable ${label}`);
     check(on.shells <= 1, `at most one nav shell ${label}`);
     check(on.controls === 0 && off.controls === 0, `no new form controls ${label}`);

@@ -6,6 +6,7 @@ import { readFileSync, writeFileSync, existsSync, mkdirSync } from 'node:fs';
 import { join } from 'node:path';
 import { SITE_ORIGIN as ORIGIN, SITE_NAME } from '../js/site.js';
 import { tripPageMeta } from '../js/seo.js';
+import { bodyHtml, chapterId, chapterNavHtml, hasEssayLayout, visitHtml } from '../js/chapters.js';
 import { tripUrl } from '../js/load-trip.js';
 import { sortTrips, tripIsPast, tripCardHtml } from '../js/hub-cards.js';
 import {
@@ -151,7 +152,7 @@ function heroHtml(meta, days, tripId) {
 const THEME_STORY = { place: '景點', history: '歷史', culture: '文化' };
 const THEME_FOOD = { food: '食物', sake: '酒' };
 
-function chaptersHtml(items, tripId, themeMap) {
+function chaptersHtml(items, tripId, themeMap, page) {
   if (!items?.length) {
     return `<div class="stories-empty"><p class="stories-empty-title">尚無章節</p></div>`;
   }
@@ -170,9 +171,8 @@ function chaptersHtml(items, tripId, themeMap) {
           ? `<a class="story-chapter-source" href="${esc(story.source.url)}" target="_blank" rel="noopener noreferrer">${esc(story.source.label)}</a>`
           : '';
 
-      // Essay when reflection, related photos, or an uncropped (contain) main photo.
       const relatedList = Array.isArray(story.relatedPhotos) ? story.relatedPhotos : [];
-      if (story.reflection || relatedList.length || story.photo?.objectFit === 'contain') {
+      if (hasEssayLayout(story, page)) {
         const hero = story.photo?.src
           ? `<figure class="ph ph--story-hero ph--loaded"><img class="ph-img" src="${esc(assetUrl(tripId, story.photo.src))}" alt="${esc(story.photo.alt || story.title || '')}" loading="${index === 0 ? 'eager' : 'lazy'}" decoding="async">${story.photo.credit ? `<span class="ph-credit ph-credit--br">${esc(story.photo.credit)}</span>` : ''}</figure>`
           : '';
@@ -200,14 +200,15 @@ function chaptersHtml(items, tripId, themeMap) {
           ? `<blockquote class="story-chapter-reflection">${esc(story.reflection)}</blockquote>`
           : '';
         return `
-    <section class="story-chapter story-chapter--essay story-chapter--visible">
+    <section id="${chapterId(index)}" class="story-chapter story-chapter--essay story-chapter--visible">
       <div class="story-chapter-essay">
         ${meta}
         <h2 class="story-chapter-title">${esc(story.title || '')}</h2>
         ${hero}
         ${reflection}
         ${grid}
-        <p class="story-chapter-body">${esc(story.body || '')}</p>
+        ${bodyHtml(story.body)}
+        ${visitHtml(story.visit, page)}
         ${source}
       </div>
     </section>`;
@@ -217,13 +218,13 @@ function chaptersHtml(items, tripId, themeMap) {
         ? `<figure class="ph ph--story ph--loaded"><img class="ph-img" src="${esc(assetUrl(tripId, story.photo.src))}" alt="${esc(story.photo.alt || story.title || '')}" loading="${index === 0 ? 'eager' : 'lazy'}" decoding="async"></figure>`
         : '<div class="story-chapter-fallback" aria-hidden="true"></div>';
       return `
-    <section class="story-chapter story-chapter--visible">
+    <section id="${chapterId(index)}" class="story-chapter story-chapter--visible">
       ${media}
       <div class="story-chapter-scrim" aria-hidden="true"></div>
       <div class="story-chapter-copy">
         ${meta}
         <h2 class="story-chapter-title">${esc(story.title || '')}</h2>
-        <p class="story-chapter-body">${esc(story.body || '')}</p>
+        ${bodyHtml(story.body)}
         ${source}
       </div>
     </section>`;
@@ -433,9 +434,10 @@ function writeTripPages(tripId, data, templates, dates) {
     );
     html = html.replace(
       /<main id="stories-root" class="stories-chapters" aria-label="風土"><\/main>/,
-      `<main id="stories-root" class="stories-chapters" aria-label="風土">${chaptersHtml(data.stories, tripId, THEME_STORY)}</main>`
+      `<main id="stories-root" class="stories-chapters" aria-label="風土">${chaptersHtml(data.stories, tripId, THEME_STORY, 'stories')}</main>`
     );
     html = injectHeroBack(html, tripId);
+    html = fillEmptyDiv(html, 'chapter-nav', 'chapter-nav', chapterNavHtml(tripId, data, 'stories'));
     {
       const lang = htmlLang(html);
       const tripCanon = `${ORIGIN}/trips/${enc}/`;
@@ -477,9 +479,10 @@ function writeTripPages(tripId, data, templates, dates) {
     );
     html = html.replace(
       /<main id="food-root" class="stories-chapters" aria-label="飲食"><\/main>/,
-      `<main id="food-root" class="stories-chapters" aria-label="飲食">${chaptersHtml(data.foods, tripId, THEME_FOOD)}</main>`
+      `<main id="food-root" class="stories-chapters" aria-label="飲食">${chaptersHtml(data.foods, tripId, THEME_FOOD, 'food')}</main>`
     );
     html = injectHeroBack(html, tripId);
+    html = fillEmptyDiv(html, 'chapter-nav', 'chapter-nav', chapterNavHtml(tripId, data, 'food'));
     {
       const lang = htmlLang(html);
       const tripCanon = `${ORIGIN}/trips/${enc}/`;

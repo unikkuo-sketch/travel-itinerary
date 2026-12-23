@@ -3,6 +3,7 @@
  * Upgrade: add cases here; do not introduce a test framework.
  */
 import assert from 'node:assert/strict';
+import { bodyHtml, chapterNavHtml, hasEssayLayout, visitHtml } from '../js/chapters.js';
 import { tripIdFromPath, tripUrl } from '../js/load-trip.js';
 import { isJapanTrip, manholeMapUrl, resolvePrefectures } from '../js/manhole.js';
 import { tripPageMeta } from '../js/seo.js';
@@ -77,5 +78,20 @@ assert.equal(
   '&lt;strong onclick=&quot;alert(1)&quot;&gt;x&lt;/strong&gt;'
 );
 assert.equal(tipHtml('a & b < c'), 'a &amp; b &lt; c');
+
+assert.equal(bodyHtml('一段'), '<p class="story-chapter-body">一段</p>');
+assert.equal((bodyHtml('一\n\n二\r\n\r\n三\n同段').match(/<p /g) || []).length, 3);
+assert.equal(bodyHtml(''), '');
+assert.ok(bodyHtml('<b>').includes('&lt;b&gt;'));
+assert.equal(visitHtml(undefined, 'food'), '');
+assert.equal(visitHtml({ when: ' ', other: 'x' }, 'food'), '');
+assert.equal(
+  visitHtml({ tip: '<i>', ordered: '厚切牛舌' }, 'food'),
+  '<dl class="story-visit" aria-label="實訪備註"><div><dt>點了</dt><dd>厚切牛舌</dd></div><div><dt>提醒</dt><dd>&lt;i&gt;</dd></div></dl>'
+);
+assert.equal(hasEssayLayout({ visit: { when: '' } }, 'food'), false);
+assert.equal(hasEssayLayout({ visit: { when: '第 1 天' } }, 'food'), true);
+assert.equal(chapterNavHtml('x', { stories: [{ title: 'A' }], foods: [] }, 'stories'), '');
+assert.ok(chapterNavHtml('x', { stories: [], foods: [{ title: 'A' }] }, 'stories').includes('href="/trips/x/food.html"'));
 
 console.log('check: ok');
