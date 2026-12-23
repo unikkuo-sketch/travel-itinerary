@@ -187,11 +187,16 @@ npm run dev
 
 ### 7. 上線
 
+不直接推 `main`。先開預覽 PR，作者看過 Vercel 預覽網址、說「合併」才上線。
+
 ```powershell
-git add trips/
+git switch -c trip/2027-tuscany
+git add trips/ ATTRIBUTIONS.md
 git commit -m "Add trip: 2027_義大利托斯卡尼_蜜月"
-git push origin main
+git push -u origin trip/2027-tuscany
 ```
 
-Vercel 會從 `main` 自動建置部署（`npm run build`＝gen-seo → Vite → 預渲染）。新增行程不必手改 sitemap／llms；build 會重產。換網域時改 `SITE_ORIGIN` 後執行 `npm run gen-seo`。
+推上去後在 GitHub 對 `main` 開 PR，Vercel 會在 PR 裡留預覽網址。
+
+合併後 Vercel 會從 `main` 自動建置部署（`npm run build`＝gen-seo → Vite → 預渲染）。新增行程不必手改 sitemap／llms；build 會重產。換網域時改 `SITE_ORIGIN` 後執行 `npm run gen-seo`。
 舊 GitHub Pages 已關閉（非正式站）。

@@ -113,7 +113,7 @@
 3. **寫文字稿。** 用第 7 節的模板，缺的標「待補」
 4. **作者確認文字稿。** 確認前不改網站。改寫舊章則附改前、改後對照
 5. **填 `itinerary.json`。** 同時更新 `trips/manifest.json` 該頁的 `dates.stories.modified` 或 `dates.food.modified`；新的一趟則填 `published`
-6. **開預覽 PR。** 不直接推 `main`，`docs/add-trip.md` 第 7 步的推送方式不適用這兩頁
+6. **開預覽 PR。** 不直接推 `main`，指令見 `docs/add-trip.md` 第 7 步
 7. **驗收。** 對照第 8 節
 8. **作者看預覽。** 作者說「合併」才上線
 9. **上線後檢查。** 正式站兩頁內容正確，其他頁沒被動到
