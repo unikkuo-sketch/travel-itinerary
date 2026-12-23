@@ -1,3 +1,11 @@
+import {
+  bodyHtml,
+  chapterId,
+  hasEssayLayout,
+  mountChapterNav,
+  scrollToChapterHash,
+  visitHtml,
+} from './chapters.js';
 import { getTripId, loadTrip, tripUrl } from './load-trip.js';
 import { heroBackAnchorHtml } from './nav.js';
 import { esc, initPhotoLightbox, photoHtml, tripAssetUrl } from './photo.js';
@@ -74,13 +82,13 @@ function renderImmersiveChapter(story, index, tripId) {
     : '<div class="story-chapter-fallback" aria-hidden="true"></div>';
 
   return `
-    <section class="story-chapter">
+    <section id="${chapterId(index)}" class="story-chapter">
       ${media}
       <div class="story-chapter-scrim" aria-hidden="true"></div>
       <div class="story-chapter-copy">
         ${metaHtml(story, index)}
         <h2 class="story-chapter-title">${esc(story.title || '')}</h2>
-        <p class="story-chapter-body">${esc(story.body || '')}</p>
+        ${bodyHtml(story.body)}
         ${sourceHtml(story)}
       </div>
     </section>`;
@@ -135,28 +143,22 @@ function renderEssayChapter(story, index, tripId) {
     : '';
 
   return `
-    <section class="story-chapter story-chapter--essay">
+    <section id="${chapterId(index)}" class="story-chapter story-chapter--essay">
       <div class="story-chapter-essay">
         ${metaHtml(story, index)}
         <h2 class="story-chapter-title">${esc(story.title || '')}</h2>
         ${hero}
         ${reflection}
         ${relatedGridHtml(story, index, tripId, zoomGroup)}
-        <p class="story-chapter-body">${esc(story.body || '')}</p>
+        ${bodyHtml(story.body)}
+        ${visitHtml(story.visit, 'stories')}
         ${sourceHtml(story)}
       </div>
     </section>`;
 }
 
-function hasEssayLayout(story) {
-  if (story.reflection) return true;
-  if (story.photo?.objectFit === 'contain') return true;
-  const related = Array.isArray(story.relatedPhotos) ? story.relatedPhotos : [];
-  return related.length > 0;
-}
-
 function renderChapter(story, index, tripId) {
-  if (hasEssayLayout(story)) return renderEssayChapter(story, index, tripId);
+  if (hasEssayLayout(story, 'stories')) return renderEssayChapter(story, index, tripId);
   return renderImmersiveChapter(story, index, tripId);
 }
 
@@ -205,6 +207,7 @@ async function init() {
     }
 
     mountHeroBack(tripId);
+    mountChapterNav(tripId, data, 'stories');
 
     const stories = data.stories || [];
     if (!stories.length) {
@@ -213,6 +216,7 @@ async function init() {
     }
 
     root.innerHTML = stories.map((s, i) => renderChapter(s, i, tripId)).join('');
+    scrollToChapterHash();
     initReveal();
     initPhotoLightbox();
   } catch (err) {

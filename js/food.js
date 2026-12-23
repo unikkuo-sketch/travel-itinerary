@@ -1,3 +1,11 @@
+import {
+  bodyHtml,
+  chapterId,
+  hasEssayLayout,
+  mountChapterNav,
+  scrollToChapterHash,
+  visitHtml,
+} from './chapters.js';
 import { getTripId, loadTrip, tripUrl } from './load-trip.js';
 import { heroBackAnchorHtml } from './nav.js';
 import { esc, initPhotoLightbox, photoHtml, tripAssetUrl } from './photo.js';
@@ -74,13 +82,13 @@ function renderImmersiveChapter(item, index, tripId) {
     : '<div class="story-chapter-fallback" aria-hidden="true"></div>';
 
   return `
-    <section class="story-chapter">
+    <section id="${chapterId(index)}" class="story-chapter">
       ${media}
       <div class="story-chapter-scrim" aria-hidden="true"></div>
       <div class="story-chapter-copy">
         ${metaHtml(item, index)}
         <h2 class="story-chapter-title">${esc(item.title || '')}</h2>
-        <p class="story-chapter-body">${esc(item.body || '')}</p>
+        ${bodyHtml(item.body)}
         ${sourceHtml(item)}
       </div>
     </section>`;
@@ -135,28 +143,22 @@ function renderEssayChapter(item, index, tripId) {
     : '';
 
   return `
-    <section class="story-chapter story-chapter--essay">
+    <section id="${chapterId(index)}" class="story-chapter story-chapter--essay">
       <div class="story-chapter-essay">
         ${metaHtml(item, index)}
         <h2 class="story-chapter-title">${esc(item.title || '')}</h2>
         ${hero}
         ${reflection}
         ${relatedGridHtml(item, index, tripId, zoomGroup)}
-        <p class="story-chapter-body">${esc(item.body || '')}</p>
+        ${bodyHtml(item.body)}
+        ${visitHtml(item.visit, 'food')}
         ${sourceHtml(item)}
       </div>
     </section>`;
 }
 
-function hasEssayLayout(item) {
-  if (item.reflection) return true;
-  if (item.photo?.objectFit === 'contain') return true;
-  const related = Array.isArray(item.relatedPhotos) ? item.relatedPhotos : [];
-  return related.length > 0;
-}
-
 function renderChapter(item, index, tripId) {
-  if (hasEssayLayout(item)) return renderEssayChapter(item, index, tripId);
+  if (hasEssayLayout(item, 'food')) return renderEssayChapter(item, index, tripId);
   return renderImmersiveChapter(item, index, tripId);
 }
 
@@ -205,6 +207,7 @@ async function init() {
     }
 
     mountHeroBack(tripId);
+    mountChapterNav(tripId, data, 'food');
 
     const foods = data.foods || [];
     if (!foods.length) {
@@ -213,6 +216,7 @@ async function init() {
     }
 
     root.innerHTML = foods.map((s, i) => renderChapter(s, i, tripId)).join('');
+    scrollToChapterHash();
     initReveal();
     initPhotoLightbox();
   } catch (err) {
