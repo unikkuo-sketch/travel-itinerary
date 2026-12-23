@@ -25,6 +25,7 @@ scripts/prerender-trips.mjs  build 後寫 dist/trips/{id}/*.html
 scripts/check.mjs       路徑／縣市解析的單一 assert 檢查
 scripts/check-nav.mjs   靜態導航／hydration 斷言（先 `npm run build`＋`npm run preview`，再 `npm run check:nav`；Chrome 路徑可用 `CHROME_PATH`）
 scripts/check-affiliate-links.mjs  住宿 CJ 深層連結形狀（`npm run check:affiliate`）
+scripts/check-jsonld.mjs  預渲染 JSON-LD 斷言（`npm run check:jsonld`；先 `npm run build`）
 trips/manifest.json     行程索引（Hub 卡片）
 trips/{id}/itinerary.json   單趟行程資料（source of truth）
 trips/{id}/photos/          選填，行程封面／每日代表照／風土・飲食章節照
@@ -77,6 +78,7 @@ ATTRIBUTIONS.md         照片素材授權紀錄（新增圖片必須補列）
   - **排版**：有圖的風土／飲食都走 essay。沒有相關圖（如七夕）仍加 `photo.objectFit: "contain"` 維持 essay，不要退回滿版。每日代表照若會被寬幅卡裁掉主體，檔案裁 **16:9** 並設 `photo.aspectRatio: "16 / 9"`
   - **張數**：相關圖最多 4（連主圖共 5，4 張為 2×2）。作者說再多幾張時補進 `relatedPhotos`，不要另做版面
 - SEO：build 預渲染每趟 meta（含 cover OG）＋行程／風土／飲食正文；shopping `noindex`；`/privacy.html` 進 sitemap 與 llms.txt；機器入口 `/llms.txt`、`/llms-full.txt`、`/trips/manifest.json`、`/trips/{id}/itinerary.json`；評估見 `docs/seo-assessment-2026-07-30.md`
+- JSON-LD：`scripts/prerender-trips.mjs` 在 `</head>` 前插入單段 `application/ld+json`（`@graph`）。行程／風土／飲食為 `BlogPosting`＋`BreadcrumbList`（章節空陣列時僅麵包屑）；首頁為 `WebSite`。站名常數 `js/site.js` `SITE_NAME`。發佈／更新日取自 `manifest.trips[].dates`（`trip`／`stories`／`food` 各 `{ published, modified }`，`YYYY-MM-DD`）；改某頁內容或 SEO 文案要手動更新對應 `modified`，純樣式或腳本不更新。缺填則 JSON-LD 不輸出日期
 
 ## 常用指令
 
@@ -89,6 +91,7 @@ npm run gen-seo
 npm run check
 npm run check:nav
 npm run check:affiliate
+npm run check:jsonld
 ```
 
 ## 部署

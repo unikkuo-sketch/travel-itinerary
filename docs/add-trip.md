@@ -142,9 +142,16 @@ Copy-Item -Recurse trips\_template trips\2027_義大利托斯卡尼_蜜月
   "location": "托斯卡尼",
   "cover": "photos/cover.webp",
   "coverAlt": "封面照片說明",
-  "coverCredit": "作者 / 授權"
+  "coverCredit": "作者 / 授權",
+  "dates": {
+    "trip": { "published": "2027-06-01", "modified": "2027-06-01" },
+    "stories": { "published": "2027-06-01", "modified": "2027-06-01" },
+    "food": { "published": "2027-06-01", "modified": "2027-06-01" }
+  }
 }
 ```
+
+`dates`：JSON-LD 用的發佈／更新日（不是 `dateRange` 旅行日期）。上線後依實際首次合併日填 `published`；之後只改該頁內容或 SEO 文案時更新對應頁的 `modified`（`trip`／`stories`／`food`）。
 
 `status`：`upcoming`（即將出發）或 `past`（已結束）
 

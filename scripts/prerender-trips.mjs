@@ -4,7 +4,7 @@
  */
 import { readFileSync, writeFileSync, existsSync, mkdirSync } from 'node:fs';
 import { join } from 'node:path';
-import { SITE_ORIGIN as ORIGIN } from '../js/site.js';
+import { SITE_ORIGIN as ORIGIN, SITE_NAME } from '../js/site.js';
 import { tripPageMeta } from '../js/seo.js';
 import { tripUrl } from '../js/load-trip.js';
 import { sortTrips, tripIsPast, tripCardHtml } from '../js/hub-cards.js';
@@ -48,7 +48,7 @@ function injectHead(html, { title, description, url, image }) {
     ['property', 'og:url', url],
     ['property', 'og:image', image],
     ['property', 'og:type', 'website'],
-    ['property', 'og:site_name', '宇宙碎片集散地'],
+    ['property', 'og:site_name', SITE_NAME],
     ['name', 'twitter:card', 'summary_large_image'],
     ['name', 'twitter:title', title],
     ['name', 'twitter:description', description],
@@ -266,6 +266,78 @@ function injectHeroBack(html, tripId) {
   return html.replace(re, (tag) => `${tag}${anchor}`);
 }
 
+function absAssetUrl(tripId, rel) {
+  return rel ? new URL(assetUrl(tripId, rel), ORIGIN).href : undefined;
+}
+
+function siteOrg() {
+  return { '@type': 'Organization', '@id': `${ORIGIN}/#organization`, name: SITE_NAME, url: `${ORIGIN}/` };
+}
+
+function htmlLang(html) {
+  return /<html\b[^>]*\slang="([^"]+)"/.exec(html)?.[1];
+}
+
+function blogPosting({ title, description, url, image, dates, lang }) {
+  return {
+    '@type': 'BlogPosting',
+    '@id': `${url}#article`,
+    mainEntityOfPage: { '@type': 'WebPage', '@id': url },
+    url,
+    headline: title,
+    description,
+    image,
+    datePublished: dates?.published,
+    dateModified: dates?.modified,
+    inLanguage: lang,
+    author: siteOrg(),
+    publisher: siteOrg(),
+  };
+}
+
+function breadcrumbList(url, crumbs) {
+  return {
+    '@type': 'BreadcrumbList',
+    '@id': `${url}#breadcrumb`,
+    itemListElement: crumbs.map(([name, item], i) => ({
+      '@type': 'ListItem',
+      position: i + 1,
+      name,
+      item,
+    })),
+  };
+}
+
+function webSiteNode({ description, lang }) {
+  return {
+    '@type': 'WebSite',
+    '@id': `${ORIGIN}/#website`,
+    name: SITE_NAME,
+    url: `${ORIGIN}/`,
+    description,
+    inLanguage: lang,
+    publisher: siteOrg(),
+  };
+}
+
+function injectJsonLd(html, graph) {
+  const json = JSON.stringify({ '@context': 'https://schema.org', '@graph': graph.filter(Boolean) }).replace(
+    /</g,
+    '\\u003c'
+  );
+  return html.replace('</head>', () => `    <script type="application/ld+json">${json}</script>\n</head>`);
+}
+
+function firstChapterPhotoUrl(tripId, items) {
+  const item = (items || []).find((x) => x?.photo?.src);
+  return item ? absAssetUrl(tripId, item.photo.src) : undefined;
+}
+
+function metaContent(html, attr, key) {
+  const re = new RegExp(`<meta\\s+${attr}="${key}"\\s+content="([^"]*)"`, 'i');
+  return re.exec(html)?.[1];
+}
+
 function injectHub(html, trips) {
   const sorted = sortTrips(trips);
   const upcoming = sorted.filter((t) => !tripIsPast(t));
@@ -287,7 +359,7 @@ function setBodyTheme(html, theme) {
   });
 }
 
-function writeTripPages(tripId, data, templates) {
+function writeTripPages(tripId, data, templates, dates) {
   const meta = data.meta || {};
   const enc = encodeURIComponent(tripId);
   const dir = join(DIST, 'trips', tripId);
@@ -327,6 +399,24 @@ function writeTripPages(tripId, data, templates) {
       `<div id="days-root">${daySections(data.days, tripId)}</div>`
     );
     html = injectTripNav(html, tripId, data);
+    {
+      const lang = htmlLang(html);
+      const tripCanon = `${ORIGIN}/trips/${enc}/`;
+      html = injectJsonLd(html, [
+        blogPosting({
+          title,
+          description,
+          url,
+          image: absAssetUrl(tripId, meta.cover?.src),
+          dates: dates?.trip,
+          lang,
+        }),
+        breadcrumbList(url, [
+          [SITE_NAME, `${ORIGIN}/`],
+          [meta.title, tripCanon],
+        ]),
+      ]);
+    }
     writeFileSync(join(dir, 'index.html'), html);
   }
 
@@ -346,6 +436,31 @@ function writeTripPages(tripId, data, templates) {
       `<main id="stories-root" class="stories-chapters" aria-label="風土">${chaptersHtml(data.stories, tripId, THEME_STORY)}</main>`
     );
     html = injectHeroBack(html, tripId);
+    {
+      const lang = htmlLang(html);
+      const tripCanon = `${ORIGIN}/trips/${enc}/`;
+      const graph = [];
+      if (data.stories?.length) {
+        graph.push(
+          blogPosting({
+            title,
+            description,
+            url,
+            image: firstChapterPhotoUrl(tripId, data.stories),
+            dates: dates?.stories,
+            lang,
+          })
+        );
+      }
+      graph.push(
+        breadcrumbList(url, [
+          [SITE_NAME, `${ORIGIN}/`],
+          [meta.title, tripCanon],
+          ['風土', url],
+        ])
+      );
+      html = injectJsonLd(html, graph);
+    }
     writeFileSync(join(dir, 'stories.html'), html);
   }
 
@@ -365,6 +480,31 @@ function writeTripPages(tripId, data, templates) {
       `<main id="food-root" class="stories-chapters" aria-label="飲食">${chaptersHtml(data.foods, tripId, THEME_FOOD)}</main>`
     );
     html = injectHeroBack(html, tripId);
+    {
+      const lang = htmlLang(html);
+      const tripCanon = `${ORIGIN}/trips/${enc}/`;
+      const graph = [];
+      if (data.foods?.length) {
+        graph.push(
+          blogPosting({
+            title,
+            description,
+            url,
+            image: firstChapterPhotoUrl(tripId, data.foods),
+            dates: dates?.food,
+            lang,
+          })
+        );
+      }
+      graph.push(
+        breadcrumbList(url, [
+          [SITE_NAME, `${ORIGIN}/`],
+          [meta.title, tripCanon],
+          ['飲食', url],
+        ])
+      );
+      html = injectJsonLd(html, graph);
+    }
     writeFileSync(join(dir, 'food.html'), html);
   }
 }
@@ -394,12 +534,17 @@ function main() {
       continue;
     }
     const data = JSON.parse(readFileSync(path, 'utf8'));
-    writeTripPages(id, data, templates);
+    writeTripPages(id, data, templates, t.dates);
     n += 1;
   }
   const indexPath = join(DIST, 'index.html');
   if (!existsSync(indexPath)) throw new Error('prerender: dist/index.html missing');
-  const indexHtml = injectHub(readFileSync(indexPath, 'utf8'), manifest.trips);
+  let indexHtml = injectHub(readFileSync(indexPath, 'utf8'), manifest.trips);
+  {
+    const lang = htmlLang(indexHtml);
+    const description = metaContent(indexHtml, 'name', 'description');
+    indexHtml = injectJsonLd(indexHtml, [webSiteNode({ description, lang })]);
+  }
   writeFileSync(indexPath, indexHtml);
   console.log('prerender: wrote trip/stories/food HTML for', n, 'trips');
 }
