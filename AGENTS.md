@@ -52,7 +52,7 @@ ATTRIBUTIONS.md         照片素材授權紀錄（新增圖片必須補列）
 - 新增行程：複製 `_template`、更新 `manifest.json`（見 docs/add-trip.md）；`npm run build` 會重跑 gen-seo＋預渲染
 - 購物清單 localStorage：`travelShoppingList:{tripId}`
 - `trips/` 由 vite 插件在 dev/build 時提供靜態 JSON；dev 亦把 `/trips/{id}/` 映到頁殼
-- 行程照片：`meta.cover` 與 `days[].photo`（`src` 相對 `trips/{id}/`、`alt`、`credit`）；不 hotlink，WebP 自架，授權記於 `ATTRIBUTIONS.md`
+- 行程照片欄位：`meta.cover` 與 `days[].photo`（`src` 相對 `trips/{id}/`、`alt`、`credit`）。選圖、裁切與授權寫法見 `.cursor/skills/universum-travel-article/`；授權紀錄在 `ATTRIBUTIONS.md`
 - 旅程色：`meta.theme`（`sakura` / `ocean`），未填用預設蜜桃色
 - 票券狀態：`tickets[].status` = `purchased`｜`pending`｜`reservation`；JSON 為預設，本機可點狀態 pill 切換（`travelTicketStatus:{tripId}`）；UI 標「作者端參考／僅存本機」
 - 正式站文案：對外參考站口徑；OG／sitemap 用 `js/site.js` `SITE_ORIGIN`
@@ -62,12 +62,11 @@ ATTRIBUTIONS.md         照片素材授權紀錄（新增圖片必須補列）
 - 預算：`budget.partySize`（換算用、不顯示）+ `budget.fx`（台銀即期賣出月平均）+ `categories`／`total.amount` 一律每人 `NT$` 字串
 - 地圖點：`map.locations[]` 需 `name`、`number`、`day`、`coords`；標記與路線依 day 上色；不綁 timeline 編號
 - 底圖：`js/basemap.js` 的 OpenFreeMap Positron（Leaflet + MapLibre）；Hub 與行程路線圖共用。勿回 CARTO `light_all`（會畫 API KEY REQUIRED）
-- 住宿訂房連結：`hotelUrl` 選填；有才顯示按鈕。CJ 深層連結：`www.kqzyfj.com/click-101911030-17293139?url=` + `encodeURIComponent` 乾淨 Booking 繁中住宿頁（`.zh-tw.html`、無查詢參數）。禁止 Agoda 與舊聯盟參數。無 Booking 頁則不放連結。細節見 `docs/add-trip.md`、`docs/decisions/2026-11-12-booking-cj-affiliate.md`
+- 住宿訂房連結：`hotelUrl` 選填；有才顯示按鈕。格式與禁止事項見 `.cursor/skills/universum-travel-article/`。決策紀錄見 `docs/decisions/2026-11-12-booking-cj-affiliate.md`
 - 行程總覽 `overview[].transport`：已訂班次寫 `車次 · HH:MM`；當日多段用全形 `／` 分隔（渲染成多行 tag）
-- 風土：`stories[]` → `/trips/{id}/stories.html`（`theme`=`place`｜`history`｜`culture`）；滿版章節＋下緣疊文；空陣列顯示空狀態
+- 風土：`stories[]` → `/trips/{id}/stories.html`（`theme`=`place`｜`history`｜`culture`）；空陣列顯示空狀態
 - 飲食：`foods[]` → `/trips/{id}/food.html`（`theme`=`food`｜`sake`）；呈現同構風土；空陣列顯示空狀態
-- 寫這個網站的文章一律照 `.cursor/skills/universum-travel-article/`（Cursor 與 Grok Bot 共用）。新寫或改寫前先讀 skill。事實只來自作者素材，缺的標「待補」去問，不湊字；文字稿經作者確認才改網站
-- 風土／飲食版面實作：有 `relatedPhotos`、`reflection`，或 `photo.objectFit === "contain"` 的章節走 essay。主圖先裁 4:3 WebP。相關圖最多 4 張。每日代表照若會被寬幅卡裁掉主體，檔案裁 16:9 並設 `photo.aspectRatio: "16 / 9"`。寫法、口吻、選圖細節見 skill
+- 寫這個網站的文章、版面、選圖與 Booking 連結一律照 `.cursor/skills/universum-travel-article/`（Cursor 與 Grok Bot 共用）。新寫或改寫前先讀 skill
 - SEO：build 預渲染每趟 meta（含 cover OG）＋行程／風土／飲食正文；shopping `noindex`；`/privacy.html` 進 sitemap 與 llms.txt；機器入口 `/llms.txt`、`/llms-full.txt`、`/trips/manifest.json`、`/trips/{id}/itinerary.json`；評估見 `docs/seo-assessment-2026-07-30.md`
 - JSON-LD：`scripts/prerender-trips.mjs` 在 `</head>` 前插入單段 `application/ld+json`（`@graph`）。行程／風土／飲食為 `BlogPosting`＋`BreadcrumbList`（章節空陣列時僅麵包屑）；首頁為 `WebSite`。站名常數 `js/site.js` `SITE_NAME`。發佈／更新日取自 `manifest.trips[].dates`（`trip`／`stories`／`food` 各 `{ published, modified }`，`YYYY-MM-DD`）；改某頁內容或 SEO 文案要手動更新對應 `modified`，純樣式或腳本不更新。缺填則 JSON-LD 不輸出日期
 

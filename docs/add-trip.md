@@ -50,7 +50,7 @@ Copy-Item -Recurse trips\_template trips\2027_義大利托斯卡尼_蜜月
 |------|------|
 | `hotelNote` | 選填；住宿總覽卡片說明（站距／賣點） |
 | `hotelBlurbTeaser` / `hotelBlurb` | 選填；精選住宿展開短評（`<details>`） |
-| `hotelUrl` | 選填；有才顯示「Booking.com 訂房」，沒有就不渲染按鈕。用 CJ 深層連結：網域 `www.kqzyfj.com`、路徑 `click-101911030-17293139`（PID `101911030`、AID `17293139`），查詢參數只留 `url`，值是 `encodeURIComponent` 過的乾淨繁中住宿頁（`.zh-tw.html`，不帶任何查詢參數）。揭露句只提 Booking.com。 |
+| `hotelUrl` | 選填；有才顯示「Booking.com 訂房」，沒有就不渲染按鈕。連結格式見 `.cursor/skills/universum-travel-article/` |
 | `hotelPhoto` | 選填；`{ src, alt, credit }` 住宿主圖（側圖卡；無則維持純文字列） |
 | `hotelPhotos` | 選填；展開內橫滑細節圖陣列（無陣列則不渲染細節列） |
 | `routeLabel` | 選填；路線動線 chip 短名（缺省取 `places` 最後一段） |
@@ -118,9 +118,8 @@ Copy-Item -Recurse trips\_template trips\2027_義大利托斯卡尼_蜜月
 
 ### 3. 加入照片（封面與每日代表照）
 
-照片流程與授權紀錄格式見 `ATTRIBUTIONS.md`。重點：
+照片放進 `trips/{id}/photos/`。選圖、裁切與授權寫法見 `.cursor/skills/universum-travel-article/`；授權紀錄格式見 `ATTRIBUTIONS.md`。
 
-- 不 hotlink；從 Wikimedia Commons 等免費來源下載後轉 WebP 放入 `trips/{id}/photos/`（封面寬 1600px、每日照片寬 1200px）
 - `meta.cover` 填封面（`src`、`alt`、`credit`）；`days[].photo` 填每日代表照（同欄位）
 - `meta.theme` 選填旅程色：`sakura`（櫻花粉）或 `ocean`（海洋藍），未填用預設蜜桃色
 - 每張照片都要在 `ATTRIBUTIONS.md` 補一列（作者、授權、來源連結）
@@ -163,18 +162,18 @@ Copy-Item -Recurse trips\_template trips\2027_義大利托斯卡尼_蜜月
 
 | 檔案 | 用途 |
 |------|------|
-| `photos/` | 行程封面與每日代表照（見下方照片慣例） |
+| `photos/` | 行程封面與每日代表照（見步驟 3） |
 
 規劃用 PDF／xlsx／筆記留在本機即可，勿放進 `trips/`（會被打進 `dist`）。
 
-`itinerary.json` 可含兩組獨立章節陣列（欄位相同：`theme`、`title`、`kicker`、`body`、`source`（`label` + `url`，優先日文官方站）、`photo`（同 day photo：`src`／`alt`／`credit`）；選填 `visit` 實訪備註，欄位見 skill 的 `references/spec.md`）：
+`itinerary.json` 可含兩組獨立章節陣列（欄位用途：`theme`、`title`、`kicker`、`body`、`source`、`photo`；選填 `visit`。寫法見 skill 的 `references/spec.md`）：
 
 | 陣列 | 頁面 | `theme` | 定位 |
 |------|------|---------|------|
 | `stories[]` | `/trips/{id}/stories.html` | `place`｜`history`｜`culture` | 景點、歷史與文化 |
 | `foods[]` | `/trips/{id}/food.html` | `food`｜`sake` | 食物與酒（含酒藏／地酒；`sake`＝酒） |
 
-寫法、流程、選圖與驗收照 [`.cursor/skills/universum-travel-article/`](../.cursor/skills/universum-travel-article/SKILL.md)。未填或空陣列顯示空狀態。建議各至少約 5 則；新圖須補 `ATTRIBUTIONS.md`。
+寫法、流程、選圖與驗收照 [`.cursor/skills/universum-travel-article/`](../.cursor/skills/universum-travel-article/SKILL.md)。未填或空陣列顯示空狀態。新圖須補 `ATTRIBUTIONS.md`。
 
 ### 6. 預覽
 
