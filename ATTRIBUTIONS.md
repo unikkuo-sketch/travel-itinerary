@@ -1,9 +1,8 @@
 # 素材與授權 ATTRIBUTIONS
 
-本站照片皆下載自 Wikimedia Commons 後自架（不 hotlink），統一縮圖並轉為 WebP 格式。
-所有圖片的修改內容：縮小尺寸、轉檔 WebP、依版面比例裁切顯示（CSS `object-fit: cover`）。
+本檔只記照片授權與來源。選圖、裁切、尺寸與重量見 `.cursor/skills/universum-travel-article/`。
 
-CC BY / CC BY-SA 圖片依授權條款標示作者、來源與授權；CC BY-SA 圖片之衍生檔案（本 repo 內的 WebP 檔）同樣以相同授權釋出。
+本站照片自架，不 hotlink。CC BY / CC BY-SA 圖片依授權條款標示作者、來源與授權；CC BY-SA 圖片之衍生檔案（本 repo 內的 WebP 檔）同樣以相同授權釋出。
 
 ## 站台共用
 
@@ -13,7 +12,7 @@ CC BY / CC BY-SA 圖片依授權條款標示作者、來源與授權；CC BY-SA 
 
 ## trips/2026_日本熱海長瀞_家族旅遊/photos/
 
-2026-09-30：改以下載區已分好的 zip。明治神宮、熱海布丁刪除（含購物清單）。封面與每日裁 16:9，風土／飲食／住宿展開圖裁 4:3，住宿封面裁 3:4 對齊縮圖。池袋兩晚沒有照片。
+2026-09-30：改以下載區已分好的 zip。明治神宮、熱海布丁刪除（含購物清單）。封面與每日裁 16:9，風土／飲食／住宿展開圖裁 4:3，住宿封面裁 3:4 對齊縮圖。池袋兩晚沒有照片。此段是當日裁切紀錄；現行選圖、裁切、尺寸以 `.cursor/skills/universum-travel-article/` 為準。
 
 | 檔案 | 內容 | 作者 | 授權 | 來源 |
 |---|---|---|---|---|
@@ -385,8 +384,8 @@ CC BY / CC BY-SA 圖片依授權條款標示作者、來源與授權；CC BY-SA 
 
 ## 新增圖片時的紀錄格式
 
-1. 優先從 [Wikimedia Commons](https://commons.wikimedia.org/) 挑選，逐張確認授權（CC0 / CC BY / CC BY-SA / Public domain 可用；避免 NC / ND）。
-2. 下載原檔後轉為 WebP：封面寬 1600px、每日照片寬 1200px，品質以檔案 < 400KB 為原則。
-3. 放入 `trips/{id}/photos/`（行程照片）或 `public/images/`（站台共用）。
-4. 在本檔對應表格新增一列：檔案、內容、作者、授權（附條款連結）、來源（附原始頁面連結）。
-5. 在 `itinerary.json` 的 `meta.cover.credit` 或 `days[].photo.credit` 填入「作者 / 授權」字串，前端會顯示於圖片角落。
+1. 選圖、裁切、尺寸與重量見 `.cursor/skills/universum-travel-article/`。外站素材逐張確認授權（CC0 / CC BY / CC BY-SA / Public domain 可用；避免 NC / ND）。
+2. 依 skill 處理後放入 `trips/{id}/photos/`（行程照片）或 `public/images/`（站台共用）。
+3. 在本檔對應表格新增一列：檔案、內容、作者、授權（附條款連結）、來源（附原始頁面連結）。
+4. 在 `itinerary.json` 的 `meta.cover.credit` 或 `days[].photo.credit` 填入「作者 / 授權」字串，前端會顯示於圖片角落。
+

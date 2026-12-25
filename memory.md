@@ -30,6 +30,7 @@
 ## 近期
 
 - 2026-12-25：新增共用文章 skill `.cursor/skills/universum-travel-article/`，融合 Grok Bot 技能與 12/23 風土／飲食規格。Cursor 與 Grok Bot 寫稿都讀這份。重複的 `docs/stories-food-spec.md` 已刪，內容在 skill。同日補規則漏洞：加長仍不湊字、店名日期不一致先問、交稿前對 checklist、做不到的同步標未執行；流程只留 SKILL.md；刪 `references/sources.md`。`AGENTS.md` 與 `docs/add-trip.md` 的版面／選圖／Booking 規格改為指向 skill。`check:affiliate` 不再寫死 8 條清單
+- 2026-12-25：照片品質規格已併入 skill；舊圖與版面實作仍待後續
 - 2026-12-23：新增風土／飲食文章規格書 `docs/stories-food-spec.md`，融合 12/22 文章定稿。作者同意後開發目錄、兩頁互連、實訪備註（`visit`）、正文分段，共用 `js/chapters.js`；取代 11/08「不新增風土↔飲食」。既有文章內容未改，分段與備註等新稿填入才會出現
 - 2026-12-16：資安修補。Vite 7.3.8 與 rollup／postcss／picomatch／nanoid／source-map-js 升到 audit 0；`vercel.json` 加 CSP／HSTS／nosniff／Referrer／frame／Permissions-Policy（強制 CSP，放行 gtag、Google Fonts、OpenFreeMap）。`days[].tips` 與 `day.id` 先跳脫，只還原 `<strong>`。稻庭烏龍來源維持 http（對方 https 憑證名稱不符，改回可開啟的網址）。新增 `/privacy.html`：只說明 GA4 匯總流量與 Google 選擇退出，gtag 仍進站即載入、無同意視窗；頁尾連結。sitemap／llms 收入隱私頁
 - 2026-11-30：規則對照（pull `45e9dfc` 後）。補 `check:affiliate` script；AGENTS／README 對齊 OpenFreeMap、CJ 住宿連結、`check:nav`／`check:affiliate`；決策獨立檔 `2026-11-08-openfreemap-basemap`、`2026-11-12-booking-cj-affiliate`；`check-nav` 改可解析 Windows Chrome／`CHROME_PATH`；清靜態導航待辦（#49 已合併）。驗證：`npm run check`、`check:affiliate`、`build`＋`preview`＋`check:nav`（686／0）通過。portable-project 四件套齊；traveling 不在 agent-status registry（不寫 dashboard）
@@ -41,7 +42,7 @@
 
 ## 決策
 
-有獨立檔：`docs/decisions/2026-07-25-public-vercel.md`、`2026-07-30-seo-assessment.md`、`2026-07-31-seo-phase-1-2.md`、`2026-08-14-google-analytics.md`、`2026-11-08-openfreemap-basemap.md`、`2026-11-12-booking-cj-affiliate.md`、`2026-12-23-stories-food-spec.md`、`2026-12-25-universum-travel-article-skill.md`。
+有獨立檔：`docs/decisions/2026-07-25-public-vercel.md`、`2026-07-30-seo-assessment.md`、`2026-07-31-seo-phase-1-2.md`、`2026-08-14-google-analytics.md`、`2026-11-08-openfreemap-basemap.md`、`2026-11-12-booking-cj-affiliate.md`、`2026-12-23-stories-food-spec.md`、`2026-12-25-universum-travel-article-skill.md`、`2026-12-25-photo-quality-spec.md`。
 
 其餘（一行索引，細節曾寫於本檔舊版）：
 
