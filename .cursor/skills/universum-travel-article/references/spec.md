@@ -6,7 +6,7 @@
 
 | 頁 | 網址 | 資料 |
 |---|---|---|
-| 行程頁 | `/trips/{id}/` | meta、tickets、overview、days、budget、map、weather、events |
+| 行程頁 | `/trips/{id}/` | meta、tickets、overview、days、budget、map、weather、events、faq |
 | 景點／風土頁 | `/trips/{id}/stories.html` | `stories[]`（theme：place／history／culture） |
 | 美食頁 | `/trips/{id}/food.html` | `foods[]`（theme：food／sake） |
 | 購物頁（不收錄） | `shopping.html?trip=` | `shopping.recommendations` |
@@ -28,10 +28,11 @@
 | 每日行程 | `days[]` | timeline、tips、photo |
 | 預算 | `budget` | 每人 NT$ 字串；partySize 不顯示 |
 | 路線圖 | `map.locations[]` | name、number、day、coords |
+| 行程重點問答 | `faq[]` | 選填。每則 `{ q, a }`；`q` 為問題，`a` 為一句或字串陣列。有內容才顯示「行程重點問答」。答案只用頁面或素材已有的事實 |
 
 ## 風土頁與美食頁
 
-適用 `stories[]` 與 `foods[]`。新文章與改寫舊文章都照這節做。一章只寫一個地方、一家店或一樣東西。每頁建議至少 5 則。
+適用 `stories[]` 與 `foods[]`。新文章與改寫舊文章都照這節做。一章只寫一個地方、一家店或一樣東西。可以在正文比較別家，但不能把兩家店合成一章。每頁建議至少 5 則。
 
 ### 閱讀順序
 
@@ -136,25 +137,13 @@
 
 ## 聯盟連結
 
-- Booking.com 用 CJ 格式：`https://www.kqzyfj.com/click-101911030-17293139?url=` 加上編碼後的乾淨繁中住宿頁（`.zh-tw.html`）。
+- Booking.com 用 CJ 深層連結：網域 `www.kqzyfj.com`、路徑 `click-101911030-17293139`（PID `101911030`、AID `17293139`），查詢參數只留 `url`，值是 `encodeURIComponent` 過的乾淨繁中住宿頁（`.zh-tw.html`）。
 - 住宿頁網址不帶 gclid、label、aid 或任何查詢參數。
 - 完全不用 Agoda；沒有 Booking 頁的住宿不放訂房按鈕。
 - 揭露句只提 Booking.com。
 - KKday 目前不放。
 
-## 流程
-
-1. 收素材。列出這趟真的去過、吃過的章，每章對好照片與筆記，缺的列成問題。
-2. 查搜尋需求（新的一趟，或要改標題、說明時）。
-3. 寫文字稿，缺的標「待補」。
-4. 作者確認文字稿。確認前不改網站。改寫舊章則附改前、改後對照。
-5. 填 `itinerary.json`，更新 `manifest.json` 對應 `modified`；新的一趟則填 `published`。
-6. 開預覽 PR，不直接推 `main`。指令見 `docs/add-trip.md` 第 7 步。
-7. 驗收。對照 checklist。
-8. 作者看預覽，說「合併」才上線。
-9. 上線後檢查正式站。
-
-IG 草稿、PTT／背包客棧評估與 Notion 同步照團隊共同規則。
+流程只寫在 `SKILL.md`。
 
 ## 禁止事項
 
