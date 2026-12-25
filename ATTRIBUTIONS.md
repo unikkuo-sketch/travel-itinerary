@@ -87,7 +87,7 @@ CC BY / CC BY-SA 圖片依授權條款標示作者、來源與授權；CC BY-SA 
 
 ## trips/2026_日本青森仙台秋田_家族旅遊/photos/
 
-2026-09-29：風土與飲食改以下載區已分好的 zip 為準，每則 1 張主圖 + 2 張相關圖，裁成 4:3。住宿只補松島「ホテル壮観」。七夕、Shiny、陸奥八仙沒有對應資料夾，沿用原檔。未再引用、檔暫留：`story-kanto.webp`、`food-gyutan.webp`、`food-koiwai-dairy.webp`、`food-hasshoku.webp`、`food-hasshoku-sign.webp`、`food-morioka-noodles.webp`、`food-inaniwa-udon.webp`。
+2026-09-29：風土與飲食改以下載區已分好的 zip 為準，每則 1 張主圖 + 2 張相關圖，裁成 4:3。住宿只補松島「ホテル壮観」。七夕、Shiny、陸奥八仙沒有對應資料夾，沿用原檔。未再引用的舊檔已刪除。
 
 2026-09-29 細節：松島飯店封面改夜間館舍 16:9，展開多海鮮丼與房門；Day 3／5／6／8 改 16:9，讓寬幅行程卡主體留在框內。
 
@@ -104,15 +104,8 @@ CC BY / CC BY-SA 圖片依授權條款標示作者、來源與授權；CC BY-SA 
 | `day6.webp` | 角館武家屋敷黑板塀街道（16:9） | 宇宙碎片拍攝 | 本人拍攝 | 下載區「角館武家屋敷」 |
 | `day7.webp` | 松島灣的松樹、小亭與水面（裁掉上方天空，讓小亭與水面留在行程寬幅裡） | 宇宙碎片拍攝 | 本人拍攝 | 本趟旅程自拍照（相簿整包，2026-08-06） |
 | `day8.webp` | 瑞鳳殿匾額（16:9，匾額置中） | 宇宙碎片拍攝 | 本人拍攝 | 下載區「瑞鳳殿」 |
-| `story-kanto.webp` | 秋田竿燈祭夜空燈籠竿（裁掉下方觀眾） | 宇宙碎片拍攝 | 本人拍攝 | 本趟旅程自拍照（相簿整包，2026-08-04） |
-| `story-tazawako.webp` | 田澤湖湖面與周邊山景 | 掬茶 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Lake_Tazawa_20170709.jpg) |
-| `food-gyutan.webp` | 善治郎炭烤牛舌、高麗菜與漬菜 | 宇宙碎片拍攝 | 本人拍攝 | 本趟旅程自拍照（相簿整包，2026-07-31） |
-| `food-koiwai-dairy.webp` | 小岩井農場優格、牛乳與冰淇淋 | 宇宙碎片拍攝 | 本人拍攝 | 本趟旅程自拍照（沿用原檔；整包沒有更清楚的乳製品特寫） |
-| `food-hasshoku.webp` | 八食中心帆立貝刺身 | 宇宙碎片拍攝 | 本人拍攝 | 本趟旅程自拍照（相簿整包，2026-08-03） |
-| `food-morioka-noodles.webp` | ぴょんぴょん舎盛岡冷麺 | 宇宙碎片拍攝 | 本人拍攝 | 本趟旅程自拍照（相簿整包，2026-08-01） |
 | `food-shiny-apple.webp` | Shiny 青森蘋果氣泡果汁 | 宇宙碎片拍攝 | 本人拍攝 | 本趟旅程自拍照（沿用原檔；整包沒有更清楚的橫式瓶照） |
 | `food-hassen.webp` | 八戶酒造陸奥八仙特別純米 | 宇宙碎片拍攝 | 本人拍攝 | 本趟旅程自拍照（沿用原檔；整包沒有這支酒瓶的更清楚特寫） |
-| `food-inaniwa-udon.webp` | 角館ふきや比內地雞親子丼與稻庭烏龍 | 宇宙碎片拍攝 | 本人拍攝 | 本趟旅程自拍照（相簿整包，2026-08-05） |
 | `story-morioka-brick.webp` | 岩手銀行赤煉瓦館鐘樓與紅磚立面 | 宇宙碎片拍攝 | 本人拍攝 | 下載區「盛岡市區(八幡宮+瓦煉)」 |
 | `story-morioka-hachiman.webp` | 盛岡八幡宮拜殿與朱欄 | 宇宙碎片拍攝 | 本人拍攝 | 下載區「盛岡市區(八幡宮+瓦煉)」 |
 | `story-morioka-hall.webp` | 赤煉瓦館內部木造挑高大廳 | 宇宙碎片拍攝 | 本人拍攝 | 下載區「盛岡市區(八幡宮+瓦煉)」 |
@@ -167,7 +160,6 @@ CC BY / CC BY-SA 圖片依授權條款標示作者、來源與授權；CC BY-SA 
 | `food-afactory-bridge.webp` | A-FACTORY 與青森灣大橋 | 宇宙碎片拍攝 | 本人拍攝 | 下載區「A Factory」 |
 | `food-afactory-counter.webp` | Gelato Natura Due 櫃檯 | 宇宙碎片拍攝 | 本人拍攝 | 下載區「A Factory」 |
 | `food-hasshoku-scallop.webp` | 八食中心帆立貝刺身 | 宇宙碎片拍攝 | 本人拍攝 | 下載區「八食中心」 |
-| `food-hasshoku-sign.webp` | 八食市場壽司木招牌（改用魚攤後暫留） | 宇宙碎片拍攝 | 本人拍攝 | 下載區「八食中心」 |
 | `food-hasshoku-stall.webp` | 八食中心魚攤與價牌 | 宇宙碎片拍攝 | 本人拍攝 | 下載區「八食中心」 |
 | `food-hasshoku-sashimi.webp` | 八食中心綜合刺身 | 宇宙碎片拍攝 | 本人拍攝 | 下載區「八食中心」 |
 | `food-nagaya.webp` | 秋田長屋酒場刺身拼盤 | 宇宙碎片拍攝 | 本人拍攝 | 下載區「秋田長屋酒場」 |
@@ -279,16 +271,13 @@ CC BY / CC BY-SA 圖片依授權條款標示作者、來源與授權；CC BY-SA 
 
 | 檔案 | 內容 | 作者 | 授權 | 來源 |
 |---|---|---|---|---|
-| `cover.webp` | 天狗山夜景／港灣燈火（與 `cover-tenguyama-harbor-tight.webp` 同檔） | 宇宙碎片拍攝 | 本人拍攝 | 本趟旅程自拍照（覆寫原日之出薰衣草第三方圖，避免舊路徑誤用；hub／`meta.cover` 正式路徑見 harbor-tight） |
 | `cover-tenguyama-harbor-tight.webp` | 天狗山夜景／港灣燈火 | 宇宙碎片拍攝 | 本人拍攝 | 本趟旅程自拍照（`meta.cover`／`trips/manifest.json` hub 縮圖） |
-| `cover-tenguyama-night.webp` | 小樽天狗山夜景展望：港灣與街燈（舊藍調暮色裁） | 宇宙碎片拍攝 | 本人拍攝 | 本趟旅程自拍照（已由 harbor-tight 取代 `meta.cover`；檔案暫留） |
 | `day1.webp` | 登別地獄谷日間硫氣谷與木棧道空景 | 宇宙碎片拍攝 | 本人拍攝 | 本趟旅程自拍照 |
 | `day2.webp` | 北海道神宮本殿 | 宇宙碎片拍攝 | 本人拍攝 | 本趟旅程自拍照 |
 | `day3.webp` | 小樽運河 | 宇宙碎片拍攝 | 本人拍攝 | 本趟旅程自拍照 |
 | `day4.webp` | 札幌大通公園 | redlegsfan21 | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Odori_Park_(15982613668).jpg) |
 | `day5.webp` | 富田農場花田 | Douglas Perkins | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Farm_Tomita_1.jpg) |
 | `day6.webp` | 美瑛白金青池 | AndyLeungHK | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Shirogane_Blue_Pond,_Biei,_Hokkaido_Japan.jpg) |
-| `day7.webp` | 定山溪大橋 | t-konno | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:%E5%AE%9A%E5%B1%B1%E6%B8%93%E5%A4%A7%E6%A9%8B%EF%BC%88Jozankei_Ohashi%EF%BC%89_-_panoramio.jpg)（已自 day7 hero／`stories[]` 定山溪主圖卸下；檔案暫留） |
 | `day8.webp` | 新千歲機場航廈 | 663highland | [CC BY 2.5](https://creativecommons.org/licenses/by/2.5/) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Hokkaido_New_Chitose_Airport13n4272.jpg) |
 | `jozankei-hotel-exterior.webp` | 定山溪豪景飯店外觀 | 宇宙碎片拍攝 | 本人拍攝 | 本趟旅程自拍照（住宿主圖 `hotelPhoto`；`stories[].relatedPhotos`） |
 | `jozankei-kaiseki-zensai.webp` | 定山溪豪景懷石前菜 | 宇宙碎片拍攝 | 本人拍攝 | 本趟旅程自拍照（`hotelPhotos`） |
@@ -315,35 +304,25 @@ CC BY / CC BY-SA 圖片依授權條款標示作者、來源與授權；CC BY-SA 
 | `torifito-room-beds.webp` | 雙床與館內睡衣 | 宇宙碎片拍攝 | 本人拍攝 | 本趟旅程自拍照（`hotelPhotos`） |
 | `torifito-lobby-lounge.webp` | 大廳休憩窗景 | 宇宙碎片拍攝 | 本人拍攝 | 本趟旅程自拍照（`hotelPhotos`） |
 | `torifito-lobby-entrance.webp` | 大廳入口 | 宇宙碎片拍攝 | 本人拍攝 | 本趟旅程自拍照（`hotelPhotos`） |
-| `story-hokudai.webp` | 北海道大學札幌農學校演武場（時計台） | 十字軍ちゃん | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Hokkaido_University_clocktower.jpg)（已自 `stories[]`／`days[].photos` 卸下；檔案暫留） |
-| `story-tenguyama.webp` | 小樽天狗山夜景展望 | 宇宙碎片拍攝 | 本人拍攝 | 本趟旅程自拍照（已由高解析 `story-tenguyama-night.webp` 取代；檔案暫留） |
 | `story-tenguyama-night.webp` | 天狗山夜景／港灣燈火（與 harbor-tight 同裁） | 宇宙碎片拍攝 | 本人拍攝 | 本趟旅程自拍照（day3 gallery／`stories[].relatedPhotos`；已與封面緊裁同步） |
-| `story-otaru-warehouse.webp` | 小樽運河北日本倉庫特寫 | 宇宙碎片拍攝 | 本人拍攝 | 本趟旅程自拍照（目前未掛 related；檔案保留） |
 | `story-otaru-canal-panorama.webp` | 小樽運河全景（瓦斯燈／步道） | 宇宙碎片拍攝 | 本人拍攝 | 本趟旅程自拍照（目前未掛 related；檔案保留） |
 | `story-jigokudani-sign.webp` | 登別地獄谷木製園區標示牌（支笏洞爺國立公園） | 宇宙碎片拍攝 | 本人拍攝 | 本趟旅程自拍照（`stories[].relatedPhotos`） |
 | `story-jigokudani-night.webp` | 登別地獄谷夜間展望台燈照岩壁 | 宇宙碎片拍攝 | 本人拍攝 | 本趟旅程自拍照（`stories[].relatedPhotos`） |
 | `story-otaru-rokkatei.webp` | 小樽堺町六花亭石倉外觀與店招 | 宇宙碎片拍攝 | 本人拍攝 | 本趟旅程自拍照（`stories[].relatedPhotos`） |
-| `story-otaru-steam-clock.webp` | 小樽蒸汽鐘與音樂盒館磚牆 | 宇宙碎片拍攝 | 本人拍攝 | 本趟旅程自拍照（已自小樽 `stories[].relatedPhotos` 卸下以湊慣例 A 總數 3；檔案暫留） |
 | `story-furano-valley-overview.webp` | 富良野谷地綠黃田塊與遠山全景 | 宇宙碎片拍攝 | 本人拍攝 | 本趟旅程自拍照（`stories[].relatedPhotos` 丘陵） |
 | `story-hokudai-building.webp` | 北海道大學校園歷史洋館 | 宇宙碎片拍攝 | 本人拍攝 | 本趟旅程自拍照（`stories[].photo`／day2 gallery） |
 | `story-hokudai-cafeteria-meal.webp` | 北海道大學中央食堂定食盤 | 宇宙碎片拍攝 | 本人拍攝 | 本趟旅程自拍照（`stories[].relatedPhotos`） |
 | `story-hokudai-yogurt.webp` | 北大マルシェ North Plain Farm 有機優格 | 宇宙碎片拍攝 | 本人拍攝 | 本趟旅程自拍照（`stories[].relatedPhotos`） |
-| `story-hokudai-stream.webp` | 北海道大學校園溪流 | 宇宙碎片拍攝 | 本人拍攝 | 本趟旅程自拍照（已自北大 `stories[].relatedPhotos` 卸下；檔案暫留） |
 | `story-jingu-gate.webp` | 北海道神宮參道門與廣場 | 宇宙碎片拍攝 | 本人拍攝 | 本趟旅程自拍照 |
 | `story-jingu-courtyard.webp` | 北海道神宮境內庭院 | 宇宙碎片拍攝 | 本人拍攝 | 本趟旅程自拍照 |
-| `story-jozankei-river.webp` | 定山溪河谷 | 宇宙碎片拍攝 | 本人拍攝 | 本趟旅程自拍照（已自 day7／定山溪主圖卸下；檔案暫留） |
 | `story-jozankei-waterfall.webp` | 定山溪森林溪瀑 | 宇宙碎片拍攝 | 本人拍攝 | 本趟旅程自拍照（day7 hero／`stories[].photo`） |
 | `story-jozankei-river-centered.webp` | 定山溪河谷（置中構圖） | 宇宙碎片拍攝 | 本人拍攝 | 本趟旅程自拍照（`stories[].relatedPhotos`） |
 | `story-furano-wine.webp` | 富良野葡萄酒工房酒窖 | 宇宙碎片拍攝 | 本人拍攝 | 本趟旅程自拍照（`foods[].photo`／day5 gallery／shopping） |
 | `story-furano-hills-valley.webp` | 富良野盆地綠黃田塊與遠山丘陵全景 | 宇宙碎片拍攝 | 本人拍攝 | 本趟旅程自拍照（`stories[].photo`） |
 | `story-furano-hills-bridge.webp` | 富良野橋上遠望谷地綠意與遠山 | 宇宙碎片拍攝 | 本人拍攝 | 本趟旅程自拍照（`stories[].relatedPhotos`） |
-| `food-letao.webp` | LeTAO 小樽本店（檔名／舊 credit 為外觀；實際像素為店內蒙布朗，credit mismatch） | 663highland | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:220721_LeTAO_Otaru_Hokkaido_Japan02s3.jpg)（已自 `foods[]`／day3 gallery 卸下；檔案暫留） |
-| `food-letao-double-cheese-plate.webp` | 小樽 LeTAO 本店甜點拼盤：雙層起司蛋糕、草莓塔與哈密瓜蛋糕 | 宇宙碎片拍攝 | 本人拍攝 | 本趟旅程自拍照（已自 `foods[]` 主圖卸下；三件拼盤構圖偏散，檔案暫留） |
 | `food-letao-strawberry-hero.webp` | 小樽 LeTAO 草莓塔（圓塔置中） | 宇宙碎片拍攝 | 本人拍攝 | 本趟旅程自拍照（`foods[].photo`／day3 gallery） |
 | `food-letao-double-fromage-hero.webp` | 小樽 LeTAO 雙層起司蛋糕（Double Fromage） | 宇宙碎片拍攝 | 本人拍攝 | 本趟旅程自拍照（`foods[].relatedPhotos`；構圖待重裁，本輪不作主圖） |
-| `food-letao-strawberry-centered.webp` | 小樽 LeTAO 草莓塔（偏心構圖，已拒用） | 宇宙碎片拍攝 | 本人拍攝 | 本趟旅程自拍照（未掛 `foods[]`；檔案暫留） |
 | `food-letao-montblanc-plate.webp` | 小樽 LeTAO 本店盤面：蒙布朗、雙層起司蛋糕與水果果凍杯 | 宇宙碎片拍攝 | 本人拍攝 | 本趟旅程自拍照（`foods[].relatedPhotos`） |
-| `food-kani.webp` | 北海道蟹飯丼 | woinary | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Kani_meshi_don_by_woinary_in_New_Chitose_Airport,_Hokkaido.jpg)（已自 `foods[]`／day4 gallery 卸下；檔案暫留） |
 | `food-kani-legs.webp` | 開陽亭蟹腳與蟹鉗盤 | 宇宙碎片拍攝 | 本人拍攝 | 本趟旅程自拍照（`foods[].photo`／day4 gallery） |
 | `food-kani-kegani.webp` | 開陽亭毛蟹盤（蟹肉與蟹味噌） | 宇宙碎片拍攝 | 本人拍攝 | 本趟旅程自拍照（`foods[].relatedPhotos`） |
 | `food-kani-sashimi.webp` | 開陽亭刺身拼盤：蝦、雲丹與白身 | 宇宙碎片拍攝 | 本人拍攝 | 本趟旅程自拍照（`foods[].relatedPhotos`） |
@@ -352,23 +331,15 @@ CC BY / CC BY-SA 圖片依授權條款標示作者、來源與授權；CC BY-SA 
 | `food-kani-kinki.webp` | 開陽亭金目鯛烤魚 | 宇宙碎片拍攝 | 本人拍攝 | 本趟旅程自拍照（day4 gallery；非 foods related） |
 | `food-kani-oyster.webp` | 開陽亭生蠔 | 宇宙碎片拍攝 | 本人拍攝 | 本趟旅程自拍照（day4 gallery；非 foods related） |
 | `food-kani-scallop.webp` | 開陽亭扇貝殼料理 | 宇宙碎片拍攝 | 本人拍攝 | 本趟旅程自拍照（day4 gallery；非 foods related） |
-| `food-soup-curry.webp` | 札幌湯咖哩 | Koichi Oda | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:A_soup_curry_dish_in_Sapporo_-_Flickr_-_odako1.jpg)（已自 `foods[]` 卸下，檔案暫留） |
-| `food-jingisukan.webp` | 成吉思汗烤羊肉 | Raita Futo | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Jingisukan_(46537378761).jpg)（已自 `foods[]`／day6 gallery 卸下；檔案暫留） |
-| `food-jingisukan-cooking.webp` | 旭川ひつじ家成吉思汗鐵鍋烤羊肉與豆芽洋蔥 | 宇宙碎片拍攝 | 本人拍攝 | 本趟旅程自拍照（已由 `food-jingisukan-main-fix.webp` 取代主圖；檔案暫留） |
 | `food-jingisukan-main-fix.webp` | 旭川ひつじ家成吉思汗鐵鍋烤羊肉 | 宇宙碎片拍攝 | 本人拍攝 | 本趟旅程自拍照（`foods[].photo`／day6 gallery） |
-| `food-jingisukan-grill.webp` | 旭川ひつじ家成吉思汗鐵鍋（空鍋） | 宇宙碎片拍攝 | 本人拍攝 | 本趟旅程自拍照（已自 `foods[].relatedPhotos` 卸下；檔案暫留） |
-| `food-jingisukan-plate-meat.webp` | ひつじ家羊肉生肉盤 | 宇宙碎片拍攝 | 本人拍攝 | 本趟旅程自拍照（已自 `foods[].relatedPhotos` 卸下：與 plate 近複；檔案暫留） |
-| `food-jingisukan-plate.webp` | ひつじ家羊肉盤（プレミアムサフォーク） | 宇宙碎片拍攝 | 本人拍攝 | 本趟旅程自拍照（已自 `foods[].relatedPhotos` 卸下：與 plate-meat 近複；檔案暫留） |
 | `food-jingisukan-lettuce-meat.webp` | ひつじ家成吉思汗：生菜與烤羊肉 | 宇宙碎片拍攝 | 本人拍攝 | 本趟旅程自拍照（`foods[].relatedPhotos`） |
 | `food-jingisukan-meat-close2.webp` | ひつじ家羊肉生肉特寫 | 宇宙碎片拍攝 | 本人拍攝 | 本趟旅程自拍照（`foods[].relatedPhotos`） |
 | `food-takasago-main.webp` | 旭川高砂酒造館內旭高砂招牌與酒瓶牆 | 宇宙碎片拍攝 | 本人拍攝 | 本趟旅程自拍照（`foods[].photo`） |
 | `food-takasago-exterior.webp` | 高砂酒造外觀與國士無雙暖簾 | 宇宙碎片拍攝 | 本人拍攝 | 本趟旅程自拍照（`foods[].relatedPhotos`） |
 | `food-takasago-tasting.webp` | 高砂酒造直賣店旭神威與試飲杯 | 宇宙碎片拍攝 | 本人拍攝 | 本趟旅程自拍照（`foods[].relatedPhotos`） |
-| `food-furano-cheese.webp` | 富良野起司工廠起司 | Adam Jones | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Wine_Cheddar_Brand_of_Furano_Cheese_-_Cheese_Factory_-_Furano_-_Hokkaido_-_Japan_(48012225498).jpg)（已自 `foods[]`／day5 gallery 卸下；檔案暫留） |
 | `food-furano-cheese-exterior.webp` | 富良野起司工廠外觀與「富良野チーズ工房」招牌 | 宇宙碎片拍攝 | 本人拍攝 | 本趟旅程自拍照（`foods[].photo`／day5 gallery／shopping） |
 | `food-furano-cheese-pizza.webp` | 富良野起司工廠披薩 | 宇宙碎片拍攝 | 本人拍攝 | 本趟旅程自拍照（`foods[].relatedPhotos`） |
 | `food-furano-cheese-softserve.webp` | 富良野起司工廠鮮奶霜淇淋甜筒 | 宇宙碎片拍攝 | 本人拍攝 | 本趟旅程自拍照（`foods[].relatedPhotos`） |
-| `food-furano-cheese-cow.webp` | 富良野起司工廠館內荷斯坦乳牛模型與工房木牌 | 宇宙碎片拍攝 | 本人拍攝 | 本趟旅程自拍照（已自 `foods[].relatedPhotos` 卸下以湊慣例 A 總數 3；檔案暫留） |
 | `food-furano-wine-tasting.webp` | Chateau Furano 有料試飲角與自動斟酒機 | 宇宙碎片拍攝 | 本人拍攝 | 本趟旅程自拍照（`foods[].relatedPhotos`） |
 | `food-furano-wine-barrel.webp` | ふらのワイン木桶與試飲龍頭 | 宇宙碎片拍攝 | 本人拍攝 | 本趟旅程自拍照（`foods[].relatedPhotos`） |
 
