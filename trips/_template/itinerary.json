@@ -67,7 +67,7 @@
       "theme": "place",
       "title": "亮點名稱",
       "kicker": "地區・地名",
-      "body": "第一人稱遊記，寫法見 docs/stories-food-spec.md。目標 180–400 字，素材不夠就寫短。",
+      "body": "第一人稱遊記，寫法見 .cursor/skills/universum-travel-article/ 與 docs/stories-food-spec.md。目標 180–400 字，素材不夠就寫短。",
       "visit": { "when": "第幾天、什麼時段", "ordered": "實際走的路線", "wait": "人潮或預約", "paid": "門票", "tip": "給後來的人的提醒" },
       "source": { "label": "官方來源名稱", "url": "https://example.com/" },
       "photo": {
@@ -82,7 +82,7 @@
       "theme": "food",
       "title": "店名＋品項",
       "kicker": "地區・品名",
-      "body": "第一人稱遊記，寫法見 docs/stories-food-spec.md。寫點了什麼、好吃在哪、跟哪家比。",
+      "body": "第一人稱遊記，寫法見 .cursor/skills/universum-travel-article/ 與 docs/stories-food-spec.md。寫點了什麼、好吃在哪、跟哪家比。",
       "visit": { "when": "第幾天、什麼時段", "ordered": "實際點的品項", "wait": "排隊或預約", "paid": "這趟的花費", "tip": "給後來的人的提醒" },
       "source": { "label": "官方來源名稱", "url": "https://example.com/" },
       "photo": {
@@ -95,7 +95,7 @@
       "theme": "sake",
       "title": "地酒或酒藏",
       "kicker": "地區・酒造名",
-      "body": "第一人稱遊記，寫法見 docs/stories-food-spec.md。寫喝了哪支、口感、值不值得帶。",
+      "body": "第一人稱遊記，寫法見 .cursor/skills/universum-travel-article/ 與 docs/stories-food-spec.md。寫喝了哪支、口感、值不值得帶。",
       "source": { "label": "官方來源名稱", "url": "https://example.com/" },
       "photo": {
         "src": "photos/cover.webp",
