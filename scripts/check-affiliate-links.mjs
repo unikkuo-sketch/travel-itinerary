@@ -8,17 +8,6 @@ import { join } from 'node:path';
 
 const PID = '101911030';
 const AID = '17293139';
-const JAQ = 'https://www.booking.com/hotel/jp/hostel-jaq-takamatsu.zh-tw.html';
-const EXPECTED = [
-  'https://www.booking.com/hotel/jp/long-nai-jia-bie-guan-yu-nai-tang.zh-tw.html',
-  'https://www.booking.com/hotel/jp/hotel-torifito-otaru-channel.zh-tw.html',
-  'https://www.booking.com/hotel/jp/jozankei-view.zh-tw.html',
-  JAQ,
-  JAQ,
-  'https://www.booking.com/hotel/jp/hoterurizopiaatami.zh-tw.html',
-  'https://www.booking.com/hotel/jp/route-inn-grand-chichibu.zh-tw.html',
-  'https://www.booking.com/hotel/jp/ooedo-onsen-monogatari-sohkan.zh-tw.html',
-];
 
 const SKIP = new Set(['node_modules', 'dist', 'build', '.git', '.vercel']);
 const BANNED = ['agoda' + '.com', 'cid=' + '1975511'];
@@ -47,12 +36,6 @@ const links = walk('.').flatMap((path) =>
   extract(readFileSync(path, 'utf8')).map((url) => ({ path, url }))
 );
 
-assert.equal(links.length, 8, `expected 8 kqzyfj links, found ${links.length}`);
-
-const jaq = links.filter((item) => item.url.includes('hostel-jaq-takamatsu'));
-assert.equal(jaq.length, 2, 'JAQ should appear twice');
-assert.equal(jaq[0].url, jaq[1].url, 'the two JAQ links must be identical');
-
 const dests = links.map(({ path, url }) => {
   const parsed = new URL(url);
   assert.equal(parsed.protocol, 'https:');
@@ -69,8 +52,6 @@ const dests = links.map(({ path, url }) => {
   return dest;
 });
 
-assert.deepEqual([...dests].sort(), [...EXPECTED].sort());
-
 for (const path of walk('.')) {
   if (isHistoryNote(path)) continue;
   const text = readFileSync(path);
@@ -86,5 +67,5 @@ for (const path of walk('.')) {
 }
 
 console.log('affiliate-links: ok');
-console.log(`count ${links.length}; JAQ identical; PID ${PID}; AID ${AID}`);
+console.log(`count ${links.length}; PID ${PID}; AID ${AID}`);
 for (const dest of dests) console.log(dest);

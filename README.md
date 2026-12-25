@@ -58,7 +58,7 @@ traveling/                 # 根目錄：共用程式、Hub、建置設定
 
 ## 新增行程
 
-見 [docs/add-trip.md](docs/add-trip.md)。
+見 [docs/add-trip.md](docs/add-trip.md)。寫文章照 [`.cursor/skills/universum-travel-article/`](.cursor/skills/universum-travel-article/SKILL.md)。
 
 命名：`{西元年}_{地區}_{性質}`，例如 `2027_泰國曼谷清邁_朋友旅遊`。
 
