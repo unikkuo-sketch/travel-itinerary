@@ -8,7 +8,7 @@ import {
 } from './chapters.js';
 import { getTripId, loadTrip, tripUrl } from './load-trip.js';
 import { heroBackAnchorHtml } from './nav.js';
-import { esc, initPhotoLightbox, photoHtml, tripAssetUrl } from './photo.js';
+import { esc, initPhotoLightbox, photoHtml, resolveTripPhoto } from './photo.js';
 import { applyPageMeta, tripCanonicalUrl, tripOgImage, tripPageMeta } from './seo.js';
 
 const root = document.getElementById('stories-root');
@@ -42,15 +42,7 @@ function renderEmpty(tripId) {
 }
 
 function resolvePhoto(photo, tripId, title) {
-  if (!photo?.src) return null;
-  return {
-    src: tripAssetUrl(tripId, photo.src),
-    alt: photo.alt || title || '',
-    credit: photo.credit || '',
-    objectPosition: photo.objectPosition,
-    objectFit: photo.objectFit,
-    aspectRatio: photo.aspectRatio,
-  };
+  return resolveTripPhoto(photo, tripId, title);
 }
 
 function metaHtml(story, index) {

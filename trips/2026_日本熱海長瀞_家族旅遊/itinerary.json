@@ -19,6 +19,7 @@
     "footerDate": "行程規劃 · 2026年3月27日 - 4月1日",
     "cover": {
       "src": "photos/cover.webp",
+      "srcMobile": "photos/cover-1200.webp",
       "alt": "寶登山一帶兩側盛開的櫻花道路",
       "credit": "宇宙碎片拍攝"
     },
@@ -222,6 +223,7 @@
       },
       "photo": {
         "src": "photos/story-kinomiya.webp",
+        "srcMobile": "photos/story-kinomiya-1200.webp",
         "alt": "來宮神社拜殿與奉納白幡",
         "credit": "宇宙碎片拍攝"
       },
@@ -245,6 +247,7 @@
       "body": "坐纜車椅上去，山頂是一個草皮火山口，風很大。往海的那邊看得到伊豆的海岸跟小鎮。山腳紅色鳥居跟「大室山リフト」就在售票口前面，排隊的人還不少。",
       "photo": {
         "src": "photos/story-omuro.webp",
+        "srcMobile": "photos/story-omuro-1200.webp",
         "alt": "大室山纜車站與紅色鳥居",
         "credit": "宇宙碎片拍攝"
       },
@@ -268,6 +271,7 @@
       "body": "走到城崎海岸的懸崖邊，松樹長在岩盤上，欄杆外就是海。人會沿著崖線站一排拍照。入口有解說牌，我們看完就沿著步道走，風比熱海街上大。",
       "photo": {
         "src": "photos/story-jogasaki.webp",
+        "srcMobile": "photos/story-jogasaki-1200.webp",
         "alt": "城崎海岸懸崖、松樹與海",
         "credit": "宇宙碎片拍攝"
       },
@@ -291,6 +295,7 @@
       "body": "晚上沿河看對岸的黑瓦屋，隔天早上湯之花通的燈籠還亮著。路上每隔一段就有一尊七福神石像，布袋尊那尊肚子最大、最好認。回程經過伊東駅，站名直式寫在柱子上。",
       "photo": {
         "src": "photos/story-ito.webp",
+        "srcMobile": "photos/story-ito-1200.webp",
         "alt": "伊東市區河岸與黑瓦屋",
         "credit": "宇宙碎片拍攝"
       },
@@ -314,6 +319,7 @@
       "body": "草坡上有一條木棧道，走上去看海。小室神社的鳥居就在坡下，牌子寫得很清楚。這天櫻花還沒在這裡爆開，海跟草比花搶眼。",
       "photo": {
         "src": "photos/story-komuro.webp",
+        "srcMobile": "photos/story-komuro-1200.webp",
         "alt": "小室神社鳥居",
         "credit": "宇宙碎片拍攝"
       },
@@ -337,6 +343,7 @@
       "body": "Laview 下來就是西武秩父，站前櫻花已經開了，時鐘杆旁邊也掛著花。紅色暖簾的店排在站舍旁邊，我們先在這裡晃一下再轉去長瀞。",
       "photo": {
         "src": "photos/story-seibu.webp",
+        "srcMobile": "photos/story-seibu-1200.webp",
         "alt": "西武秩父站前的深色站舍",
         "credit": "宇宙碎片拍攝"
       },
@@ -364,6 +371,7 @@
       },
       "photo": {
         "src": "photos/story-nagatoro.webp",
+        "srcMobile": "photos/story-nagatoro-1200.webp",
         "alt": "長瀞岩疊邊停著的遊船",
         "credit": "宇宙碎片拍攝"
       },
@@ -387,6 +395,7 @@
       "body": "石碑寫著寶登山神社，白鳥居後面整排櫻花。石階走上去才到拜殿，這天的花比小室山開得多。",
       "photo": {
         "src": "photos/story-hodosan.webp",
+        "srcMobile": "photos/story-hodosan-1200.webp",
         "alt": "寶登山神社石碑與白鳥居",
         "credit": "宇宙碎片拍攝"
       },
@@ -414,6 +423,7 @@
       },
       "photo": {
         "src": "photos/story-mitsumine.webp",
+        "srcMobile": "photos/story-mitsumine-1200.webp",
         "alt": "三峯神社随身門與三峯山匾",
         "credit": "宇宙碎片拍攝"
       },
@@ -437,6 +447,7 @@
       "body": "秩父市區這一間，屋頂匾額是金色的字，櫻花從旁邊壓過來。手水鉢刻著「洗心」。跟三峯比起來近很多，走過去就到。",
       "photo": {
         "src": "photos/story-jigenji.webp",
+        "srcMobile": "photos/story-jigenji-1200.webp",
         "alt": "慈眼寺屋頂的金色匾額",
         "credit": "宇宙碎片拍攝"
       },
@@ -460,6 +471,7 @@
       "body": "垂櫻直接掛在社殿欄杆上，白幡寫「御鎮座二千年」。雕飾在另一面，我們繞到正面才看到。人會停在櫻花下面拍照，我們也是。",
       "photo": {
         "src": "photos/story-chichibu.webp",
+        "srcMobile": "photos/story-chichibu-1200.webp",
         "alt": "秩父神社社殿前的垂櫻",
         "credit": "宇宙碎片拍攝"
       },
@@ -489,6 +501,7 @@
       },
       "photo": {
         "src": "photos/food-aobasha.webp",
+        "srcMobile": "photos/food-aobasha-1200.webp",
         "alt": "熱海青葉舍富士布丁與抹茶",
         "credit": "宇宙碎片拍攝"
       },
@@ -512,6 +525,7 @@
       "body": "伊東魚市場有兩層樓，二樓是店家，一樓有很多店鋪跟伴手禮店，吃飽後到一樓逛逛買好買滿! 這家浜焼可以選擇自己烤或是店家烤，懶人的我當然是請專業的師傅烤XD 魚很新鮮、鮮甜無腥味，滿足!",
       "photo": {
         "src": "photos/food-hamayaki.webp",
+        "srcMobile": "photos/food-hamayaki-1200.webp",
         "alt": "伊豆浜焼本舗的窗口",
         "credit": "宇宙碎片拍攝"
       },
@@ -535,6 +549,7 @@
       "body": "長瀞站出來往岩疊的方向走就會遇到這家在地美食餐廳，進去的幾乎都是日本人，是會有鍋巴的那種炊飯喔",
       "photo": {
         "src": "photos/food-tanichi-ayu.webp",
+        "srcMobile": "photos/food-tanichi-ayu-1200.webp",
         "alt": "丹一鍋裡的鮎魚飯，上面鋪著葱",
         "credit": "宇宙碎片拍攝"
       },
@@ -558,6 +573,7 @@
       "body": "長瀞這邊還有一個名產是河川的冰做的冰XD 最有名的就是這家，真的就是冰+糖漿或抹茶醬，但是糖感覺是三溫糖之類的，非常的溫和很有趣，抹茶也好好吃喔~",
       "photo": {
         "src": "photos/food-azami.webp",
+        "srcMobile": "photos/food-azami-1200.webp",
         "alt": "阿佐美冰的刨冰、抹茶與糖漿",
         "credit": "宇宙碎片拍攝"
       },
@@ -585,6 +601,7 @@
       },
       "photo": {
         "src": "photos/food-bukou.webp",
+        "srcMobile": "photos/food-bukou-1200.webp",
         "alt": "武甲酒造柳田總本店藍暖簾",
         "credit": "宇宙碎片拍攝"
       },
@@ -648,6 +665,7 @@
       "hotelUrl": "https://www.kqzyfj.com/click-101911030-17293139?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fjp%2Fhoterurizopiaatami.zh-tw.html",
       "hotelPhoto": {
         "src": "photos/hotel-resorpia.webp",
+        "srcMobile": "photos/hotel-resorpia-1200.webp",
         "alt": "Resorpia 熱海的雙床房",
         "credit": "宇宙碎片拍攝"
       },
@@ -688,6 +706,7 @@
       "hotelBlurb": "這次是訂漆盒便當，一口氣吃到金目鯛跟沙朗牛。",
       "hotelPhoto": {
         "src": "photos/hotel-yoshino.webp",
+        "srcMobile": "photos/hotel-yoshino-1200.webp",
         "alt": "Hotel Yoshino 早餐的烤魚、刺身與沙拉",
         "credit": "宇宙碎片拍攝"
       },
@@ -735,6 +754,7 @@
       "hotelUrl": "https://www.kqzyfj.com/click-101911030-17293139?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fjp%2Froute-inn-grand-chichibu.zh-tw.html",
       "hotelPhoto": {
         "src": "photos/hotel-routeinn.webp",
+        "srcMobile": "photos/hotel-routeinn-1200.webp",
         "alt": "Route-Inn 秩父房裡的床與沙發",
         "credit": "宇宙碎片拍攝"
       },
@@ -840,6 +860,7 @@
       ],
       "photo": {
         "src": "photos/day1.webp",
+        "srcMobile": "photos/day1-1200.webp",
         "alt": "從房間看出去的熱海海岸與遠方市街",
         "credit": "宇宙碎片拍攝",
         "aspectRatio": "16 / 9"
@@ -890,6 +911,7 @@
       ],
       "photo": {
         "src": "photos/day2.webp",
+        "srcMobile": "photos/day2-1200.webp",
         "alt": "大室山纜車上望向伊豆海岸",
         "credit": "宇宙碎片拍攝",
         "aspectRatio": "16 / 9"
@@ -948,6 +970,7 @@
       ],
       "photo": {
         "src": "photos/day3.webp",
+        "srcMobile": "photos/day3-1200.webp",
         "alt": "小室山上看見的海與對岸丘陵",
         "credit": "宇宙碎片拍攝",
         "aspectRatio": "16 / 9"
@@ -1007,6 +1030,7 @@
       ],
       "photo": {
         "src": "photos/day4.webp",
+        "srcMobile": "photos/day4-1200.webp",
         "alt": "長瀞岩疊邊停著的遊船",
         "credit": "宇宙碎片拍攝",
         "aspectRatio": "16 / 9"
@@ -1073,6 +1097,7 @@
       ],
       "photo": {
         "src": "photos/day5.webp",
+        "srcMobile": "photos/day5-1200.webp",
         "alt": "三峯神社随身門與三峯山匾額",
         "credit": "宇宙碎片拍攝",
         "aspectRatio": "16 / 9"

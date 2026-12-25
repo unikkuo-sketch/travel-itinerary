@@ -19,8 +19,9 @@
     "footerDate": "行程實錄 · 2018年6月2日 - 6月8日",
     "cover": {
       "src": "photos/cover.webp",
+      "srcMobile": "photos/cover-1200.webp",
       "alt": "白川鄉合掌造聚落與山景",
-      "credit": "Gilles Desjardins / CC BY-SA 4.0"
+      "credit": "宇宙碎片拍攝"
     },
     "routeRegions": "愛知・岐阜・石川・富山",
     "seo": {
@@ -150,9 +151,10 @@
         "url": "https://www.nagoyajo.city.nagoya.jp/"
       },
       "photo": {
-        "src": "photos/day1.webp",
+        "src": "photos/story-nagoya.webp",
+        "srcMobile": "photos/story-nagoya-1200.webp",
         "alt": "名古屋城天守",
-        "credit": "Noodle snacks / CC BY-SA 3.0"
+        "credit": "宇宙碎片拍攝"
       }
     },
     {
@@ -165,9 +167,10 @@
         "url": "https://www.hida.jp/"
       },
       "photo": {
-        "src": "photos/day3.webp",
-        "alt": "高山上三之町老街",
-        "credit": "DimiTalen / CC0"
+        "src": "photos/story-takayama.webp",
+        "srcMobile": "photos/story-takayama-1200.webp",
+        "alt": "高山老街木造街屋",
+        "credit": "宇宙碎片拍攝"
       }
     },
     {
@@ -181,8 +184,9 @@
       },
       "photo": {
         "src": "photos/cover.webp",
-        "alt": "白川鄉合掌造聚落",
-        "credit": "Gilles Desjardins / CC BY-SA 4.0"
+        "srcMobile": "photos/cover-1200.webp",
+        "alt": "白川鄉合掌造聚落與山景",
+        "credit": "宇宙碎片拍攝"
       }
     },
     {
@@ -195,9 +199,10 @@
         "url": "https://www.pref.ishikawa.lg.jp/kouen/1_3kensyoku/kenrokuen/"
       },
       "photo": {
-        "src": "photos/day5.webp",
+        "src": "photos/story-kenrokuen.webp",
+        "srcMobile": "photos/story-kenrokuen-1200.webp",
         "alt": "兼六園徽軫燈籠",
-        "credit": "Fg2 / Public domain"
+        "credit": "宇宙碎片拍攝"
       }
     },
     {
@@ -210,7 +215,8 @@
         "url": "https://www.alpen-route.com/"
       },
       "photo": {
-        "src": "photos/day6.webp",
+        "src": "photos/story-tateyama.webp",
+        "srcMobile": "photos/story-tateyama-1200.webp",
         "alt": "立山黑部雪之大谷與阿爾卑斯路線巴士",
         "credit": "宇宙碎片拍攝"
       }
@@ -228,6 +234,7 @@
       },
       "photo": {
         "src": "photos/food-hitsumabushi.webp",
+        "srcMobile": "photos/food-hitsumabushi-1200.webp",
         "alt": "しら河鰻魚飯三吃定食",
         "credit": "宇宙碎片拍攝"
       }
@@ -243,6 +250,7 @@
       },
       "photo": {
         "src": "photos/food-gero-dinner.webp",
+        "srcMobile": "photos/food-gero-dinner-1200.webp",
         "alt": "下呂溫泉旅館會席晚餐",
         "credit": "宇宙碎片拍攝"
       }
@@ -257,9 +265,10 @@
         "url": "https://shirakawa-go.gr.jp/"
       },
       "photo": {
-        "src": "photos/day4.webp",
-        "alt": "白川鄉合掌造與山村景觀",
-        "credit": "Gilles Desjardins / CC BY-SA 4.0"
+        "src": "photos/food-masuzono.webp",
+        "srcMobile": "photos/food-masuzono-1200.webp",
+        "alt": "淡水魚鍋與定食",
+        "credit": "宇宙碎片拍攝"
       }
     },
     {
@@ -273,6 +282,7 @@
       },
       "photo": {
         "src": "photos/food-omicho-kaisendon.webp",
+        "srcMobile": "photos/food-omicho-kaisendon-1200.webp",
         "alt": "近江町市場海鮮丼",
         "credit": "宇宙碎片拍攝"
       }
@@ -288,8 +298,9 @@
       },
       "photo": {
         "src": "photos/food-higashi-chaya.webp",
-        "alt": "金澤東茶屋街格子造茶屋街道",
-        "credit": "Zairon / CC BY-SA 4.0"
+        "srcMobile": "photos/food-higashi-chaya-1200.webp",
+        "alt": "東茶屋街格子店面與暖簾",
+        "credit": "宇宙碎片拍攝"
       }
     }
   ],
@@ -496,8 +507,9 @@
       ],
       "photo": {
         "src": "photos/day1.webp",
+        "srcMobile": "photos/day1-1200.webp",
         "alt": "名古屋城天守",
-        "credit": "Noodle snacks / CC BY-SA 3.0"
+        "credit": "宇宙碎片拍攝"
       }
     },
     {
@@ -560,8 +572,9 @@
       ],
       "photo": {
         "src": "photos/day2.webp",
+        "srcMobile": "photos/day2-1200.webp",
         "alt": "名古屋市科學館外觀與天文館球體",
-        "credit": "名古屋太郎 / CC BY-SA 3.0"
+        "credit": "宇宙碎片拍攝"
       }
     },
     {
@@ -616,8 +629,9 @@
       ],
       "photo": {
         "src": "photos/day3.webp",
-        "alt": "高山上三之町老街",
-        "credit": "DimiTalen / CC0"
+        "srcMobile": "photos/day3-1200.webp",
+        "alt": "高山老街木造街屋",
+        "credit": "宇宙碎片拍攝"
       }
     },
     {
@@ -695,8 +709,9 @@
       ],
       "photo": {
         "src": "photos/day4.webp",
-        "alt": "白川鄉合掌造聚落",
-        "credit": "Gilles Desjardins / CC BY-SA 4.0"
+        "srcMobile": "photos/day4-1200.webp",
+        "alt": "白川鄉合掌造",
+        "credit": "宇宙碎片拍攝"
       }
     },
     {
@@ -778,8 +793,9 @@
       ],
       "photo": {
         "src": "photos/day5.webp",
+        "srcMobile": "photos/day5-1200.webp",
         "alt": "兼六園徽軫燈籠",
-        "credit": "Fg2 / Public domain"
+        "credit": "宇宙碎片拍攝"
       }
     },
     {
@@ -839,6 +855,7 @@
       ],
       "photo": {
         "src": "photos/day6.webp",
+        "srcMobile": "photos/day6-1200.webp",
         "alt": "立山黑部雪之大谷與阿爾卑斯路線巴士",
         "credit": "宇宙碎片拍攝"
       }
@@ -879,8 +896,9 @@
       ],
       "photo": {
         "src": "photos/day7.webp",
-        "alt": "富山車站站舍",
-        "credit": "くろふね / CC BY 4.0"
+        "srcMobile": "photos/day7-1200.webp",
+        "alt": "富山城",
+        "credit": "宇宙碎片拍攝"
       }
     }
   ],

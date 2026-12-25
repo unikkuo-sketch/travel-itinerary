@@ -14,9 +14,9 @@
     "footerDate": "行程實錄 · 2025年5月12日 - 5月19日",
     "cover": {
       "src": "photos/cover.webp",
+      "srcMobile": "photos/cover-1200.webp",
       "alt": "退潮時的小豆島天使之路沙洲與前島",
-      "credit": "宇宙碎片拍攝",
-      "objectPosition": "center 42%"
+      "credit": "宇宙碎片拍攝"
     },
     "theme": "ocean",
     "routeRegions": "香川・愛媛・高知",
@@ -1015,7 +1015,8 @@
         "✅ <strong>住宿</strong>：Hostel JAQ，隔天往高松港方便"
       ],
       "photo": {
-        "src": "photos/day1-ritsurin-pond.webp",
+        "src": "photos/day1.webp",
+        "srcMobile": "photos/day1-1200.webp",
         "alt": "栗林公園池畔松樹與倒影",
         "credit": "宇宙碎片拍攝"
       }
@@ -1104,6 +1105,7 @@
       ],
       "photo": {
         "src": "photos/day2.webp",
+        "srcMobile": "photos/day2-1200.webp",
         "alt": "退潮時的小豆島天使之路沙洲與前島",
         "credit": "宇宙碎片拍攝"
       }
@@ -1175,7 +1177,8 @@
         "✅ <strong>道後</strong>：以溫泉為中心的商店街，店家可逛；入口有名物時鐘與坊っちゃん列車。本館人很多，夜晚從後方看比較安靜。人多可去附近飛鳥乃湯（人少、舒服、設施完善、泉質較滑）。泡完可買布丁；柑橘汁大推，三杯任選——拿杯子盤子挑品種、開水龍頭裝好後到櫃台付款，喜歡酸的可選不知火"
       ],
       "photo": {
-        "src": "photos/story-dogo.webp",
+        "src": "photos/day3.webp",
+        "srcMobile": "photos/day3-1200.webp",
         "alt": "夜晚道後溫泉本館後方",
         "credit": "宇宙碎片拍攝"
       }
@@ -1252,6 +1255,7 @@
       ],
       "photo": {
         "src": "photos/day4.webp",
+        "srcMobile": "photos/day4-1200.webp",
         "alt": "下灘駅站舍入口與月台",
         "credit": "宇宙碎片拍攝",
         "objectPosition": "center center"
@@ -1320,6 +1324,7 @@
       ],
       "photo": {
         "src": "photos/day5.webp",
+        "srcMobile": "photos/day5-1200.webp",
         "alt": "笑淵瀑布與碧綠水潭",
         "credit": "宇宙碎片拍攝"
       }
@@ -1385,7 +1390,8 @@
       ],
       "photo": {
         "src": "photos/day6.webp",
-        "alt": "高知城天守與庭園",
+        "srcMobile": "photos/day6-1200.webp",
+        "alt": "高知城天守屋簷與鯱",
         "credit": "宇宙碎片拍攝",
         "objectPosition": "center center"
       }
@@ -1448,6 +1454,7 @@
       ],
       "photo": {
         "src": "photos/day7.webp",
+        "srcMobile": "photos/day7-1200.webp",
         "alt": "祖谷藤蔓橋正面對稱構圖",
         "credit": "宇宙碎片拍攝",
         "objectPosition": "center center"

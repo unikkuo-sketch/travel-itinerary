@@ -1,5 +1,5 @@
 import { icon, iconFromEmoji, resolveTimelineIcon, stripTagEmoji } from './icons.js';
-import { esc, photoHtml, tripAssetUrl } from './photo.js';
+import { esc, photoHtml, resolveTripPhoto } from './photo.js';
 import { isJapanTrip, manholeMapUrl, resolvePrefectures } from './manhole.js';
 
 const TICKET_STATUS = {
@@ -212,7 +212,7 @@ function renderLodgingDetailStrip(photos, tripId, zoomableBase = null) {
           ? { group: zoomableBase.group, index: index++ }
           : false;
       return photoHtml(
-        { ...p, src: tripAssetUrl(tripId, p.src) },
+        resolveTripPhoto(p, tripId),
         { className: 'ph--lodging-detail', zoomable }
       );
     })
@@ -282,7 +282,7 @@ function renderLodging(overview, tripId) {
       </div>`;
       if (r.hotelPhoto?.src) {
         const thumb = photoHtml(
-          { ...r.hotelPhoto, src: tripAssetUrl(tripId, r.hotelPhoto.src) },
+          resolveTripPhoto(r.hotelPhoto, tripId),
           { className: 'ph--lodging-thumb', zoomable: mainZoomable }
         );
         return `
@@ -351,7 +351,7 @@ function renderDay(day, tripId) {
   // Main/hero day.photo only — day.photos[] strip removed from itinerary UI (data kept).
   const photo = day.photo?.src
     ? photoHtml(
-        { ...day.photo, src: tripAssetUrl(tripId, day.photo.src) },
+        resolveTripPhoto(day.photo, tripId, day.title),
         { className: 'ph--day' }
       )
     : '';
@@ -480,12 +480,7 @@ export function renderHero(meta, days = [], tripId = meta?.slug || '') {
 
   const cover = meta.cover?.src
     ? photoHtml(
-        {
-          src: tripAssetUrl(tripId, meta.cover.src),
-          alt: meta.cover.alt || meta.title || '',
-          credit: meta.cover.credit,
-          objectPosition: meta.cover.objectPosition,
-        },
+        resolveTripPhoto(meta.cover, tripId, meta.title),
         { className: 'ph--hero', eager: true, creditPosition: 'hero', fetchPriority: 'high' }
       )
     : '';

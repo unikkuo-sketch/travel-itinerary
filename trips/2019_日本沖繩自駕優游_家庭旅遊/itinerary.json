@@ -19,9 +19,9 @@
     "footerDate": "行程實錄 · 2019年9月1日 - 9月6日",
     "cover": {
       "src": "photos/cover.webp",
-      "alt": "古宇利大橋與湛藍海面",
-      "credit": "CEphoto, Uwe Aranas / CC BY-SA 3.0",
-      "objectPosition": "center 45%"
+      "srcMobile": "photos/cover-1200.webp",
+      "alt": "古宇利大橋與對岸島岩",
+      "credit": "宇宙碎片拍攝"
     },
     "theme": "ocean",
     "routeRegions": "那霸・恩納・名護・本部・北谷・南城",
@@ -325,7 +325,7 @@
         "url": "https://www.itoman-gyokyo.or.jp/"
       },
       "photo": {
-        "src": "photos/day3.webp",
+        "src": "photos/food-churaumi-tank.webp",
         "alt": "美麗海水族館（海洋主題）",
         "credit": "Jordy Meow / CC BY-SA 3.0",
         "objectPosition": "center 40%"
@@ -552,9 +552,9 @@
       ],
       "photo": {
         "src": "photos/day1.webp",
+        "srcMobile": "photos/day1-1200.webp",
         "alt": "首里城正殿與石階",
-        "credit": "CEphoto, Uwe Aranas / CC BY-SA 3.0",
-        "objectPosition": "center 40%"
+        "credit": "宇宙碎片拍攝"
       }
     },
     {
@@ -634,9 +634,9 @@
       ],
       "photo": {
         "src": "photos/day2.webp",
-        "alt": "恩納海岸斷崖與海（萬座毛）",
-        "credit": "CEphoto, Uwe Aranas / CC BY-SA 3.0",
-        "objectPosition": "center 45%"
+        "srcMobile": "photos/day2-1200.webp",
+        "alt": "波上宮本殿與注連繩",
+        "credit": "宇宙碎片拍攝"
       }
     },
     {
@@ -700,9 +700,9 @@
       ],
       "photo": {
         "src": "photos/day3.webp",
-        "alt": "美麗海水族館外觀",
-        "credit": "Jordy Meow / CC BY-SA 3.0",
-        "objectPosition": "center 40%"
+        "srcMobile": "photos/day3-1200.webp",
+        "alt": "美麗海水族館鯨鯊缸",
+        "credit": "宇宙碎片拍攝"
       }
     },
     {
@@ -758,9 +758,9 @@
       ],
       "photo": {
         "src": "photos/day4.webp",
-        "alt": "沖繩紅樹林河道",
-        "credit": "Yes Yes NoNoNo / CC BY-SA 4.0",
-        "objectPosition": "center 45%"
+        "srcMobile": "photos/day4-1200.webp",
+        "alt": "Orion Happy Park 原料展示與啤酒罐",
+        "credit": "宇宙碎片拍攝"
       }
     },
     {
@@ -825,8 +825,7 @@
       "photo": {
         "src": "photos/day5.webp",
         "alt": "玉泉洞鐘乳石洞穴",
-        "credit": "Suicasmo / CC BY-SA 4.0",
-        "objectPosition": "center 50%"
+        "credit": "Suicasmo / CC BY-SA 4.0"
       }
     },
     {
@@ -874,9 +873,9 @@
       ],
       "photo": {
         "src": "photos/day6.webp",
-        "alt": "齋場御嶽御イリキチ",
-        "credit": "Hyppolyte de Saint-Rambert / CC BY 4.0",
-        "objectPosition": "center 45%"
+        "srcMobile": "photos/day6-1200.webp",
+        "alt": "齋場御嶽岩隙參道",
+        "credit": "宇宙碎片拍攝"
       }
     }
   ],

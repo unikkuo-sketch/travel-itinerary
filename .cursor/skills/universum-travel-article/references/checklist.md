@@ -54,6 +54,9 @@
 | 照片 | 封面主體在中央安全區：手機 hero 可裁左右，Hub 卡片 4:3 仍須看見主體 | 作者自己看預覽網址（桌機和手機） |
 | 照片 | 三張相關圖：桌機三欄；手機上兩張並排、第三張滿列 | 作者自己看預覽網址（桌機和手機） |
 | 照片 | 列表用 srcset 合適檔；放大檢視才載桌機大檔 | 看頁面原始碼與預覽；對照 spec |
+| 照片 | JSON `src` 是主檔；大圖手機檔為 `-1200.webp`，有檔才寫 `srcMobile` | 對照檔名與 itinerary.json |
+| 照片 | 沒有 `-1200` 檔時不輸出 `srcset`，也沒有指向不存在檔的候選 | 看頁面原始碼 |
+| 照片 | OG／JSON-LD 用主檔 `src`，不是 `-1200` | 看預覽頁原始碼 |
 | 程式檢查 | `npm run check`、`npm run build` 通過；動到導覽加 `check:nav`；動到住宿連結加 `check:affiliate`；文章或 SEO 變更加 `check:jsonld` | 附結果 |
 | 連結 | Booking 連結格式正確、沒有 Agoda、沒有 KKday | `npm run check:affiliate`；搜尋 agoda、kkday |
 | 連結 | 來源連結、訂房按鈕打得開 | 逐一點開 |

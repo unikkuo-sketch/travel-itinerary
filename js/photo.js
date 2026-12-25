@@ -16,16 +16,72 @@ export function tripAssetUrl(tripId, rel) {
   return `${base}trips/${encodeURIComponent(tripId)}/${rel}`;
 }
 
+/** photos/cover.webp → photos/cover-1200.webp */
+export function mobileRelFromMaster(rel) {
+  if (!rel || /^https?:\/\//.test(rel)) return '';
+  return String(rel).replace(/\.webp$/i, '-1200.webp');
+}
+
+const LARGE_PHOTO_TOKENS = new Set(['ph--hero', 'ph--day', 'ph--story', 'ph--story-hero', 'ph--lodging-thumb']);
+
+function photoClassTokens(className) {
+  return String(className || '').split(/\s+/).filter(Boolean);
+}
+
+export function isLargePhotoClass(className) {
+  return photoClassTokens(className).some((token) => LARGE_PHOTO_TOKENS.has(token));
+}
+
+export function desktopWidthForClass(className) {
+  return photoClassTokens(className).includes('ph--hero') ? 2000 : 1800;
+}
+
+export function photoSizes(className) {
+  const tokens = photoClassTokens(className);
+  if (tokens.includes('ph--lodging-thumb')) return '(max-width: 700px) 100vw, 128px';
+  if (isLargePhotoClass(className)) return '100vw';
+  return '';
+}
+
+/** List src / srcset. No srcMobile → single master src, no srcset. */
+export function responsivePhotoAttrs(photo, className = '') {
+  const master = photo?.src || '';
+  const mobile = photo?.srcMobile || '';
+  if (!master || !mobile || !isLargePhotoClass(className)) {
+    return { src: master, srcset: '', sizes: '' };
+  }
+  const desktopW = desktopWidthForClass(className);
+  return {
+    src: mobile,
+    srcset: `${mobile} 1200w, ${master} ${desktopW}w`,
+    sizes: photoSizes(className),
+  };
+}
+
+export function resolveTripPhoto(photo, tripId, title = '') {
+  if (!photo?.src) return null;
+  return {
+    src: tripAssetUrl(tripId, photo.src),
+    srcMobile: photo.srcMobile ? tripAssetUrl(tripId, photo.srcMobile) : undefined,
+    alt: photo.alt || title || '',
+    credit: photo.credit || '',
+    objectPosition: photo.objectPosition,
+    objectFit: photo.objectFit,
+    aspectRatio: photo.aspectRatio,
+    fullSrc: photo.fullSrc ? tripAssetUrl(tripId, photo.fullSrc) : undefined,
+  };
+}
+
 /**
  * Shared photo block: lazy loading, skeleton shimmer, fade-in,
  * graceful fallback and photographer credit overlay.
  *
- * photo: { src, alt, credit, fullSrc?, objectPosition?, objectFit?, aspectRatio? } — src must already be a full URL.
+ * photo: { src, srcMobile?, alt, credit, fullSrc?, objectPosition?, objectFit?, aspectRatio? } — src／srcMobile must already be full URLs.
  * objectFit: omit／cover 維持裁切；contain 縮小整圖入鏡（酒瓶等直式特寫）。
  * aspectRatio: CSS 值（如 `3 / 4`），覆寫版面預設橫幅，讓直式主體完整入鏡。
  * zoomable: false | { group, index } — wrap in .ph-zoom-trigger for lodging lightbox (Phase 1.1).
  */
-export function photoHtml(photo, { className = '', eager = false, creditPosition = 'br', fetchPriority, zoomable = false } = {}) {
+export function photoHtml(photo, { className = '', eager = false, creditPosition = 'br', fetchPriority, zoomable = false, loaded = false } = {}) {
   if (!photo?.src) return '';
   const credit = photo.credit
     ? `<span class="ph-credit ph-credit--${creditPosition}">${esc(photo.credit)}</span>`
@@ -41,17 +97,21 @@ export function photoHtml(photo, { className = '', eager = false, creditPosition
   const figStyles = [];
   if (photo.aspectRatio) figStyles.push(`aspect-ratio: ${esc(photo.aspectRatio)}`);
   const figStyleAttr = figStyles.length ? ` style="${figStyles.join('; ')}"` : '';
-  const extraClass = [fitContain ? 'ph--contain' : '', photo.aspectRatio ? 'ph--custom-ratio' : '']
+  const extraClass = [fitContain ? 'ph--contain' : '', photo.aspectRatio ? 'ph--custom-ratio' : '', loaded ? 'ph--loaded' : '']
     .filter(Boolean)
     .join(' ');
+  const responsive = responsivePhotoAttrs(photo, className);
+  const srcsetAttr = responsive.srcset
+    ? ` srcset="${esc(responsive.srcset)}" sizes="${esc(responsive.sizes)}"`
+    : '';
   const figure = `
     <figure class="ph ${className}${extraClass ? ` ${extraClass}` : ''}"${figStyleAttr}>
       <img
         class="ph-img"
-        src="${esc(photo.src)}"
+        src="${esc(responsive.src)}"
         alt="${esc(photo.alt || '')}"
         loading="${eager ? 'eager' : 'lazy'}"
-        decoding="async"${fp}${styleAttr}
+        decoding="async"${fp}${srcsetAttr}${styleAttr}
         onload="this.closest('.ph').classList.add('ph--loaded')"
         onerror="this.closest('.ph').classList.add('ph--error')"
       >
@@ -65,7 +125,7 @@ export function photoHtml(photo, { className = '', eager = false, creditPosition
 
   const alt = photo.alt || '';
   const fullSrc = photo.fullSrc || photo.src;
-  return `<button type="button" class="ph-zoom-trigger" aria-haspopup="dialog" aria-label="放大檢視：${esc(alt)}" data-ph-group="${esc(String(zoomable.group))}" data-ph-index="${esc(String(zoomable.index))}" data-ph-src="${esc(photo.src)}" data-ph-full-src="${esc(fullSrc)}" data-ph-alt="${esc(alt)}" data-ph-credit="${esc(photo.credit || '')}">${figure}</button>`;
+  return `<button type="button" class="ph-zoom-trigger" aria-haspopup="dialog" aria-label="放大檢視：${esc(alt)}" data-ph-group="${esc(String(zoomable.group))}" data-ph-index="${esc(String(zoomable.index))}" data-ph-src="${esc(responsive.src)}" data-ph-full-src="${esc(fullSrc)}" data-ph-alt="${esc(alt)}" data-ph-credit="${esc(photo.credit || '')}">${figure}</button>`;
 }
 
 const LIGHTBOX_HTML = `

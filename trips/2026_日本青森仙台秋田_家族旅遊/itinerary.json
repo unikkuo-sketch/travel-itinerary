@@ -19,6 +19,7 @@
     "footerDate": "行程規劃 · 2026年7月31日 - 8月7日",
     "cover": {
       "src": "photos/cover.webp",
+      "srcMobile": "photos/cover-1200.webp",
       "alt": "青森睡魔祭風神雷神燈籠山車",
       "credit": "宇宙碎片拍攝"
     },
@@ -236,7 +237,7 @@
         "url": "https://www.sentabi.jp/features/35"
       },
       "photo": {
-        "src": "photos/day1.webp",
+        "src": "photos/story-tanabata.webp",
         "alt": "仙台七夕祭拱廊垂下的吹流し",
         "credit": "宇宙碎片拍攝",
         "objectFit": "contain"
@@ -1046,6 +1047,7 @@
       ],
       "photo": {
         "src": "photos/day1.webp",
+        "srcMobile": "photos/day1-1200.webp",
         "alt": "仙台七夕祭拱廊垂下的吹流し",
         "credit": "宇宙碎片拍攝"
       }
@@ -1132,6 +1134,7 @@
       ],
       "photo": {
         "src": "photos/day2.webp",
+        "srcMobile": "photos/day2-1200.webp",
         "alt": "小岩井農場牛舍裡的乳牛",
         "credit": "宇宙碎片拍攝"
       }
@@ -1231,6 +1234,7 @@
       ],
       "photo": {
         "src": "photos/day3.webp",
+        "srcMobile": "photos/day3-1200.webp",
         "alt": "青森睡魔祭風神與蛇的燈籠山車",
         "credit": "宇宙碎片拍攝",
         "aspectRatio": "16 / 9"
@@ -1331,6 +1335,7 @@
       ],
       "photo": {
         "src": "photos/day4.webp",
+        "srcMobile": "photos/day4-1200.webp",
         "alt": "弘前ねぷた祭扇形燈籠山車",
         "credit": "宇宙碎片拍攝"
       }
@@ -1412,6 +1417,7 @@
       ],
       "photo": {
         "src": "photos/day5.webp",
+        "srcMobile": "photos/day5-1200.webp",
         "alt": "白神號青綠色車頭",
         "credit": "宇宙碎片拍攝",
         "aspectRatio": "16 / 9"
@@ -1499,6 +1505,7 @@
       ],
       "photo": {
         "src": "photos/day6.webp",
+        "srcMobile": "photos/day6-1200.webp",
         "alt": "角館武家屋敷黑板塀街道",
         "credit": "宇宙碎片拍攝",
         "aspectRatio": "16 / 9"
@@ -1563,6 +1570,7 @@
       ],
       "photo": {
         "src": "photos/day7.webp",
+        "srcMobile": "photos/day7-1200.webp",
         "alt": "松島灣的松樹、小亭與水面",
         "credit": "宇宙碎片拍攝"
       }
@@ -1628,6 +1636,7 @@
       ],
       "photo": {
         "src": "photos/day8.webp",
+        "srcMobile": "photos/day8-1200.webp",
         "alt": "瑞鳳殿匾額",
         "credit": "宇宙碎片拍攝",
         "aspectRatio": "16 / 9"

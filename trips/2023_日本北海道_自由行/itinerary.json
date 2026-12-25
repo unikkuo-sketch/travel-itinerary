@@ -19,6 +19,7 @@
     "footerDate": "行程實錄 · 2023年8月27日 - 9月3日",
     "cover": {
       "src": "photos/cover-tenguyama-harbor-tight.webp",
+      "srcMobile": "photos/cover-tenguyama-harbor-tight-1200.webp",
       "alt": "天狗山夜景／港灣燈火",
       "credit": "宇宙碎片拍攝"
     },
@@ -140,7 +141,7 @@
         "url": "https://noboribetsu-spa.jp/"
       },
       "photo": {
-        "src": "photos/day1.webp",
+        "src": "photos/story-jigokudani-valley.webp",
         "alt": "登別地獄谷日間硫氣谷與木棧道空景",
         "credit": "宇宙碎片拍攝"
       },
@@ -194,7 +195,7 @@
         "url": "https://www.hokkaidojingu.or.jp/"
       },
       "photo": {
-        "src": "photos/day2.webp",
+        "src": "photos/story-jingu-hall.webp",
         "alt": "北海道神宮本殿",
         "credit": "宇宙碎片拍攝"
       },
@@ -222,7 +223,7 @@
         "url": "https://otaru.gr.jp/"
       },
       "photo": {
-        "src": "photos/day3.webp",
+        "src": "photos/story-otaru-canal.webp",
         "alt": "小樽運河",
         "credit": "宇宙碎片拍攝"
       },
@@ -791,6 +792,7 @@
           "tag": "🏨 溫泉宿",
           "photo": {
             "src": "photos/day1.webp",
+            "srcMobile": "photos/day1-1200.webp",
             "alt": "登別地獄谷日間硫氣谷與木棧道空景",
             "credit": "宇宙碎片拍攝"
           }
@@ -802,6 +804,7 @@
       ],
       "photo": {
         "src": "photos/day1.webp",
+        "srcMobile": "photos/day1-1200.webp",
         "alt": "登別地獄谷日間硫氣谷與木棧道空景",
         "credit": "宇宙碎片拍攝"
       }
@@ -853,6 +856,7 @@
           "tag": "神社",
           "photo": {
             "src": "photos/day2.webp",
+            "srcMobile": "photos/day2-1200.webp",
             "alt": "北海道神宮本殿",
             "credit": "宇宙碎片拍攝"
           }
@@ -896,6 +900,7 @@
       ],
       "photo": {
         "src": "photos/day2.webp",
+        "srcMobile": "photos/day2-1200.webp",
         "alt": "北海道神宮本殿",
         "credit": "宇宙碎片拍攝"
       },
@@ -997,6 +1002,7 @@
       ],
       "photo": {
         "src": "photos/day3.webp",
+        "srcMobile": "photos/day3-1200.webp",
         "alt": "小樽運河",
         "credit": "宇宙碎片拍攝"
       },
@@ -1098,8 +1104,9 @@
       ],
       "photo": {
         "src": "photos/day4.webp",
-        "alt": "札幌大通公園",
-        "credit": "redlegsfan21 / CC BY-SA 2.0"
+        "srcMobile": "photos/day4-1200.webp",
+        "alt": "大通公園、札幌電視塔與周邊街景",
+        "credit": "宇宙碎片拍攝"
       },
       "photos": [
         {
@@ -1384,7 +1391,8 @@
           "icon": "hotel",
           "tag": "♨️ 溫泉宿",
           "photo": {
-            "src": "photos/story-jozankei-waterfall.webp",
+            "src": "photos/day7.webp",
+            "srcMobile": "photos/day7-1200.webp",
             "alt": "定山溪森林溪瀑",
             "credit": "宇宙碎片拍攝"
           }
@@ -1395,7 +1403,8 @@
         "本館懷石請依飯店通知時間入席"
       ],
       "photo": {
-        "src": "photos/story-jozankei-waterfall.webp",
+        "src": "photos/day7.webp",
+        "srcMobile": "photos/day7-1200.webp",
         "alt": "定山溪森林溪瀑",
         "credit": "宇宙碎片拍攝"
       }

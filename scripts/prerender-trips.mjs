@@ -16,6 +16,7 @@ import {
   sectionIsVisible,
 } from '../js/nav.js';
 import { elderGuideSectionHtml, faqSectionHtml, tripHeroTitleHtml } from '../js/render.js';
+import { mobileRelFromMaster, photoHtml, responsivePhotoAttrs } from '../js/photo.js';
 const DIST = 'dist';
 
 function esc(text) {
@@ -36,6 +37,29 @@ function assetUrl(tripId, rel) {
   if (!rel) return '';
   if (/^https?:\/\//.test(rel)) return rel;
   return `/trips/${encodeURIComponent(tripId)}/${rel}`;
+}
+
+function prerenderPhoto(tripId, photo, title = '') {
+  if (!photo?.src) return null;
+  let srcMobile = photo.srcMobile;
+  if (!srcMobile) {
+    const derived = mobileRelFromMaster(photo.src);
+    if (derived && existsSync(join('trips', tripId, derived))) srcMobile = derived;
+  }
+  return {
+    src: assetUrl(tripId, photo.src),
+    srcMobile: srcMobile ? assetUrl(tripId, srcMobile) : undefined,
+    alt: photo.alt || title || '',
+    credit: photo.credit || '',
+    objectPosition: photo.objectPosition,
+    objectFit: photo.objectFit,
+    aspectRatio: photo.aspectRatio,
+  };
+}
+
+function prerenderPhotoHtml(tripId, photo, title, opts) {
+  const resolved = prerenderPhoto(tripId, photo, title);
+  return resolved ? photoHtml(resolved, { ...opts, loaded: true }) : '';
 }
 
 function injectHead(html, { title, description, url, image }) {
@@ -109,9 +133,7 @@ function daySections(days, tripId) {
         </div>`
         )
         .join('');
-      const photo = day.photo?.src
-        ? `<figure class="ph ph--day ph--loaded"><img class="ph-img" src="${esc(assetUrl(tripId, day.photo.src))}" alt="${esc(day.photo.alt || day.title || '')}" loading="lazy" decoding="async"></figure>`
-        : '';
+      const photo = prerenderPhotoHtml(tripId, day.photo, day.title, { className: 'ph--day' });
       return `
     <section id="${esc(day.id || `day${day.number}`)}" class="section day-section${photo ? ' day-section--photo' : ''}">
       ${photo}
@@ -132,7 +154,7 @@ function daySections(days, tripId) {
 
 function heroHtml(meta, days, tripId) {
   const cover = meta.cover?.src
-    ? `<figure class="ph ph--hero ph--loaded"><img class="ph-img" src="${esc(assetUrl(tripId, meta.cover.src))}" alt="${esc(meta.cover.alt || meta.title || '')}" fetchpriority="high" loading="eager" decoding="async">${meta.cover.credit ? `<span class="ph-credit ph-credit--hero">${esc(meta.cover.credit)}</span>` : ''}</figure><div class="hero-photo-overlay"></div>`
+    ? `${prerenderPhotoHtml(tripId, meta.cover, meta.title, { className: 'ph--hero', eager: true, creditPosition: 'hero', fetchPriority: 'high' })}<div class="hero-photo-overlay"></div>`
     : '';
   return `
     ${cover}
@@ -173,16 +195,15 @@ function chaptersHtml(items, tripId, themeMap, page) {
 
       const relatedList = Array.isArray(story.relatedPhotos) ? story.relatedPhotos : [];
       if (hasEssayLayout(story, page)) {
-        const hero = story.photo?.src
-          ? `<figure class="ph ph--story-hero ph--loaded"><img class="ph-img" src="${esc(assetUrl(tripId, story.photo.src))}" alt="${esc(story.photo.alt || story.title || '')}" loading="${index === 0 ? 'eager' : 'lazy'}" decoding="async">${story.photo.credit ? `<span class="ph-credit ph-credit--br">${esc(story.photo.credit)}</span>` : ''}</figure>`
-          : '';
+        const hero = prerenderPhotoHtml(tripId, story.photo, story.title, {
+          className: 'ph--story-hero',
+          eager: index === 0,
+          creditPosition: 'br',
+        });
         const related = relatedList
           .slice(0, 4)
           .filter((p) => p?.src)
-          .map(
-            (p) =>
-              `<figure class="ph ph--story-related ph--loaded"><img class="ph-img" src="${esc(assetUrl(tripId, p.src))}" alt="${esc(p.alt || story.title || '')}" loading="lazy" decoding="async"></figure>`
-          );
+          .map((p) => prerenderPhotoHtml(tripId, p, story.title, { className: 'ph--story-related' }));
         const countClass =
           related.length === 1
             ? 'story-related-grid--1'
@@ -215,7 +236,10 @@ function chaptersHtml(items, tripId, themeMap, page) {
       }
 
       const media = story.photo?.src
-        ? `<figure class="ph ph--story ph--loaded"><img class="ph-img" src="${esc(assetUrl(tripId, story.photo.src))}" alt="${esc(story.photo.alt || story.title || '')}" loading="${index === 0 ? 'eager' : 'lazy'}" decoding="async"></figure>`
+        ? prerenderPhotoHtml(tripId, story.photo, story.title, {
+            className: 'ph--story',
+            eager: index === 0,
+          })
         : '<div class="story-chapter-fallback" aria-hidden="true"></div>';
       return `
     <section id="${chapterId(index)}" class="story-chapter story-chapter--visible">
@@ -339,6 +363,19 @@ function metaContent(html, attr, key) {
   return re.exec(html)?.[1];
 }
 
+function injectHubHeroSrcset(html) {
+  const mobileRel = mobileRelFromMaster('images/hub-hero.webp');
+  if (!existsSync(join(DIST, mobileRel)) && !existsSync(join('public', mobileRel))) return html;
+  const attrs = responsivePhotoAttrs(
+    { src: '/images/hub-hero.webp', srcMobile: `/${mobileRel}` },
+    'ph--hero'
+  );
+  return html.replace(
+    '<img class="ph-img" src="/images/hub-hero.webp"',
+    `<img class="ph-img" src="${attrs.src}" srcset="${attrs.srcset}" sizes="${attrs.sizes}"`
+  );
+}
+
 function injectHub(html, trips) {
   const sorted = sortTrips(trips);
   const upcoming = sorted.filter((t) => !tripIsPast(t));
@@ -347,7 +384,7 @@ function injectHub(html, trips) {
   out = fillEmptyDiv(out, 'hub-past', 'hub-grid', past.map(tripCardHtml).join(''));
   out = setDivHidden(out, 'hub-upcoming-wrap', upcoming.length === 0);
   out = setDivHidden(out, 'hub-past-wrap', past.length === 0);
-  return out;
+  return injectHubHeroSrcset(out);
 }
 
 function setBodyTheme(html, theme) {

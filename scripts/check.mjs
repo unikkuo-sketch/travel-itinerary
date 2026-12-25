@@ -9,6 +9,11 @@ import { isJapanTrip, manholeMapUrl, resolvePrefectures } from '../js/manhole.js
 import { tripPageMeta } from '../js/seo.js';
 import { SITE_ORIGIN } from '../js/site.js';
 import { tipHtml } from '../js/render.js';
+import {
+  mobileRelFromMaster,
+  resolveTripPhoto,
+  responsivePhotoAttrs,
+} from '../js/photo.js';
 
 assert.equal(tripIdFromPath('/trips/foo_bar/', ''), 'foo_bar');
 assert.equal(tripIdFromPath('/trips/foo_bar', ''), 'foo_bar');
@@ -93,5 +98,39 @@ assert.equal(hasEssayLayout({ visit: { when: '' } }, 'food'), false);
 assert.equal(hasEssayLayout({ visit: { when: '第 1 天' } }, 'food'), true);
 assert.equal(chapterNavHtml('x', { stories: [{ title: 'A' }], foods: [] }, 'stories'), '');
 assert.ok(chapterNavHtml('x', { stories: [], foods: [{ title: 'A' }] }, 'stories').includes('href="/trips/x/food.html"'));
+
+assert.equal(mobileRelFromMaster('photos/cover.webp'), 'photos/cover-1200.webp');
+assert.equal(mobileRelFromMaster('images/hub-hero.webp'), 'images/hub-hero-1200.webp');
+assert.equal(mobileRelFromMaster('https://example.com/a.webp'), '');
+assert.deepEqual(
+  responsivePhotoAttrs({ src: '/trips/x/photos/day1.webp' }, 'ph--day'),
+  { src: '/trips/x/photos/day1.webp', srcset: '', sizes: '' }
+);
+assert.deepEqual(
+  responsivePhotoAttrs(
+    { src: '/trips/x/photos/day1.webp', srcMobile: '/trips/x/photos/day1-1200.webp' },
+    'ph--day'
+  ),
+  {
+    src: '/trips/x/photos/day1-1200.webp',
+    srcset: '/trips/x/photos/day1-1200.webp 1200w, /trips/x/photos/day1.webp 1800w',
+    sizes: '100vw',
+  }
+);
+assert.equal(
+  responsivePhotoAttrs(
+    { src: '/trips/x/photos/cover.webp', srcMobile: '/trips/x/photos/cover-1200.webp' },
+    'ph--hero'
+  ).srcset,
+  '/trips/x/photos/cover-1200.webp 1200w, /trips/x/photos/cover.webp 2000w'
+);
+assert.equal(
+  responsivePhotoAttrs(
+    { src: '/trips/x/photos/story-a.webp', srcMobile: '/trips/x/photos/story-a-1200.webp' },
+    'ph--story-related'
+  ).srcset,
+  ''
+);
+assert.equal(resolveTripPhoto({ src: 'photos/day1.webp' }, 'x').srcMobile, undefined);
 
 console.log('check: ok');
