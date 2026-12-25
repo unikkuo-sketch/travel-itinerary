@@ -21,14 +21,9 @@ Cursor 與 Grok Bot 共用。正文只維護在本目錄；Grok Bot 技能 `univ
 1. [references/spec.md](references/spec.md) — 欄位、語氣、SEO、照片、流程
 2. [references/text-draft-template.md](references/text-draft-template.md) — 交給作者確認的文字稿
 3. [references/checklist.md](references/checklist.md) — 開工前就用，驗收不臨時加條件
-4. 細節仍以 repo 為準：`docs/stories-food-spec.md`、`AGENTS.md`、`docs/add-trip.md`、`ATTRIBUTIONS.md`
+4. 操作步驟見 `docs/add-trip.md`；照片授權見 `ATTRIBUTIONS.md`；JSON-LD 日期見 `AGENTS.md`
 
-衝突時：
-
-- 風土／飲食章節寫法、版面、字數、實訪備註 → `docs/stories-food-spec.md`（2026-12-23）
-- 整站流程、行程頁 SEO、吸睛規格、文字稿確認後才上線 → 本 skill 與 12/22 定稿
-- 已上線的搜尋標題、說明維持原樣，作者要求才改
-- 融合理由見 `docs/decisions/2026-12-23-stories-food-spec.md`
+寫稿規則以本目錄為準。已上線的搜尋標題、說明維持原樣，作者要求才改。歷史決策見 `docs/decisions/2026-12-23-stories-food-spec.md`。
 
 ## 三條原則
 
@@ -40,7 +35,7 @@ Cursor 與 Grok Bot 共用。正文只維護在本目錄；Grok Bot 技能 `univ
 
 1. **收素材。** 列出這趟真的去過、吃過的內容；每章對好照片與筆記；缺的列成問題。
 2. **查搜尋需求。** 只在新的一趟，或要改標題、說明時做。主關鍵字 1 個、相關 2–3 個，寫明查過的工具。查不到就寫明，不編數字。
-3. **寫文字稿。** 用模板。新旅程含標題 A／B、開頭 3 行、懶人包（只寫在文字稿，不新增頁面區塊）。風土／飲食每章用規格書第 7 節格式。
+3. **寫文字稿。** 用模板。新旅程含標題 A／B、開頭 3 行、懶人包（只寫在文字稿，不新增頁面區塊）。風土／飲食每章用模板裡的章節格式。
 4. **作者確認文字稿。** 改寫舊章附改前、改後對照。
 5. **填資料。** 只改 `trips/{id}/itinerary.json` 與必要照片、`ATTRIBUTIONS.md`。改某頁內容或 SEO 時，更新 `trips/manifest.json` 對應的 `dates.trip|stories|food.modified`；新頁填 `published`。
 6. **開預覽 PR。** 不直接推 `main`。指令見 `docs/add-trip.md` 第 7 步。

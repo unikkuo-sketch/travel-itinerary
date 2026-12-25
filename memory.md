@@ -29,7 +29,7 @@
 
 ## 近期
 
-- 2026-12-25：新增共用文章 skill `.cursor/skills/universum-travel-article/`，融合 Grok Bot 技能與 12/23 風土／飲食規格。Cursor 與 Grok Bot 寫稿都讀這份
+- 2026-12-25：新增共用文章 skill `.cursor/skills/universum-travel-article/`，融合 Grok Bot 技能與 12/23 風土／飲食規格。Cursor 與 Grok Bot 寫稿都讀這份。重複的 `docs/stories-food-spec.md` 已刪，內容在 skill
 - 2026-12-23：新增風土／飲食文章規格書 `docs/stories-food-spec.md`，融合 12/22 文章定稿。作者同意後開發目錄、兩頁互連、實訪備註（`visit`）、正文分段，共用 `js/chapters.js`；取代 11/08「不新增風土↔飲食」。既有文章內容未改，分段與備註等新稿填入才會出現
 - 2026-12-16：資安修補。Vite 7.3.8 與 rollup／postcss／picomatch／nanoid／source-map-js 升到 audit 0；`vercel.json` 加 CSP／HSTS／nosniff／Referrer／frame／Permissions-Policy（強制 CSP，放行 gtag、Google Fonts、OpenFreeMap）。`days[].tips` 與 `day.id` 先跳脫，只還原 `<strong>`。稻庭烏龍來源維持 http（對方 https 憑證名稱不符，改回可開啟的網址）。新增 `/privacy.html`：只說明 GA4 匯總流量與 Google 選擇退出，gtag 仍進站即載入、無同意視窗；頁尾連結。sitemap／llms 收入隱私頁
 - 2026-11-30：規則對照（pull `45e9dfc` 後）。補 `check:affiliate` script；AGENTS／README 對齊 OpenFreeMap、CJ 住宿連結、`check:nav`／`check:affiliate`；決策獨立檔 `2026-11-08-openfreemap-basemap`、`2026-11-12-booking-cj-affiliate`；`check-nav` 改可解析 Windows Chrome／`CHROME_PATH`；清靜態導航待辦（#49 已合併）。驗證：`npm run check`、`check:affiliate`、`build`＋`preview`＋`check:nav`（686／0）通過。portable-project 四件套齊；traveling 不在 agent-status registry（不寫 dashboard）
@@ -58,7 +58,6 @@
 - 行程地圖底圖對齊 Hub；票券狀態 JSON 預設＋本機 pill
 - 勿用舊 commit 整段覆寫 `days[].photo` metadata
 - 預算每人 `NT$`；刪已付／待付卡
-- 風土／飲食 essay 構圖標準見 `AGENTS.md`：檔案先裁 4:3、版面 cover 對齊。放棄「橫幅 cover 切主體」與「每張依原圖比例所以高低不齊」。沒有相關圖的飲食以 `objectFit: contain` 改走 essay；滿版章節不套這套
-- 作者口吻與選圖見 `AGENTS.md`（2026-09-29）：遊記口吻、資料夾對章、看不懂就換、不湊重複圖、沒相關圖也走 essay。放棄導覽腔與整包相簿自選
+- 風土／飲食 essay 構圖、口吻與選圖見 `.cursor/skills/universum-travel-article/`：檔案先裁 4:3、版面 cover 對齊。放棄「橫幅 cover 切主體」與「每張依原圖比例所以高低不齊」。沒有相關圖的飲食以 `objectFit: contain` 改走 essay；滿版章節不套這套。放棄導覽腔與整包相簿自選
 - 東北照片以下載區資料夾為準，放棄整包相簿自己挑
 - 住宿聯盟連結見 `2026-11-12-booking-cj-affiliate.md`

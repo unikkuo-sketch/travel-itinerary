@@ -167,14 +167,14 @@ Copy-Item -Recurse trips\_template trips\2027_義大利托斯卡尼_蜜月
 
 規劃用 PDF／xlsx／筆記留在本機即可，勿放進 `trips/`（會被打進 `dist`）。
 
-`itinerary.json` 可含兩組獨立章節陣列（欄位相同：`theme`、`title`、`kicker`、`body`、`source`（`label` + `url`，優先日文官方站）、`photo`（同 day photo：`src`／`alt`／`credit`）；選填 `visit` 實訪備註，欄位見規格書第 4 節）：
+`itinerary.json` 可含兩組獨立章節陣列（欄位相同：`theme`、`title`、`kicker`、`body`、`source`（`label` + `url`，優先日文官方站）、`photo`（同 day photo：`src`／`alt`／`credit`）；選填 `visit` 實訪備註，欄位見 skill 的 `references/spec.md`）：
 
 | 陣列 | 頁面 | `theme` | 定位 |
 |------|------|---------|------|
 | `stories[]` | `/trips/{id}/stories.html` | `place`｜`history`｜`culture` | 景點、歷史與文化 |
 | `foods[]` | `/trips/{id}/food.html` | `food`｜`sake` | 食物與酒（含酒藏／地酒；`sake`＝酒） |
 
-寫法、流程與驗收照 [`.cursor/skills/universum-travel-article/`](../.cursor/skills/universum-travel-article/SKILL.md)；風土／飲食細節見 [`docs/stories-food-spec.md`](stories-food-spec.md)；選圖照 `AGENTS.md`「作者口吻與選圖」。未填或空陣列顯示空狀態。建議各至少約 5 則；新圖須補 `ATTRIBUTIONS.md`。
+寫法、流程、選圖與驗收照 [`.cursor/skills/universum-travel-article/`](../.cursor/skills/universum-travel-article/SKILL.md)。未填或空陣列顯示空狀態。建議各至少約 5 則；新圖須補 `ATTRIBUTIONS.md`。
 
 ### 6. 預覽
 

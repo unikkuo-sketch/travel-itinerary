@@ -33,7 +33,6 @@ trips/{id}/photos/          選填，行程封面／每日代表照／風土・�
 trips/_template/        新行程範本
 public/                 favicon、hub hero、robots、sitemap、llms、404
 .cursor/skills/universum-travel-article/  寫文章共用 skill（Cursor 與 Grok Bot 都讀這份）
-docs/stories-food-spec.md   風土／飲食文章規格書（寫作、版面、流程、驗收）
 ATTRIBUTIONS.md         照片素材授權紀錄（新增圖片必須補列）
 ```
 
@@ -67,20 +66,8 @@ ATTRIBUTIONS.md         照片素材授權紀錄（新增圖片必須補列）
 - 行程總覽 `overview[].transport`：已訂班次寫 `車次 · HH:MM`；當日多段用全形 `／` 分隔（渲染成多行 tag）
 - 風土：`stories[]` → `/trips/{id}/stories.html`（`theme`=`place`｜`history`｜`culture`）；滿版章節＋下緣疊文；空陣列顯示空狀態
 - 飲食：`foods[]` → `/trips/{id}/food.html`（`theme`=`food`｜`sake`）；呈現同構風土；空陣列顯示空狀態
-- 寫這個網站的文章一律照 `.cursor/skills/universum-travel-article/`（Cursor 與 Grok Bot 共用）。風土／飲食章節細節仍以 `docs/stories-food-spec.md`（2026-12-23）為準：章節順序、標題、字數、流程、文字稿模板與驗收。新寫或改寫前先讀 skill。事實只來自作者素材，缺的標「待補」去問，不湊字；文字稿經作者確認才改網站
-- 風土／飲食構圖標準（essay 主圖與相關圖，2026-09-28）：
-  - 有 `relatedPhotos`、`reflection`，或 `photo.objectFit === "contain"` 的章節走 essay（主圖在標題下、可點開）。`objectFit: contain` 只用來改版面，不在 essay 框裡留白
-  - 檔案先裁成 **4:3** WebP（長邊最多 1600、品質約 80），再由 CSS `aspect-ratio: 4 / 3` + `object-fit: cover` 鋪滿。主圖欄寬 100%；相關圖同一列同高
-  - 裁切以主體進框為準，不要用 `objectPosition` 去救一張沒裁好的圖。反例：直式原圖塞進橫幅（主體被切掉）；每張依原圖比例排（有的高有的矮）
-  - 相關圖最多 4 張。4 張為 2×2（`story-related-grid--4`）；3 張桌面三等欄
-  - 換圖時改 `alt`，並在 `ATTRIBUTIONS.md` 補一句。滿版章節（`.ph--story`，沒有相關圖且未標 contain）維持原設計，不套這套 4:3
-- 作者口吻與選圖（2026-09-29，東北這趟改稿後的標準；新章照這套寫，不要寫回導覽腔）：
-  - **文案**：`stories[].body`、`foods[].body`、住宿 `hotelNote`／`hotelBlurbTeaser`／`hotelBlurb` 用第一人稱遊記。寫實際怎麼逛、好吃在哪、跟哪家比、人潮／預約／離開時機。口語可留 `~`、`!`、`XD`、括號吐槽。不要寫成官網或抒情短句（反例：「把腳步放慢」「收成可帶走的記憶」）
-  - **錯字**：明顯打字改通（提怎→提早、酒葬→酒造、正宗→政宗、parrt→part）。作者的叫法照留（三颯舞、熟麗）
-  - **住宿三段不重複**：`hotelNote` 常駐一句、`hotelBlurbTeaser` 下一句、`hotelBlurb` 只放展開後才出現的剩下那句。有照片的夜對齊四國：一張封面 + `hotelPhotos` 橫列（在 `<details>` 裡）
-  - **選圖**：只從對應該章的下載資料夾挑，不從別夾借、不從整包相簿自配。看了要認得是哪（街道、整棟、招牌、成排燈籠）。看不出是什麼就換。同一章不要連放幾乎同一張；夠好的只有一張就只放一張
-  - **排版**：有圖的風土／飲食都走 essay。沒有相關圖（如七夕）仍加 `photo.objectFit: "contain"` 維持 essay，不要退回滿版。每日代表照若會被寬幅卡裁掉主體，檔案裁 **16:9** 並設 `photo.aspectRatio: "16 / 9"`
-  - **張數**：相關圖最多 4（連主圖共 5，4 張為 2×2）。作者說再多幾張時補進 `relatedPhotos`，不要另做版面
+- 寫這個網站的文章一律照 `.cursor/skills/universum-travel-article/`（Cursor 與 Grok Bot 共用）。新寫或改寫前先讀 skill。事實只來自作者素材，缺的標「待補」去問，不湊字；文字稿經作者確認才改網站
+- 風土／飲食版面實作：有 `relatedPhotos`、`reflection`，或 `photo.objectFit === "contain"` 的章節走 essay。主圖先裁 4:3 WebP。相關圖最多 4 張。每日代表照若會被寬幅卡裁掉主體，檔案裁 16:9 並設 `photo.aspectRatio: "16 / 9"`。寫法、口吻、選圖細節見 skill
 - SEO：build 預渲染每趟 meta（含 cover OG）＋行程／風土／飲食正文；shopping `noindex`；`/privacy.html` 進 sitemap 與 llms.txt；機器入口 `/llms.txt`、`/llms-full.txt`、`/trips/manifest.json`、`/trips/{id}/itinerary.json`；評估見 `docs/seo-assessment-2026-07-30.md`
 - JSON-LD：`scripts/prerender-trips.mjs` 在 `</head>` 前插入單段 `application/ld+json`（`@graph`）。行程／風土／飲食為 `BlogPosting`＋`BreadcrumbList`（章節空陣列時僅麵包屑）；首頁為 `WebSite`。站名常數 `js/site.js` `SITE_NAME`。發佈／更新日取自 `manifest.trips[].dates`（`trip`／`stories`／`food` 各 `{ published, modified }`，`YYYY-MM-DD`）；改某頁內容或 SEO 文案要手動更新對應 `modified`，純樣式或腳本不更新。缺填則 JSON-LD 不輸出日期
 
