@@ -166,7 +166,8 @@
         "src": "photos/story-shuri.webp",
         "srcMobile": "photos/story-shuri-1200.webp",
         "alt": "首里城正殿",
-        "credit": "宇宙碎片拍攝"
+        "credit": "宇宙碎片拍攝",
+        "objectFit": "contain"
       }
     },
     {
@@ -182,7 +183,8 @@
         "src": "photos/story-naminoue.webp",
         "srcMobile": "photos/story-naminoue-1200.webp",
         "alt": "波上宮本殿與注連繩",
-        "credit": "宇宙碎片拍攝"
+        "credit": "宇宙碎片拍攝",
+        "objectFit": "contain"
       }
     },
     {
@@ -198,7 +200,8 @@
         "src": "photos/story-kouri.webp",
         "srcMobile": "photos/story-kouri-1200.webp",
         "alt": "古宇利大橋與對岸島岩",
-        "credit": "宇宙碎片拍攝"
+        "credit": "宇宙碎片拍攝",
+        "objectFit": "contain"
       }
     },
     {
@@ -214,7 +217,8 @@
         "src": "photos/story-churaumi.webp",
         "srcMobile": "photos/story-churaumi-1200.webp",
         "alt": "美麗海水族館鯨鯊缸",
-        "credit": "宇宙碎片拍攝"
+        "credit": "宇宙碎片拍攝",
+        "objectFit": "contain"
       }
     },
     {
@@ -230,7 +234,8 @@
         "src": "photos/story-sefa.webp",
         "srcMobile": "photos/story-sefa-1200.webp",
         "alt": "齋場御嶽岩隙參道",
-        "credit": "宇宙碎片拍攝"
+        "credit": "宇宙碎片拍攝",
+        "objectFit": "contain"
       }
     },
     {
@@ -246,7 +251,8 @@
         "src": "photos/story-orion.webp",
         "srcMobile": "photos/story-orion-1200.webp",
         "alt": "Orion Happy Park 充填線",
-        "credit": "宇宙碎片拍攝"
+        "credit": "宇宙碎片拍攝",
+        "objectFit": "contain"
       }
     },
     {
@@ -262,7 +268,8 @@
         "src": "photos/story-american.webp",
         "srcMobile": "photos/story-american-1200.webp",
         "alt": "北谷美國村摩天輪與商店街",
-        "credit": "宇宙碎片拍攝"
+        "credit": "宇宙碎片拍攝",
+        "objectFit": "contain"
       }
     }
   ],
@@ -280,7 +287,8 @@
         "src": "photos/food-pork-egg.webp",
         "srcMobile": "photos/food-pork-egg-1200.webp",
         "alt": "豬肉蛋飯糰",
-        "credit": "宇宙碎片拍攝"
+        "credit": "宇宙碎片拍攝",
+        "objectFit": "contain"
       }
     },
     {
@@ -297,7 +305,8 @@
         "src": "photos/food-kariyayama.webp",
         "srcMobile": "photos/food-kariyayama-1200.webp",
         "alt": "嘉例山房泡盛茶與配果",
-        "credit": "宇宙碎片拍攝"
+        "credit": "宇宙碎片拍攝",
+        "objectFit": "contain"
       }
     },
     {
@@ -313,7 +322,8 @@
         "src": "photos/food-seafood-set.webp",
         "srcMobile": "photos/food-seafood-set-1200.webp",
         "alt": "宜野灣午餐的海鮮丼",
-        "credit": "宇宙碎片拍攝"
+        "credit": "宇宙碎片拍攝",
+        "objectFit": "contain"
       }
     },
     {
@@ -333,7 +343,8 @@
         "src": "photos/food-orion.webp",
         "srcMobile": "photos/food-orion-1200.webp",
         "alt": "Orion 啤酒杯、Clear Free 罐與花生",
-        "credit": "宇宙碎片拍攝"
+        "credit": "宇宙碎片拍攝",
+        "objectFit": "contain"
       }
     }
   ],

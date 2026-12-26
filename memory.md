@@ -4,7 +4,9 @@
 
 ## 待辦
 
-無
+- 2018 與沖繩風土／飲食已改 essay，待作者看過
+- Grok Bot 技能同步（作者記到週一）
+- `npm run check:jsonld` 仍失敗：檢查只看 img src，預渲染把手機檔放在 src
 
 ## 進行中 / 已知問題
 
@@ -29,10 +31,12 @@
 
 ## 近期
 
+- 2026-12-26：沖繩風土 7 章、飲食 4 章改走 essay。正文、標題、來源、`visit` 未改。沒有相關圖，各章主圖加 `photo.objectFit: "contain"`。嘉例山房與 Orion 原本已因 `visit` 走 essay。
+- 2026-12-26：2018 風土／飲食 9 章改走 essay。正文、標題、來源未改。這趟沒有相關圖，各章主圖加 `photo.objectFit: "contain"` 只為選版面。
 - 2026-12-26：已完成旅程沒有拍到的住宿，先不補住宿主圖。已有封面的維持。沒有 `hotelPhoto` 的住宿仍只顯示既有文字區塊。
 - 2026-12-26：作者指定補圖與拿掉沒吃過的飲食章。沖繩 `day5` 改用洞內 LINE 照 `line_134979917872929.jpg`；原檔僅 500×375，不放大。苦瓜炒肉、塔可飯兩章拿掉，改成「嘉例山房 泡盛茶」。原「泡盛與 Orion」改成「Orion Happy Park 啤酒」，主圖用 `IMAG1970.jpg`。北海道 `day5` 改用富良野單車途中風景 `PXL_20230831_061213295.jpg`。2018 飲食章「鱒園 文助」先拿掉；行程頁午餐站名維持。波上宮、沖繩海鮮、北海道 Day 8 維持。首頁 hero 改用 2019 沖繩古宇利大橋自拍 `IMAG1701.jpg`，主檔寬 2000，署名改為宇宙碎片拍攝。
 - 2026-12-25：新增共用文章 skill `.cursor/skills/universum-travel-article/`，融合 Grok Bot 技能與 12/23 風土／飲食規格。Cursor 與 Grok Bot 寫稿都讀這份。重複的 `docs/stories-food-spec.md` 已刪，內容在 skill。同日補規則漏洞：加長仍不湊字、店名日期不一致先問、交稿前對 checklist、做不到的同步標未執行；流程只留 SKILL.md；刪 `references/sources.md`。`AGENTS.md` 與 `docs/add-trip.md` 的版面／選圖／Booking 規格改為指向 skill。`check:affiliate` 不再寫死 8 條清單
-- 2026-12-25：照片品質規格已併入 skill；舊圖重做與滿版章改 essay 仍待後續
+- 2026-12-25：照片品質規格已併入 skill；舊圖重做已完成。2018 與沖繩滿版章已改 essay
 - 2026-12-25：大圖兩檔契約＝`src` 主檔、手機檔 `-1200.webp`、有檔才寫 `srcMobile`；無手機檔不輸出 srcset
 - 2026-12-25：排版與 srcset 已接上；舊圖仍是單檔，重做列為後續
 - 2026-12-26：住宿封面補 3:4。熱海三張原本已符合，未重做。北海道玉之湯因重量上限寬 940、托麗芙特寬 1200，都不加 `-1200`。定山溪住宿主圖另存 `jozankei-hotel-cover.webp`，風土相關圖仍用 4:3 的 `jozankei-hotel-exterior.webp`。四國 JAQ 與東北壯觀由直式原檔重出，並加 `-1200`。2018 與沖繩沒有住宿主圖。

@@ -154,7 +154,8 @@
         "src": "photos/story-nagoya.webp",
         "srcMobile": "photos/story-nagoya-1200.webp",
         "alt": "名古屋城天守",
-        "credit": "宇宙碎片拍攝"
+        "credit": "宇宙碎片拍攝",
+        "objectFit": "contain"
       }
     },
     {
@@ -170,7 +171,8 @@
         "src": "photos/story-takayama.webp",
         "srcMobile": "photos/story-takayama-1200.webp",
         "alt": "高山老街木造街屋",
-        "credit": "宇宙碎片拍攝"
+        "credit": "宇宙碎片拍攝",
+        "objectFit": "contain"
       }
     },
     {
@@ -186,7 +188,8 @@
         "src": "photos/story-shirakawa.webp",
         "srcMobile": "photos/story-shirakawa-1200.webp",
         "alt": "白川鄉合掌造聚落與山景",
-        "credit": "宇宙碎片拍攝"
+        "credit": "宇宙碎片拍攝",
+        "objectFit": "contain"
       }
     },
     {
@@ -202,7 +205,8 @@
         "src": "photos/story-kenrokuen.webp",
         "srcMobile": "photos/story-kenrokuen-1200.webp",
         "alt": "兼六園徽軫燈籠",
-        "credit": "宇宙碎片拍攝"
+        "credit": "宇宙碎片拍攝",
+        "objectFit": "contain"
       }
     },
     {
@@ -218,7 +222,8 @@
         "src": "photos/story-tateyama.webp",
         "srcMobile": "photos/story-tateyama-1200.webp",
         "alt": "立山黑部雪之大谷與阿爾卑斯路線巴士",
-        "credit": "宇宙碎片拍攝"
+        "credit": "宇宙碎片拍攝",
+        "objectFit": "contain"
       }
     }
   ],
@@ -236,7 +241,8 @@
         "src": "photos/food-hitsumabushi.webp",
         "srcMobile": "photos/food-hitsumabushi-1200.webp",
         "alt": "しら河鰻魚飯三吃定食",
-        "credit": "宇宙碎片拍攝"
+        "credit": "宇宙碎片拍攝",
+        "objectFit": "contain"
       }
     },
     {
@@ -252,7 +258,8 @@
         "src": "photos/food-gero-dinner.webp",
         "srcMobile": "photos/food-gero-dinner-1200.webp",
         "alt": "下呂溫泉旅館會席晚餐",
-        "credit": "宇宙碎片拍攝"
+        "credit": "宇宙碎片拍攝",
+        "objectFit": "contain"
       }
     },
     {
@@ -268,7 +275,8 @@
         "src": "photos/food-omicho-kaisendon.webp",
         "srcMobile": "photos/food-omicho-kaisendon-1200.webp",
         "alt": "近江町市場海鮮丼",
-        "credit": "宇宙碎片拍攝"
+        "credit": "宇宙碎片拍攝",
+        "objectFit": "contain"
       }
     },
     {
@@ -284,7 +292,8 @@
         "src": "photos/food-higashi-chaya.webp",
         "srcMobile": "photos/food-higashi-chaya-1200.webp",
         "alt": "東茶屋街格子店面與暖簾",
-        "credit": "宇宙碎片拍攝"
+        "credit": "宇宙碎片拍攝",
+        "objectFit": "contain"
       }
     }
   ],
