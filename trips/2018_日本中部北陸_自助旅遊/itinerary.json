@@ -257,22 +257,6 @@
     },
     {
       "theme": "food",
-      "title": "鱒園 文助",
-      "kicker": "岐阜・白川村",
-      "body": "合掌村周邊以淡水魚料理聞名；本趟於荻町一帶文助用午餐，是巴士間隔中踏實的一頓。",
-      "source": {
-        "label": "白川鄉観光協会",
-        "url": "https://shirakawa-go.gr.jp/"
-      },
-      "photo": {
-        "src": "photos/food-masuzono.webp",
-        "srcMobile": "photos/food-masuzono-1200.webp",
-        "alt": "淡水魚鍋與定食",
-        "credit": "宇宙碎片拍攝"
-      }
-    },
-    {
-      "theme": "food",
       "title": "近江町市場海鮮丼",
       "kicker": "石川・金澤",
       "body": "金澤的廚房：新鮮海產、壽司與丼物攤位密集。本趟於市場用餐後再走東茶屋街，順路完成城下町食景雙線。",

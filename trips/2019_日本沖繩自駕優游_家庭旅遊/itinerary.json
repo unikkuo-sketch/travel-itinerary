@@ -285,34 +285,19 @@
     },
     {
       "theme": "food",
-      "title": "苦瓜炒肉",
-      "kicker": "沖繩・ゴーヤーチャンプルー",
-      "body": "ゴーヤー的苦、豆腐的軟與豬肉香氣拌在一起，是島上最日常的家常味。旅途中可在食堂或酒店早餐遇見它。",
-      "source": {
-        "label": "おきなわ物語",
-        "url": "https://www.okinawastory.jp/"
+      "title": "嘉例山房 泡盛茶",
+      "kicker": "那霸・首里",
+      "body": "抵達首日下午，在首里的嘉例山房體驗泡盛茶（ぶくぶく茶）。",
+      "visit": {
+        "when": "Day 1 下午",
+        "ordered": "泡盛茶（ぶくぶく茶）",
+        "paid": "¥400/人"
       },
       "photo": {
-        "src": "photos/food-goya.webp",
-        "alt": "苦瓜炒肉（ゴーヤーチャンプルー）",
-        "credit": "Jpatokal / CC BY-SA 3.0",
-        "objectPosition": "center center"
-      }
-    },
-    {
-      "theme": "food",
-      "title": "塔可飯",
-      "kicker": "沖繩・タコライス",
-      "body": "美軍文化留下的在地化快餐：醬汁絞肉蓋在白飯上，再加生菜起司。北谷美國村一帶最容易遇見它。",
-      "source": {
-        "label": "おきなわ物語",
-        "url": "https://www.okinawastory.jp/"
-      },
-      "photo": {
-        "src": "photos/food-taco.webp",
-        "alt": "沖繩塔可飯",
-        "credit": "Nelo Hotsuma / CC BY 2.0",
-        "objectPosition": "center center"
+        "src": "photos/food-kariyayama.webp",
+        "srcMobile": "photos/food-kariyayama-1200.webp",
+        "alt": "嘉例山房泡盛茶與配果",
+        "credit": "宇宙碎片拍攝"
       }
     },
     {
@@ -333,17 +318,21 @@
     },
     {
       "theme": "sake",
-      "title": "泡盛與 Orion",
-      "kicker": "沖繩・島酒",
-      "body": "泡盛是以泰國米與黑麴釀成的蒸留酒；Orion 則是餐桌上最常見的島產啤酒。嘉例山房的泡盛茶與名護啤酒廠，把兩條酒脈一次摸到。",
+      "title": "Orion Happy Park 啤酒",
+      "kicker": "名護・東江",
+      "body": "Day 4 上午去名護的 Orion Happy Park。這張是當時桌上的 Orion 杯，旁邊還有 Orion Clear Free。",
+      "visit": {
+        "when": "Day 4 上午",
+        "tip": "啤酒廠需預約"
+      },
       "source": {
-        "label": "沖縄県酒造組合",
-        "url": "https://www.okinawaso.jp/"
+        "label": "オリオンビール（公式）",
+        "url": "https://www.orionbeer.co.jp/"
       },
       "photo": {
-        "src": "photos/food-awamori.webp",
-        "srcMobile": "photos/food-awamori-1200.webp",
-        "alt": "嘉例山房泡盛茶與配果",
+        "src": "photos/food-orion.webp",
+        "srcMobile": "photos/food-orion-1200.webp",
+        "alt": "Orion 啤酒杯、Clear Free 罐與花生",
         "credit": "宇宙碎片拍攝"
       }
     }
@@ -824,8 +813,7 @@
       ],
       "photo": {
         "src": "photos/day5.webp",
-        "srcMobile": "photos/day5-1200.webp",
-        "alt": "南之島洞窟探險集合處招牌",
+        "alt": "洞窟探險裡的鐘乳石與同行隊伍",
         "credit": "宇宙碎片拍攝"
       }
     },
