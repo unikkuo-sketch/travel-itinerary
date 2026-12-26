@@ -238,6 +238,7 @@
       },
       "photo": {
         "src": "photos/story-tanabata.webp",
+        "srcMobile": "photos/story-tanabata-1200.webp",
         "alt": "仙台七夕祭拱廊垂下的吹流し",
         "credit": "宇宙碎片拍攝",
         "objectFit": "contain"
@@ -250,6 +251,7 @@
       "body": "盛岡市區可以到總鎮守的八幡宮，和明治時期的岩手銀行赤煉瓦館逛逛，殺個時間慢慢往三颯舞祭典的會場走。",
       "photo": {
         "src": "photos/story-morioka-brick.webp",
+        "srcMobile": "photos/story-morioka-brick-1200.webp",
         "alt": "岩手銀行赤煉瓦館的鐘樓與紅磚立面",
         "credit": "宇宙碎片拍攝"
       },
@@ -273,6 +275,7 @@
       "body": "來到青森市區，有名的青森蘋果水池就在廣田神社，人很多是個人氣景點，逛完也推薦去附近的善知鳥神社走走喔~ 寧靜很多，有種舒暢感。",
       "photo": {
         "src": "photos/story-hirota.webp",
+        "srcMobile": "photos/story-hirota-1200.webp",
         "alt": "廣田神社拜殿、黃幕與善知鳥繪",
         "credit": "宇宙碎片拍攝"
       },
@@ -296,6 +299,7 @@
       "body": "位於青森市區附近，公車可抵達，冬天是滑雪勝地，夏天開放草坡滑車，想體驗速度感的人，非常推薦來這邊~",
       "photo": {
         "src": "photos/story-moya.webp",
+        "srcMobile": "photos/story-moya-1200.webp",
         "alt": "MOYA HILLS 玻璃大廳外觀",
         "credit": "宇宙碎片拍攝"
       },
@@ -323,6 +327,7 @@
       },
       "photo": {
         "src": "photos/story-nebuta.webp",
+        "srcMobile": "photos/story-nebuta-1200.webp",
         "alt": "青森睡魔祭風神與蛇的燈籠山車",
         "credit": "宇宙碎片拍攝"
       },
@@ -346,7 +351,8 @@
       "body": "和青森的立體ねぶた不同，弘前的睡魔祭花燈走2D風，規模跟人潮都小很多，逛起來比較舒服。",
       "photo": {
         "src": "photos/story-neputa.webp",
-        "alt": "弘前ねぷた扇形燈籠上的武者與鬼神",
+        "srcMobile": "photos/story-neputa-1200.webp",
+        "alt": "弘前日光下的ねぷた扇形燈籠，扇面上有武者與鬼神",
         "credit": "宇宙碎片拍攝"
       },
       "relatedPhotos": [
@@ -369,6 +375,7 @@
       "body": "弘前往秋田的觀光列車-白神號。沿著五能線走海線，沿途會停千疊岩，放大家走走看海~想搭的記得1個月前預約搶票，2號車廂是包廂款。",
       "photo": {
         "src": "photos/story-shirakami.webp",
+        "srcMobile": "photos/story-shirakami-1200.webp",
         "alt": "白神號駕駛座望向田野與彎道",
         "credit": "宇宙碎片拍攝"
       },
@@ -392,6 +399,7 @@
       "body": "在晚上的竿燈祭上場前，可以來這邊了解文化歷史，還可以體驗撐個小竿燈喔~真的有重!",
       "photo": {
         "src": "photos/story-kanto-museum.webp",
+        "srcMobile": "photos/story-kanto-museum-1200.webp",
         "alt": "傳承館內成串的竿燈燈籠",
         "credit": "宇宙碎片拍攝"
       },
@@ -419,6 +427,7 @@
       },
       "photo": {
         "src": "photos/story-kanto-night.webp",
+        "srcMobile": "photos/story-kanto-night-1200.webp",
         "alt": "秋田竿燈祭夜空中彎成弧的燈籠竿",
         "credit": "宇宙碎片拍攝"
       },
@@ -446,6 +455,7 @@
       },
       "photo": {
         "src": "photos/story-kakunodate.webp",
+        "srcMobile": "photos/story-kakunodate-1200.webp",
         "alt": "角館武家屋敷的白壁與黑木骨架",
         "credit": "宇宙碎片拍攝"
       },
@@ -473,6 +483,7 @@
       },
       "photo": {
         "src": "photos/story-matsushima.webp",
+        "srcMobile": "photos/story-matsushima-1200.webp",
         "alt": "松島灣的松島、遊船與島上屋瓦",
         "credit": "宇宙碎片拍攝"
       },
@@ -500,6 +511,7 @@
       },
       "photo": {
         "src": "photos/story-zuihoden.webp",
+        "srcMobile": "photos/story-zuihoden-1200.webp",
         "alt": "瑞鳳殿匾額與唐門",
         "credit": "宇宙碎片拍攝"
       },
@@ -529,6 +541,7 @@
       },
       "photo": {
         "src": "photos/food-zenjiro.webp",
+        "srcMobile": "photos/food-zenjiro-1200.webp",
         "alt": "善治郎炭烤牛舌與高麗菜",
         "credit": "宇宙碎片拍攝"
       },
@@ -552,6 +565,7 @@
       "body": "仙台有名的還有毛豆製品，雖然我是毛豆控，雖然毛豆做成甜的不難吃不違和，可是需要注意糖分爆擊。",
       "photo": {
         "src": "photos/food-edamame.webp",
+        "srcMobile": "photos/food-edamame-1200.webp",
         "alt": "喜久水庵枝豆霜淇淋",
         "credit": "宇宙碎片拍攝"
       },
@@ -579,6 +593,7 @@
       },
       "photo": {
         "src": "photos/food-koiwai-set.webp",
+        "srcMobile": "photos/food-koiwai-set-1200.webp",
         "alt": "小岩井優格、瓶裝牛乳與冰淇淋",
         "credit": "宇宙碎片拍攝"
       },
@@ -612,6 +627,7 @@
       "body": "到哪裡都要去當地酒造一下! 這次帶回來朝開酒造的熟麗，酒香足不會太甜太嗆，主打平衡且不用冰 (個人覺得最好喝的那支要冰袋不回來啊)。",
       "photo": {
         "src": "photos/food-asabiraki.webp",
+        "srcMobile": "photos/food-asabiraki-1200.webp",
         "alt": "朝開酒藏霜淇淋",
         "credit": "宇宙碎片拍攝"
       },
@@ -639,6 +655,7 @@
       },
       "photo": {
         "src": "photos/food-morioka-reimen.webp",
+        "srcMobile": "photos/food-morioka-reimen-1200.webp",
         "alt": "ぴょんぴょん舎盛岡冷麺",
         "credit": "宇宙碎片拍攝"
       },
@@ -666,6 +683,7 @@
       },
       "photo": {
         "src": "photos/food-afactory.webp",
+        "srcMobile": "photos/food-afactory-1200.webp",
         "alt": "A-FACTORY 蘋果霜淇淋兩球",
         "credit": "宇宙碎片拍攝"
       },
@@ -693,6 +711,7 @@
       },
       "photo": {
         "src": "photos/food-hasshoku-scallop.webp",
+        "srcMobile": "photos/food-hasshoku-scallop-1200.webp",
         "alt": "八食中心的帆立貝刺身",
         "credit": "宇宙碎片拍攝"
       },
@@ -720,6 +739,7 @@
       },
       "photo": {
         "src": "photos/food-shiny-apple.webp",
+        "srcMobile": "photos/food-shiny-apple-1200.webp",
         "alt": "Shiny 青森蘋果氣泡果汁兩瓶（車窗景色）",
         "credit": "宇宙碎片拍攝",
         "objectPosition": "center center",
@@ -737,6 +757,7 @@
       },
       "photo": {
         "src": "photos/food-hassen.webp",
+        "srcMobile": "photos/food-hassen-1200.webp",
         "alt": "八戶酒造陸奥八仙特別純米酒瓶",
         "credit": "宇宙碎片拍攝",
         "objectPosition": "center center",
@@ -750,6 +771,7 @@
       "body": "超級有特色的居酒屋，可以點套餐吃到秋田名物，有神秘表演喔~",
       "photo": {
         "src": "photos/food-nagaya.webp",
+        "srcMobile": "photos/food-nagaya-1200.webp",
         "alt": "秋田長屋酒場的刺身拼盤",
         "credit": "宇宙碎片拍攝"
       },
@@ -777,6 +799,7 @@
       },
       "photo": {
         "src": "photos/food-inaniwa-set.webp",
+        "srcMobile": "photos/food-inaniwa-set-1200.webp",
         "alt": "角館ふきや比內地雞親子丼與稻庭烏龍",
         "credit": "宇宙碎片拍攝"
       },
@@ -800,6 +823,7 @@
       "body": "牛舌 part 2，司的牛舌相較善治郎屬於脆的流派，個人比較喜歡善治郎。",
       "photo": {
         "src": "photos/food-tsukasa.webp",
+        "srcMobile": "photos/food-tsukasa-1200.webp",
         "alt": "司牛舌的炭烤牛舌",
         "credit": "宇宙碎片拍攝"
       },

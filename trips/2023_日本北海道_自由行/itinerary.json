@@ -142,6 +142,7 @@
       },
       "photo": {
         "src": "photos/story-jigokudani-valley.webp",
+        "srcMobile": "photos/story-jigokudani-valley-1200.webp",
         "alt": "登別地獄谷日間硫氣谷與木棧道空景",
         "credit": "宇宙碎片拍攝"
       },
@@ -169,6 +170,7 @@
       },
       "photo": {
         "src": "photos/story-hokudai-building.webp",
+        "srcMobile": "photos/story-hokudai-building-1200.webp",
         "alt": "北海道大學校園歷史洋館",
         "credit": "宇宙碎片拍攝"
       },
@@ -196,6 +198,7 @@
       },
       "photo": {
         "src": "photos/story-jingu-hall.webp",
+        "srcMobile": "photos/story-jingu-hall-1200.webp",
         "alt": "北海道神宮本殿",
         "credit": "宇宙碎片拍攝"
       },
@@ -224,6 +227,7 @@
       },
       "photo": {
         "src": "photos/story-otaru-canal.webp",
+        "srcMobile": "photos/story-otaru-canal-1200.webp",
         "alt": "小樽運河",
         "credit": "宇宙碎片拍攝"
       },
@@ -251,6 +255,7 @@
       },
       "photo": {
         "src": "photos/story-furano-hills-valley.webp",
+        "srcMobile": "photos/story-furano-hills-valley-1200.webp",
         "alt": "富良野盆地綠黃田塊與遠山丘陵全景",
         "credit": "宇宙碎片拍攝"
       },
@@ -278,6 +283,7 @@
       },
       "photo": {
         "src": "photos/story-jozankei-waterfall.webp",
+        "srcMobile": "photos/story-jozankei-waterfall-1200.webp",
         "alt": "定山溪森林溪瀑",
         "credit": "宇宙碎片拍攝"
       },
@@ -307,6 +313,7 @@
       },
       "photo": {
         "src": "photos/food-kani-legs.webp",
+        "srcMobile": "photos/food-kani-legs-1200.webp",
         "alt": "開陽亭蟹腳與蟹鉗盤，旁有檸檬與竹葉",
         "credit": "宇宙碎片拍攝"
       },
@@ -334,6 +341,7 @@
       },
       "photo": {
         "src": "photos/food-letao-strawberry-hero.webp",
+        "srcMobile": "photos/food-letao-strawberry-hero-1200.webp",
         "alt": "小樽 LeTAO 草莓塔（圓塔置中）",
         "credit": "宇宙碎片拍攝"
       },
@@ -361,6 +369,7 @@
       },
       "photo": {
         "src": "photos/food-jingisukan-main-fix.webp",
+        "srcMobile": "photos/food-jingisukan-main-fix-1200.webp",
         "alt": "旭川ひつじ家成吉思汗鐵鍋烤羊肉",
         "credit": "宇宙碎片拍攝"
       },
@@ -415,6 +424,7 @@
       },
       "photo": {
         "src": "photos/food-furano-cheese-exterior.webp",
+        "srcMobile": "photos/food-furano-cheese-exterior-1200.webp",
         "alt": "富良野起司工廠外觀與「富良野チーズ工房」招牌",
         "credit": "宇宙碎片拍攝"
       },
@@ -442,6 +452,7 @@
       },
       "photo": {
         "src": "photos/story-furano-wine.webp",
+        "srcMobile": "photos/story-furano-wine-1200.webp",
         "alt": "富良野葡萄酒工房酒窖",
         "credit": "宇宙碎片拍攝"
       },

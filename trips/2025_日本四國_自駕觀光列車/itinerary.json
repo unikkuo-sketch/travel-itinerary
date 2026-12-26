@@ -165,6 +165,7 @@
       },
       "photo": {
         "src": "photos/day1-ritsurin-pond.webp",
+        "srcMobile": "photos/day1-ritsurin-pond-1200.webp",
         "alt": "栗林公園池畔松樹與倒影",
         "credit": "宇宙碎片拍攝",
         "objectPosition": "center center"
@@ -193,6 +194,7 @@
       },
       "photo": {
         "src": "photos/story-angel-road.webp",
+        "srcMobile": "photos/story-angel-road-1200.webp",
         "alt": "退潮時的小豆島天使之路沙洲與前島",
         "credit": "宇宙碎片拍攝",
         "objectPosition": "center 42%"
@@ -221,6 +223,7 @@
       },
       "photo": {
         "src": "photos/story-olive-windmill.webp",
+        "srcMobile": "photos/story-olive-windmill-1200.webp",
         "alt": "小豆島橄欖公園白色風車與橄欖樹",
         "credit": "宇宙碎片拍攝",
         "objectPosition": "center center"
@@ -251,6 +254,7 @@
       },
       "photo": {
         "src": "photos/story-konpira-goshuin.webp",
+        "srcMobile": "photos/story-konpira-goshuin-1200.webp",
         "alt": "金刀比羅宮黑色御朱印與朱色社殿背景",
         "credit": "宇宙碎片拍攝"
       },
@@ -279,6 +283,7 @@
       },
       "photo": {
         "src": "photos/story-kinryo-entrance.webp",
+        "srcMobile": "photos/story-kinryo-entrance-1200.webp",
         "alt": "金陵酒造參道入口外觀與暖簾",
         "credit": "宇宙碎片拍攝"
       },
@@ -306,6 +311,7 @@
       },
       "photo": {
         "src": "photos/story-dogo.webp",
+        "srcMobile": "photos/story-dogo-1200.webp",
         "alt": "夜晚道後溫泉本館後方",
         "credit": "宇宙碎片拍攝"
       },
@@ -343,6 +349,7 @@
       },
       "photo": {
         "src": "photos/story-matsuyamajo-courtyard.webp",
+        "srcMobile": "photos/story-matsuyamajo-courtyard-1200.webp",
         "alt": "松山城天守與市區遠景",
         "credit": "宇宙碎片拍攝",
         "objectPosition": "center center"
@@ -383,6 +390,7 @@
       },
       "photo": {
         "src": "photos/story-shimonada.webp",
+        "srcMobile": "photos/story-shimonada-1200.webp",
         "alt": "下灘駅月台列車與瀬戸内海",
         "credit": "宇宙碎片拍攝",
         "objectPosition": "center center"
@@ -411,6 +419,7 @@
       },
       "photo": {
         "src": "photos/story-uwajima-tenshu.webp",
+        "srcMobile": "photos/story-uwajima-tenshu-1200.webp",
         "alt": "宇和島城天守",
         "credit": "宇宙碎片拍攝",
         "objectPosition": "center center"
@@ -441,6 +450,7 @@
       },
       "photo": {
         "src": "photos/story-ryugado.webp",
+        "srcMobile": "photos/story-ryugado-1200.webp",
         "alt": "龍河洞洞穴入口與神社",
         "credit": "宇宙碎片拍攝",
         "objectPosition": "center center"
@@ -479,6 +489,7 @@
       },
       "photo": {
         "src": "photos/story-train-ryoma.webp",
+        "srcMobile": "photos/story-train-ryoma-1200.webp",
         "alt": "志国土佐時代の夜明けのものがたり車頭",
         "credit": "宇宙碎片拍攝",
         "objectPosition": "center center"
@@ -517,6 +528,7 @@
       },
       "photo": {
         "src": "photos/story-kochijo.webp",
+        "srcMobile": "photos/story-kochijo-1200.webp",
         "alt": "高知城天守與庭園",
         "credit": "宇宙碎片拍攝",
         "objectPosition": "center center"
@@ -545,6 +557,7 @@
       },
       "photo": {
         "src": "photos/story-oboke.webp",
+        "srcMobile": "photos/story-oboke-1200.webp",
         "alt": "祖谷藤蔓橋正面對稱構圖",
         "credit": "宇宙碎片拍攝",
         "objectPosition": "center center"
@@ -585,6 +598,7 @@
       },
       "photo": {
         "src": "photos/food-udon.webp",
+        "srcMobile": "photos/food-udon-1200.webp",
         "alt": "讚岐烏龍麵天婦羅定食",
         "credit": "宇宙碎片拍攝",
         "objectPosition": "center center",
@@ -602,6 +616,7 @@
       },
       "photo": {
         "src": "photos/food-olive-softserve.webp",
+        "srcMobile": "photos/food-olive-softserve-1200.webp",
         "alt": "小豆島橄欖霜淇淋",
         "credit": "宇宙碎片拍攝",
         "objectPosition": "center center",
@@ -619,6 +634,7 @@
       },
       "photo": {
         "src": "photos/food-kirinomori.webp",
+        "srcMobile": "photos/food-kirinomori-1200.webp",
         "alt": "霧の森抹茶霜淇淋",
         "credit": "宇宙碎片拍攝",
         "objectPosition": "center center"
@@ -647,6 +663,7 @@
       },
       "photo": {
         "src": "photos/food-ozu-aburaya.webp",
+        "srcMobile": "photos/food-ozu-aburaya-1200.webp",
         "alt": "大洲爐端油屋栗子豬肉飯",
         "credit": "宇宙碎片拍攝",
         "objectPosition": "center center"
@@ -671,6 +688,7 @@
       "body": "這家大推! 高知名物鰹魚半敲燒好吃之外，平日晚上定食竟然只要￥1,600，還附一杯飲料而且可以點酒喔!!好吃cp值高。",
       "photo": {
         "src": "photos/food-katsuo.webp",
+        "srcMobile": "photos/food-katsuo-1200.webp",
         "alt": "居酒屋かど家鰹魚定食全盤",
         "credit": "宇宙碎片拍攝",
         "objectPosition": "center center"
@@ -699,6 +717,7 @@
       },
       "photo": {
         "src": "photos/food-tosa-market.webp",
+        "srcMobile": "photos/food-tosa-market-1200.webp",
         "alt": "とさのさと Agri Colletto 標誌",
         "credit": "宇宙碎片拍攝",
         "objectPosition": "center center"
@@ -738,6 +757,7 @@
       },
       "photo": {
         "src": "photos/food-kinryo-sake-kasu-ice.webp",
+        "srcMobile": "photos/food-kinryo-sake-kasu-ice-1200.webp",
         "alt": "金陵酒造酒粕冰淇淋",
         "credit": "宇宙碎片拍攝",
         "objectPosition": "center center",
@@ -755,6 +775,7 @@
       },
       "photo": {
         "src": "photos/food-dogo-citrus.webp",
+        "srcMobile": "photos/food-dogo-citrus-1200.webp",
         "alt": "道後商店街三杯柑橘汁",
         "credit": "宇宙碎片拍攝",
         "objectPosition": "center center"
