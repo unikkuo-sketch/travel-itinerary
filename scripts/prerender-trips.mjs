@@ -363,16 +363,29 @@ function metaContent(html, attr, key) {
   return re.exec(html)?.[1];
 }
 
+function webpWidth(buf) {
+  const fourcc = buf.toString('ascii', 12, 16);
+  if (fourcc === 'VP8X') return 1 + buf.readUIntLE(24, 3);
+  if (fourcc === 'VP8 ') return buf.readUInt16LE(26) & 0x3fff;
+  if (fourcc === 'VP8L') return (buf.readUInt32LE(21) & 0x3fff) + 1;
+  throw new Error(`unsupported webp ${fourcc}`);
+}
+
 function injectHubHeroSrcset(html) {
   const mobileRel = mobileRelFromMaster('images/hub-hero.webp');
+  const masterPath = existsSync(join(DIST, 'images/hub-hero.webp'))
+    ? join(DIST, 'images/hub-hero.webp')
+    : join('public', 'images/hub-hero.webp');
   if (!existsSync(join(DIST, mobileRel)) && !existsSync(join('public', mobileRel))) return html;
   const attrs = responsivePhotoAttrs(
     { src: '/images/hub-hero.webp', srcMobile: `/${mobileRel}` },
     'ph--hero'
   );
+  const width = webpWidth(readFileSync(masterPath));
+  const srcset = attrs.srcset.replace(/ \d+w$/, ` ${width}w`);
   return html.replace(
     '<img class="ph-img" src="/images/hub-hero.webp"',
-    `<img class="ph-img" src="${attrs.src}" srcset="${attrs.srcset}" sizes="${attrs.sizes}"`
+    `<img class="ph-img" src="${attrs.src}" srcset="${srcset}" sizes="${attrs.sizes}"`
   );
 }
 

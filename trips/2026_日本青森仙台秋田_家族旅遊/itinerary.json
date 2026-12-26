@@ -969,6 +969,7 @@
       "hotelUrl": "https://www.kqzyfj.com/click-101911030-17293139?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fjp%2Fooedo-onsen-monogatari-sohkan.zh-tw.html",
       "hotelPhoto": {
         "src": "photos/hotel-soukan.webp",
+        "srcMobile": "photos/hotel-soukan-1200.webp",
         "alt": "夜間的ホテル壮観館舍與落地窗",
         "credit": "宇宙碎片拍攝"
       },

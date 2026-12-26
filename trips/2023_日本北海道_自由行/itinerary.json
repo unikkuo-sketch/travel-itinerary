@@ -702,7 +702,8 @@
       "hotelBlurb": "旅程倒數第二天轉住定山溪，選本館一泊二食。晚餐依飯店時間入席的懷石，早餐自助；隔天付溫泉稅後下山回札幌趕機。適合想在札幌近郊溫泉鄉收尾、少搬一次行李的家庭或小團體。",
       "hotelUrl": "https://www.kqzyfj.com/click-101911030-17293139?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fjp%2Fjozankei-view.zh-tw.html",
       "hotelPhoto": {
-        "src": "photos/jozankei-hotel-exterior.webp",
+        "src": "photos/jozankei-hotel-cover.webp",
+        "srcMobile": "photos/jozankei-hotel-cover-1200.webp",
         "alt": "定山溪豪景飯店外觀",
         "credit": "宇宙碎片拍攝"
       },
@@ -1207,8 +1208,9 @@
           "tag": "午餐",
           "photo": {
             "src": "photos/day5.webp",
-            "alt": "富田農場花田",
-            "credit": "Douglas Perkins / CC BY 4.0"
+            "srcMobile": "photos/day5-1200.webp",
+            "alt": "富良野丘陵田園與遠山",
+            "credit": "宇宙碎片拍攝"
           }
         },
         {
@@ -1256,8 +1258,9 @@
       ],
       "photo": {
         "src": "photos/day5.webp",
-        "alt": "富田農場花田",
-        "credit": "Douglas Perkins / CC BY 4.0"
+        "srcMobile": "photos/day5-1200.webp",
+        "alt": "富良野丘陵田園與遠山",
+        "credit": "宇宙碎片拍攝"
       },
       "photos": [
         {
@@ -1303,8 +1306,9 @@
           "tag": "單車",
           "photo": {
             "src": "photos/day6.webp",
-            "alt": "美瑛白金青池",
-            "credit": "AndyLeungHK / CC0"
+            "srcMobile": "photos/day6-1200.webp",
+            "alt": "美瑛丘陵麥田與遠山",
+            "credit": "宇宙碎片拍攝"
           }
         },
         {
@@ -1346,8 +1350,9 @@
       ],
       "photo": {
         "src": "photos/day6.webp",
-        "alt": "美瑛白金青池",
-        "credit": "AndyLeungHK / CC0"
+        "srcMobile": "photos/day6-1200.webp",
+        "alt": "美瑛丘陵麥田與遠山",
+        "credit": "宇宙碎片拍攝"
       },
       "photos": [
         {
@@ -1472,8 +1477,9 @@
       ],
       "photo": {
         "src": "photos/day8.webp",
-        "alt": "新千歲機場航廈",
-        "credit": "663highland / CC BY 2.5"
+        "srcMobile": "photos/day8-1200.webp",
+        "alt": "定山溪飯店窗外的山林",
+        "credit": "宇宙碎片拍攝"
       }
     }
   ],

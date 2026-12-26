@@ -8,13 +8,16 @@
 
 | 檔案 | 內容 | 作者 | 授權 | 來源 |
 |---|---|---|---|---|
-| `public/images/hub-hero.webp` | 河津川河津櫻與踊り子號列車 | 9689tatsuya | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Shizuoka-Kawazu_cherry_blossoms_and_Odoriko-xl.jpg) |
+| `public/images/hub-hero.webp` | 河津川河津櫻與踊り子號列車 | 9689tatsuya | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Shizuoka-Kawazu_cherry_blossoms_and_Odoriko-xl.jpg)（2026-12-26 沿用站上既有檔重匯出，不換授權原檔、不放大。因重量上限寬 1560，並另存 `hub-hero-1200.webp`） |
+| `public/images/hub-hero-1200.webp` | 同上，手機寬 | 9689tatsuya | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | 由 `hub-hero.webp` 縮出 |
 
 ## trips/2026_日本熱海長瀞_家族旅遊/photos/
 
 2026-09-30：改以下載區已分好的 zip。明治神宮、熱海布丁刪除（含購物清單）。封面與每日裁 16:9，風土／飲食／住宿展開圖裁 4:3，住宿封面裁 3:4 對齊縮圖。池袋兩晚沒有照片。此段是當日裁切紀錄；現行選圖、裁切、尺寸以 `.cursor/skills/universum-travel-article/` 為準。
 
 2026-12-25：同一批本人照片依現行角色重做。大圖另存 `-1200.webp`。下載包 `2026熱海秩父賞櫻-1-001` 找不到 `story-seibu.webp`、`story-jigenji-basin.webp`、`hotel-routeinn-konbini.webp` 的原檔，這三張沿用站上既有檔重匯出，不放大。`story-seibu.webp` 因此維持 1600 寬。Day 6 仍無照片。
+
+2026-12-26：相關圖與住宿展開圖複查，已是 4:3 且未超過 150KB 的維持原檔。`story-hodosan-stairs.webp` 與 `story-kinomiya-tree.webp` 對得到較高解析原檔，但原檔重出在品質下限仍超過小圖重量上限，且寬度會低於現檔，因此維持現檔寬 1080 與 1040。`story-jogasaki-sign.webp` 這次沒對到可取代的原檔，維持寬 1080，不放大。2026-12-26 完整照片包複查找到西武時鐘原檔，但重出無法在品質下限內維持寬 840 且不超過 150KB，`story-seibu-clock.webp` 維持現檔。城崎 UNESCO 解說牌、西武秩父車頭前站房、自性寺洗心手水鉢、超商便當桌，這包仍沒有對得上的原檔。
 
 | 檔案 | 內容 | 作者 | 授權 | 來源 |
 |---|---|---|---|---|
@@ -98,6 +101,10 @@
 
 2026-12-26：風土與飲食主圖改用同一下載包的自拍原檔，裁成 4:3，並另存 `-1200.webp`。相關圖仍是單檔，留待小圖批次。相簿沒有地點子資料夾，照片從包的根目錄對場景。直式原檔的裁切去掉前景人群或持物的手，沒有另做模糊。`story-neputa.webp` 原本是 1080 寬的影片畫面特寫，改用同日白天的扇形燈籠靜態照，不放大影片畫面。`food-inaniwa-set.webp` 這包只有動態照片的靜態幀拍到整盤親子丼與稻庭烏龍，鄰近靜態照是單碗特寫，因此沿用該幀。`food-shiny-apple.webp` 整包仍沒有原檔，由站上既有直式檔重裁 4:3，寬度維持 1600，不換授權原檔。`story-kanto-museum.webp` 因重量上限寬 1680。同名 `-1200.webp` 與主檔同一來源。
 
+2026-12-26：住宿主圖 `hotel-soukan.webp` 由直式夜間原檔裁 3:4，寬 1800，並另存 `-1200.webp`。裁切去掉左側站在入口的人。展開小圖仍是單檔，留待小圖批次。
+
+2026-12-26：相關圖與住宿展開圖改成 4:3 單檔，寬約 1200、不另存 `-1200`。已是 4:3 的檔由站上既有檔縮小。因重量上限，寬度低於 1200 的有：`story-hirota-garden.webp` 1080、`story-kakunodate-street.webp` 1000、`story-moya-carvings.webp` 1120、`story-zuiganji.webp` 1160、`food-koiwai-cows.webp` 1160、`food-hasshoku-stall.webp` 1160。
+
 | 檔案 | 內容 | 作者 | 授權 | 來源 |
 |---|---|---|---|---|
 | `cover.webp` | 青森睡魔祭風神雷神燈籠山車（裁掉前景人群） | 宇宙碎片拍攝 | 本人拍攝 | 本趟旅程自拍照（相簿整包，2026-08-02；3840×2160 Pixel 畫面） |
@@ -177,7 +184,8 @@
 | `food-tsukasa.webp` | 司牛舌的炭烤牛舌 | 宇宙碎片拍攝 | 本人拍攝 | 下載區「司 牛舌」 |
 | `food-tsukasa-set.webp` | 司牛舌定食：牛舌、漬菜與麥飯 | 宇宙碎片拍攝 | 本人拍攝 | 下載區「司 牛舌」 |
 | `food-tsukasa-soup.webp` | 司牛舌的牛舌尾湯 | 宇宙碎片拍攝 | 本人拍攝 | 下載區「司 牛舌」 |
-| `hotel-soukan.webp` | 夜間的ホテル壮観館舍與落地窗（16:9 封面） | 宇宙碎片拍攝 | 本人拍攝 | 下載區「日本三景松島溫泉 壯觀飯店」 |
+| `hotel-soukan.webp` | 夜間的ホテル壮観館舍與落地窗 | 宇宙碎片拍攝 | 本人拍攝 | 本趟旅程自拍照（住宿主圖；2026-12-26 由直式原檔裁 3:4，主檔與 `-1200`） |
+| `hotel-soukan-1200.webp` | 同上，手機寬 | 宇宙碎片拍攝 | 本人拍攝 | 由 `hotel-soukan.webp` 縮出 |
 | `hotel-soukan-breakfast.webp` | 自助餐的海鮮丼、烤魚與小菜 | 宇宙碎片拍攝 | 本人拍攝 | 下載區「日本三景松島溫泉 壯觀飯店」 |
 | `hotel-soukan-door.webp` | 客房木格門與 224 號 | 宇宙碎片拍攝 | 本人拍攝 | 下載區「日本三景松島溫泉 壯觀飯店」 |
 | `hotel-soukan-night.webp` | 夜間的ホテル壮観館舍與庭園石組 | 宇宙碎片拍攝 | 本人拍攝 | 下載區「日本三景松島溫泉 壯觀飯店」 |
@@ -187,9 +195,13 @@
 
 2026-09-28：風土與飲食用圖改從相機原檔重選，統一裁成 4:3。授權仍為本人拍攝。
 2026-12-25：超大檔先重做。`day4.webp`、`day7.webp` 從下載包原檔裁成 16:9，主檔約 1800 並產出 `-1200.webp`。`day4` 保留下灘駅招牌、入口、郵筒與長椅。`story-uwajima-noren.webp` 仍未掛在頁上，改成 4:3 單檔約 1200。
-2026-12-25：封面與每日改用下載包 `2025-5 四國獨自漂流-1-001` 原檔。封面裁 16:9、寬 2000，並加 `cover-1200.webp`，讓滿版 hero 看得到沙洲與前島。每日裁 16:9；`day1` 改掛獨立 `day1.webp`，風土主圖仍用 `day1-ritsurin-pond.webp`。`day3` 改掛獨立 `day3.webp`，風土主圖仍用 `story-dogo.webp`。`day5` 改用同景靜態原檔，不用動態照片靜幀。`day6` 改用同景較高解析原檔，裁成天守屋簷。`day1` 寬 1680、`day5` 寬 1440，因重量上限低於 1800。`day8` 相簿沒有自拍瀨戶大橋，沿用站上 Wikimedia 檔，只裁成 16:9、維持原寬 1200，不放大、不改授權原檔。住宿主圖尚未重做。
+2026-12-25：封面與每日改用下載包 `2025-5 四國獨自漂流-1-001` 原檔。封面裁 16:9、寬 2000，並加 `cover-1200.webp`，讓滿版 hero 看得到沙洲與前島。每日裁 16:9；`day1` 改掛獨立 `day1.webp`，風土主圖仍用 `day1-ritsurin-pond.webp`。`day3` 改掛獨立 `day3.webp`，風土主圖仍用 `story-dogo.webp`。`day5` 改用同景靜態原檔，不用動態照片靜幀。`day6` 改用同景較高解析原檔，裁成天守屋簷。`day1` 寬 1680、`day5` 寬 1440，因重量上限低於 1800。`day8` 當時相簿沒有自拍瀨戶大橋，沿用站上 Wikimedia 檔。2026-12-26 完整照片包複查後，改用當日高松機場空橋自拍，因這天行程是機場返程，沒有走瀨戶大橋。
+
+2026-12-26：住宿主圖 `jaq-hotel-entrance.webp` 由直式原檔重出 3:4，寬 1800，並另存 `-1200.webp`。Day 1 與 Day 2 共用這張封面。展開小圖仍是單檔，留待小圖批次。
 
 2026-12-26：風土與飲食主圖改用同一下載包的自拍原檔，裁成 4:3，並另存 `-1200.webp`。相關圖仍是單檔，留待小圖批次。相簿沒有地點子資料夾，照片從包的根目錄對場景。直式原檔先裁成 4:3 再縮小。宇和島城相簿裡的橫式靜態照不是天守，主圖改用同景直式靜態照，不用動態照片靜幀；新裁切沒有舊圖兩側的樹葉框。因重量上限，寬度低於 1800 的主檔：`day1-ritsurin-pond.webp` 1680、`story-uwajima-tenshu.webp` 1640、`story-oboke.webp` 1440、`food-tosa-market.webp` 1440、`story-ryugado.webp` 1360。`story-ryugado.webp` 原本寬 960，這次用原檔重出，沒有放大舊檔。同名 `-1200.webp` 與主檔同一來源。
+
+2026-12-26：相關圖與住宿展開圖改成 4:3 單檔，寬約 1200、不另存 `-1200`。`jaq-hotel-sign.webp` 由直式原檔裁 4:3，招牌完整入鏡。`jaq-breakfast-udon.webp` 由既有 4:3 檔縮小。龍河洞三張相關圖的相簿原檔只有 960 寬，維持 960，不放大。`story-matsuyamajo-ropeway.webp` 原檔寬 1080，維持 1080。因重量上限，寬度低於 1200 的有：`story-ritsurin-stone.webp` 880、`story-oboke-gorge.webp` 880、`story-konpira-stairs.webp` 960、`story-kankakei-rocks.webp` 1040、`story-konpira-entrance.webp` 1040、`story-oboke-bridge-landscape.webp` 1040、`story-kochijo-model-overhead.webp` 1080、`food-tosa-market-strawberry.webp` 1080、`story-train-ryoma-ticket.webp` 1120、`food-tosa-market-tomato.webp` 1120、`story-oboke-bridge-frame.webp` 1160。
 
 | 檔案 | 內容 | 作者 | 授權 | 來源 |
 |---|---|---|---|---|
@@ -222,7 +234,8 @@
 | `day6-1200.webp` | 同上，手機寬 | 宇宙碎片拍攝 | 本人拍攝 | 由 `day6.webp` 縮出 |
 | `day7.webp` | 祖谷藤蔓橋正面對稱構圖 | 宇宙碎片拍攝 | 本人拍攝 | 本趟旅程自拍照（2026-12-25 依原檔重裁 16:9，含 `-1200`） |
 | `day7-1200.webp` | 同上，手機寬 | 宇宙碎片拍攝 | 本人拍攝 | 由 `day7.webp` 縮出 |
-| `day8.webp` | 瀬戸大橋（南備讃瀬戸大橋） | Kanchi1979 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:JP-Kagawa-Great-Seto-Bridge-Minami_Bisan-Seto-Bridge.jpg)（2026-12-25 沿用站上既有檔，裁成 16:9，維持寬 1200；相簿無自拍照） |
+| `day8.webp` | 高松機場空橋與 TAKAMATSU 字樣 | 宇宙碎片拍攝 | 本人拍攝 | 本趟旅程自拍照（2026-12-26 改用當日機場空橋，主檔與 `-1200`；當日行程是機場返程，沒有走瀨戶大橋） |
+| `day8-1200.webp` | 同上，手機寬 | 宇宙碎片拍攝 | 本人拍攝 | 由 `day8.webp` 縮出 |
 | `story-dogo.webp` | 夜晚道後溫泉本館後方 | 宇宙碎片拍攝 | 本人拍攝 | 本趟旅程自拍照；2026-12-26 依原檔重做 4:3 |
 | `story-dogo-clock.webp` | 道後溫泉站前名物時鐘 | 宇宙碎片拍攝 | 本人拍攝 | 本趟旅程自拍照 |
 | `story-dogo-botchan.webp` | 道後坊っちゃん列車 | 宇宙碎片拍攝 | 本人拍攝 | 本趟旅程自拍照 |
@@ -236,7 +249,8 @@
 | `story-uwajima-noren.webp` | 宇和島城下暖簾招牌 | 宇宙碎片拍攝 | 本人拍攝 | 本趟旅程自拍照（已自 related 卸下以維持總數 5；2026-12-25 重做為 4:3 單檔，檔案暫留） |
 | `story-train-ryoma.webp` | 志国土佐時代の夜明けのものがたり車頭 | 宇宙碎片拍攝 | 本人拍攝 | 本趟旅程自拍照（構圖重裁：車頭與銘板置中，裁掉上空） |
 | `food-udon.webp` | 讚岐烏龍麵天婦羅定食 | 宇宙碎片拍攝 | 本人拍攝 | 本趟旅程自拍照（覆寫為 `food-udon-bowl.webp` 同趟自攝主圖） |
-| `jaq-hotel-entrance.webp` | Hostel JAQ Takamatsu 入口暖簾 | 宇宙碎片拍攝 | 本人拍攝 | 本趟旅程自拍照 |
+| `jaq-hotel-entrance.webp` | Hostel JAQ Takamatsu 入口暖簾 | 宇宙碎片拍攝 | 本人拍攝 | 本趟旅程自拍照（住宿主圖；2026-12-26 由直式原檔重出 3:4，主檔與 `-1200`） |
+| `jaq-hotel-entrance-1200.webp` | 同上，手機寬 | 宇宙碎片拍攝 | 本人拍攝 | 由 `jaq-hotel-entrance.webp` 縮出 |
 | `jaq-hotel-sign.webp` | Hostel JAQ Takamatsu 外牆圓形招牌 | 宇宙碎片拍攝 | 本人拍攝 | 本趟旅程自拍照 |
 | `jaq-breakfast-udon.webp` | Hostel JAQ 附贈早餐烏龍麵 | 宇宙碎片拍攝 | 本人拍攝 | 本趟旅程自拍照 |
 | `food-ozu-aburaya.webp` | 大洲爐端油屋栗子豬肉飯 | 宇宙碎片拍攝 | 本人拍攝 | 本趟旅程自拍照（Phase-2 densify 覆寫） |
@@ -287,9 +301,13 @@
 
 ## trips/2023_日本北海道_自由行/photos/
 
-2026-12-25：封面與每日用下載包 `2023-8北海道-1-001` 重做。封面改裁 16:9、寬 2000，並加 `-1200`。`day1`、`day2`、`day3`、`day7` 改用同場景原檔裁 16:9；風土主圖仍用原本 4:3（`story-jigokudani-valley.webp`、`story-jingu-hall.webp`、`story-otaru-canal.webp`）或直式溪瀑。`day4` 改用相簿裡的大通公園自拍，不再用空拍授權圖。`day7` 每日另存 16:9，風土仍用 `story-jozankei-waterfall.webp`。`day7` 因重量上限寬 1640。相簿沒有富田農場花田、白金青池、新千歲機場航廈外觀的同場景自拍，這三張沿用站上既有檔，裁成 16:9、寬 1200，不放大、不換授權原檔。超大相關圖同日已重做：`story-hokudai-cafeteria-meal.webp` 縮成 1200 單檔；`story-hokudai-yogurt.webp` 由直式裁成 4:3。住宿主圖尚未重做。
+2026-12-25：封面與每日用下載包 `2023-8北海道-1-001` 重做。封面改裁 16:9、寬 2000，並加 `-1200`。`day1`、`day2`、`day3`、`day7` 改用同場景原檔裁 16:9；風土主圖仍用原本 4:3（`story-jigokudani-valley.webp`、`story-jingu-hall.webp`、`story-otaru-canal.webp`）或直式溪瀑。`day4` 改用相簿裡的大通公園自拍，不再用空拍授權圖。`day7` 每日另存 16:9，風土仍用 `story-jozankei-waterfall.webp`。`day7` 因重量上限寬 1640。相簿沒有富田農場花田、白金青池、新千歲機場航廈外觀的同場景自拍。2026-12-26 完整照片包複查後，`day5`、`day6`、`day8` 改用當日自拍：富良野丘陵、美瑛麥田、定山溪飯店窗外山林。起司工廠與酒莊外觀有可辨識的臉，機場自拍也多是人臉，所以沒有拿來當每日代表照。超大相關圖同日已重做：`story-hokudai-cafeteria-meal.webp` 縮成 1200 單檔；`story-hokudai-yogurt.webp` 由直式裁成 4:3。
+
+2026-12-26：住宿主圖改裁 3:4。玉之湯因重量上限寬 940，不加 `-1200`。托麗芙特因重量上限寬 1200，不加 `-1200`。定山溪住宿主圖另存 `jozankei-hotel-cover.webp`，風土相關圖仍用原本 4:3 的 `jozankei-hotel-exterior.webp`。展開小圖仍是單檔，留待小圖批次。
 
 2026-12-26：風土與飲食主圖改用同一下載包的自拍原檔，裁成 4:3，寬度大於 1200 的另存 `-1200.webp`。相關圖仍是單檔，留待小圖批次。相簿沒有地點子資料夾，照片從包的根目錄對場景。直式原檔先裁成 4:3 再縮小：北大洋館留下鐘樓、山牆與入口拱，定山溪留下上下兩段瀑布，LeTAO 留下置中草莓塔與店招牌。`food-jingisukan-main-fix.webp` 這包只有動態照片的靜態幀拍到鐵鍋與夾子，鄰近靜態照是生肉、菜單或店外，因此沿用該幀。`food-takasago-main.webp` 這包沒有「旭高砂」招牌與酒瓶牆的原檔，最接近的是同一面酒瓶架、沒有大招牌的靜態照；主圖維持既有 4:3、寬 1200、122008 bytes，不放大、不加 `-1200`。因重量上限，寬度低於 1800 的主檔：`story-hokudai-building.webp` 1760、`story-jingu-hall.webp` 1760、`story-jozankei-waterfall.webp` 1520、`food-furano-cheese-exterior.webp` 1360。同名 `-1200.webp` 與主檔同一來源。
+
+2026-12-26：相關圖與住宿展開圖改成 4:3 單檔，寬約 1200、不另存 `-1200`。直式相關圖與展開圖由同景原檔重裁：LeTAO 盤面留下果凍杯、起司蛋糕與蒙布朗，雙層起司蛋糕由既有方圖裁 4:3，成吉思汗、起司披薩、霜淇淋、酒桶、玉之湯鍋物與早餐小缽、托麗芙特上下舖、定山溪刺身都留下主體。六花亭沿用既有構圖再裁 4:3，避免換回原檔右側較清楚的行人；因重量上限寬 1112。
 
 | 檔案 | 內容 | 作者 | 授權 | 來源 |
 |---|---|---|---|---|
@@ -298,21 +316,26 @@
 | `day2.webp` | 北海道神宮本殿 | 宇宙碎片拍攝 | 本人拍攝 | 本趟旅程自拍照（主檔與 `-1200`） |
 | `day3.webp` | 小樽運河 | 宇宙碎片拍攝 | 本人拍攝 | 本趟旅程自拍照（主檔與 `-1200`） |
 | `day4.webp` | 大通公園、札幌電視塔與周邊街景 | 宇宙碎片拍攝 | 本人拍攝 | 本趟旅程自拍照（主檔與 `-1200`） |
-| `day5.webp` | 富田農場花田 | Douglas Perkins | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Farm_Tomita_1.jpg)（相簿無同場景自拍；沿用站上檔裁 16:9、寬 1200） |
-| `day6.webp` | 美瑛白金青池 | AndyLeungHK | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Shirogane_Blue_Pond,_Biei,_Hokkaido_Japan.jpg)（相簿無同場景自拍；沿用站上檔裁 16:9、寬 1200） |
+| `day5.webp` | 富良野丘陵田園與遠山 | 宇宙碎片拍攝 | 本人拍攝 | 本趟旅程自拍照（2026-12-26 改用當日丘陵自拍，主檔與 `-1200`；相簿沒有富田農場花田，當日行程是起司工廠與葡萄酒。工廠與酒莊外觀有可辨識的臉） |
+| `day5-1200.webp` | 同上，手機寬 | 宇宙碎片拍攝 | 本人拍攝 | 由 `day5.webp` 縮出 |
+| `day6.webp` | 美瑛丘陵麥田與遠山 | 宇宙碎片拍攝 | 本人拍攝 | 本趟旅程自拍照（2026-12-26 改用當日美瑛丘陵自拍，主檔與 `-1200`；相簿沒有白金青池，當日行程也沒有排青池） |
+| `day6-1200.webp` | 同上，手機寬 | 宇宙碎片拍攝 | 本人拍攝 | 由 `day6.webp` 縮出 |
 | `day7.webp` | 定山溪森林溪瀑 | 宇宙碎片拍攝 | 本人拍攝 | 本趟旅程自拍照（主檔與 `-1200`；風土主圖另裁 4:3 的 `story-jozankei-waterfall.webp`） |
-| `day8.webp` | 新千歲機場航廈 | 663highland | [CC BY 2.5](https://creativecommons.org/licenses/by/2.5/) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Hokkaido_New_Chitose_Airport13n4272.jpg)（相簿無同場景自拍；沿用站上檔裁 16:9、寬 1200） |
+| `day8.webp` | 定山溪飯店窗外的山林 | 宇宙碎片拍攝 | 本人拍攝 | 本趟旅程自拍照（2026-12-26 改用當日定山溪窗景，主檔與 `-1200`；相簿沒有新千歲機場航廈外觀，機場自拍多有可辨識的臉） |
+| `day8-1200.webp` | 同上，手機寬 | 宇宙碎片拍攝 | 本人拍攝 | 由 `day8.webp` 縮出 |
 | `story-jigokudani-valley.webp` | 登別地獄谷日間硫氣谷與木棧道空景 | 宇宙碎片拍攝 | 本人拍攝 | 本趟旅程自拍照（風土主圖；2026-12-26 由同景原檔重出，主檔與 `-1200`） |
 | `story-jingu-hall.webp` | 北海道神宮本殿 | 宇宙碎片拍攝 | 本人拍攝 | 本趟旅程自拍照（風土主圖；2026-12-26 由同景原檔重出，因重量上限寬 1760，主檔與 `-1200`） |
 | `story-otaru-canal.webp` | 小樽運河 | 宇宙碎片拍攝 | 本人拍攝 | 本趟旅程自拍照（風土主圖；2026-12-26 由同景原檔重出，主檔與 `-1200`） |
-| `jozankei-hotel-exterior.webp` | 定山溪豪景飯店外觀 | 宇宙碎片拍攝 | 本人拍攝 | 本趟旅程自拍照（住宿主圖 `hotelPhoto`；`stories[].relatedPhotos`） |
+| `jozankei-hotel-cover.webp` | 定山溪豪景飯店外觀 | 宇宙碎片拍攝 | 本人拍攝 | 本趟旅程自拍照（住宿主圖；2026-12-26 裁 3:4，主檔與 `-1200`。與風土相關圖分檔） |
+| `jozankei-hotel-cover-1200.webp` | 同上，手機寬 | 宇宙碎片拍攝 | 本人拍攝 | 由 `jozankei-hotel-cover.webp` 縮出 |
+| `jozankei-hotel-exterior.webp` | 定山溪豪景飯店外觀 | 宇宙碎片拍攝 | 本人拍攝 | 本趟旅程自拍照（`stories[].relatedPhotos`；維持既有 4:3） |
 | `jozankei-kaiseki-zensai.webp` | 定山溪豪景懷石前菜 | 宇宙碎片拍攝 | 本人拍攝 | 本趟旅程自拍照（`hotelPhotos`） |
 | `jozankei-kaiseki-sashimi.webp` | 定山溪豪景懷石刺身 | 宇宙碎片拍攝 | 本人拍攝 | 本趟旅程自拍照（`hotelPhotos`） |
 | `jozankei-kaiseki-noodles.webp` | 定山溪豪景懷石麵壽司套 | 宇宙碎片拍攝 | 本人拍攝 | 本趟旅程自拍照（`hotelPhotos`） |
 | `jozankei-breakfast-tray.webp` | 定山溪豪景九格早餐 | 宇宙碎片拍攝 | 本人拍攝 | 本趟旅程自拍照（`hotelPhotos`） |
 | `jozankei-breakfast-buffet-maguro.webp` | 定山溪豪景自助早餐鮪魚台 | 宇宙碎片拍攝 | 本人拍攝 | 本趟旅程自拍照（`hotelPhotos`） |
 | `jozankei-breakfast-space.webp` | 定山溪豪景早餐餐廳窗景（已模糊可辨識臉） | 宇宙碎片拍攝 | 本人拍攝 | 本趟旅程自拍照（`hotelPhotos`） |
-| `tamanoyu-hotel-exterior.webp` | 瀧乃家玉之湯白天外觀 | 宇宙碎片拍攝 | 本人拍攝 | 本趟旅程自拍照（住宿主圖 `hotelPhoto`） |
+| `tamanoyu-hotel-exterior.webp` | 瀧乃家玉之湯白天外觀 | 宇宙碎片拍攝 | 本人拍攝 | 本趟旅程自拍照（住宿主圖；2026-12-26 裁 3:4，因重量上限寬 940，不加 `-1200`） |
 | `tamanoyu-room-window.webp` | 客房窗邊浴衣 | 宇宙碎片拍攝 | 本人拍攝 | 本趟旅程自拍照（`hotelPhotos`） |
 | `tamanoyu-room-genkan.webp` | 玄關／榻榻米／行李 | 宇宙碎片拍攝 | 本人拍攝 | 本趟旅程自拍照（`hotelPhotos`） |
 | `tamanoyu-kaiseki-boat.webp` | 懷石海鮮船盤 | 宇宙碎片拍攝 | 本人拍攝 | 本趟旅程自拍照（`hotelPhotos`） |
@@ -324,7 +347,7 @@
 | `tamanoyu-lobby-irori.webp` | 囲炉裏休憩 | 宇宙碎片拍攝 | 本人拍攝 | 本趟旅程自拍照（`hotelPhotos`） |
 | `tamanoyu-breakfast-jubako.webp` | 早餐重箱 | 宇宙碎片拍攝 | 本人拍攝 | 本趟旅程自拍照（`hotelPhotos`） |
 | `tamanoyu-breakfast-sides.webp` | 早餐小缽 | 宇宙碎片拍攝 | 本人拍攝 | 本趟旅程自拍照（`hotelPhotos`） |
-| `torifito-hotel-exterior.webp` | 小樽運河托麗芙特外觀招牌 | 宇宙碎片拍攝 | 本人拍攝 | 本趟旅程自拍照（住宿主圖 `hotelPhoto`） |
+| `torifito-hotel-exterior.webp` | 小樽運河托麗芙特外觀招牌 | 宇宙碎片拍攝 | 本人拍攝 | 本趟旅程自拍照（住宿主圖；2026-12-26 由直式原檔重出 3:4，因重量上限寬 1200，不加 `-1200`） |
 | `torifito-lobby-art.webp` | 大廳黃牆藝術 | 宇宙碎片拍攝 | 本人拍攝 | 本趟旅程自拍照（`hotelPhotos`） |
 | `torifito-room-bunk.webp` | 上下舖客房全景 | 宇宙碎片拍攝 | 本人拍攝 | 本趟旅程自拍照（`hotelPhotos`） |
 | `torifito-room-beds.webp` | 雙床與館內睡衣 | 宇宙碎片拍攝 | 本人拍攝 | 本趟旅程自拍照（`hotelPhotos`） |
@@ -396,10 +419,30 @@
 
 ## trips/2019_日本沖繩自駕優游_家庭旅遊/photos/
 
-2026-12-25：封面與每日用下載包 `2019 沖繩-1-001` 重做。封面、`day1`、`day3`、`day6` 改用自拍，主檔並加 `-1200`。`day3` 每日改掛鯨鯊缸自拍；飲食章原本共用舊 `day3.webp`，改指向另存的 `food-churaumi-tank.webp`，這張留待飲食主圖批次再重做。`day6` 因重量上限寬 1680。同日 `day2` 改用波上宮自拍，`day4` 改用當日 Orion Happy Park 原料展示自拍。相簿沒有玉泉洞青之泉的同場景自拍，`day5` 沿用站上既有檔，裁成 16:9、寬 1200，不放大、不換授權原檔。LINE 獨木舟照有可辨識的臉，沒有拿來當每日代表照。其餘風土／飲食／住宿主圖尚未重做。
+2026-12-26：風土與飲食主圖改用同一下載包的自拍原檔，裁成 4:3，並另存 `-1200.webp`。相簿沒有地點子資料夾，照片從包的根目錄對場景。直式原檔先裁成 4:3 再縮小：豬肉蛋飯糰、齋場御嶽岩隙參道。`story-churaumi.webp` 與每日 `day3` 都是鯨鯊缸，但不是同一張。`story-kouri.webp` 與封面都是古宇利大橋，主圖另存獨立檔。`story-naminoue.webp` 改用本殿自拍，相簿沒有斷崖與海灘的全景。`food-awamori.webp` 改用嘉例山房泡盛茶，相簿沒有泡盛酒瓶。`food-seafood-set.webp` 改用宜野灣午餐的海鮮丼，不再掛水族館缸；相簿沒有鮮魚唐揚。`food-goya.webp` 與 `food-taco.webp` 整包沒有對應餐點自拍，沿用站上授權檔。`story-sefa.webp` 因重量上限寬 1400。同名 `-1200.webp` 與主檔同一來源。2026-12-25：封面與每日用下載包 `2019 沖繩-1-001` 重做。封面、`day1`、`day3`、`day6` 改用自拍，主檔並加 `-1200`。`day6` 因重量上限寬 1680。同日 `day2` 改用波上宮自拍，`day4` 改用當日 Orion Happy Park 原料展示自拍。相簿沒有玉泉洞青之泉的同場景自拍。2026-12-26 完整照片包複查後，`day5` 改用當日洞窟探險集合處招牌自拍。售票處自拍有可辨識的臉，沒有拿來當每日代表照。LINE 獨木舟照有可辨識的臉，沒有拿來當每日代表照。這趟行程沒有住宿主圖。
 
 | 檔案 | 內容 | 作者 | 授權 | 來源 |
 |---|---|---|---|---|
+| `story-shuri.webp` | 首里城正殿 | 宇宙碎片拍攝 | 本人拍攝 | 本趟旅程自拍照（風土主圖；2026-12-26 主檔與 `-1200`） |
+| `story-shuri-1200.webp` | 同上，手機寬 | 宇宙碎片拍攝 | 本人拍攝 | 由 `story-shuri.webp` 縮出 |
+| `story-naminoue.webp` | 波上宮本殿與注連繩 | 宇宙碎片拍攝 | 本人拍攝 | 本趟旅程自拍照（風土主圖；2026-12-26 主檔與 `-1200`） |
+| `story-naminoue-1200.webp` | 同上，手機寬 | 宇宙碎片拍攝 | 本人拍攝 | 由 `story-naminoue.webp` 縮出 |
+| `story-kouri.webp` | 古宇利大橋與對岸島岩 | 宇宙碎片拍攝 | 本人拍攝 | 本趟旅程自拍照（風土主圖；2026-12-26，與封面分檔，主檔與 `-1200`） |
+| `story-kouri-1200.webp` | 同上，手機寬 | 宇宙碎片拍攝 | 本人拍攝 | 由 `story-kouri.webp` 縮出 |
+| `story-churaumi.webp` | 美麗海水族館鯨鯊缸 | 宇宙碎片拍攝 | 本人拍攝 | 本趟旅程自拍照（風土主圖；2026-12-26，與 `day3` 分檔，主檔與 `-1200`） |
+| `story-churaumi-1200.webp` | 同上，手機寬 | 宇宙碎片拍攝 | 本人拍攝 | 由 `story-churaumi.webp` 縮出 |
+| `story-sefa.webp` | 齋場御嶽岩隙參道 | 宇宙碎片拍攝 | 本人拍攝 | 本趟旅程自拍照（風土主圖；2026-12-26 由直式原檔裁 4:3，因重量上限寬 1400，主檔與 `-1200`） |
+| `story-sefa-1200.webp` | 同上，手機寬 | 宇宙碎片拍攝 | 本人拍攝 | 由 `story-sefa.webp` 縮出 |
+| `story-orion.webp` | Orion Happy Park 充填線 | 宇宙碎片拍攝 | 本人拍攝 | 本趟旅程自拍照（風土主圖；2026-12-26 主檔與 `-1200`） |
+| `story-orion-1200.webp` | 同上，手機寬 | 宇宙碎片拍攝 | 本人拍攝 | 由 `story-orion.webp` 縮出 |
+| `story-american.webp` | 北谷美國村摩天輪與商店街 | 宇宙碎片拍攝 | 本人拍攝 | 本趟旅程自拍照（風土主圖；2026-12-26 主檔與 `-1200`） |
+| `story-american-1200.webp` | 同上，手機寬 | 宇宙碎片拍攝 | 本人拍攝 | 由 `story-american.webp` 縮出 |
+| `food-pork-egg.webp` | 豬肉蛋飯糰 | 宇宙碎片拍攝 | 本人拍攝 | 本趟旅程自拍照（飲食主圖；2026-12-26 由直式原檔裁 4:3，主檔與 `-1200`） |
+| `food-pork-egg-1200.webp` | 同上，手機寬 | 宇宙碎片拍攝 | 本人拍攝 | 由 `food-pork-egg.webp` 縮出 |
+| `food-seafood-set.webp` | 宜野灣午餐的海鮮丼 | 宇宙碎片拍攝 | 本人拍攝 | 本趟旅程自拍照（飲食主圖；2026-12-26 取代水族館缸，主檔與 `-1200`） |
+| `food-seafood-set-1200.webp` | 同上，手機寬 | 宇宙碎片拍攝 | 本人拍攝 | 由 `food-seafood-set.webp` 縮出 |
+| `food-awamori.webp` | 嘉例山房泡盛茶與配果 | 宇宙碎片拍攝 | 本人拍攝 | 本趟旅程自拍照（飲食主圖；2026-12-26 主檔與 `-1200`） |
+| `food-awamori-1200.webp` | 同上，手機寬 | 宇宙碎片拍攝 | 本人拍攝 | 由 `food-awamori.webp` 縮出 |
 | `cover.webp` | 古宇利大橋與對岸島岩 | 宇宙碎片拍攝 | 本人拍攝 | 本趟旅程自拍照（`meta.cover`／`trips/manifest.json` hub 縮圖；主檔與 `-1200`） |
 | `cover-1200.webp` | 同上，手機寬 | 宇宙碎片拍攝 | 本人拍攝 | 由 `cover.webp` 縮出 |
 | `day1.webp` | 首里城正殿與石階 | 宇宙碎片拍攝 | 本人拍攝 | 本趟旅程自拍照（主檔與 `-1200`） |
@@ -410,21 +453,12 @@
 | `day3-1200.webp` | 同上，手機寬 | 宇宙碎片拍攝 | 本人拍攝 | 由 `day3.webp` 縮出 |
 | `day4.webp` | Orion Happy Park 原料展示與啤酒罐 | 宇宙碎片拍攝 | 本人拍攝 | 本趟旅程自拍照（主檔與 `-1200`） |
 | `day4-1200.webp` | 同上，手機寬 | 宇宙碎片拍攝 | 本人拍攝 | 由 `day4.webp` 縮出 |
-| `day5.webp` | 玉泉洞鐘乳石洞穴 | Suicasmo | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Gyokusendo_20221228-1.jpg)（相簿無同場景自拍；沿用站上檔裁 16:9、寬 1200） |
+| `day5.webp` | 南之島洞窟探險集合處招牌 | 宇宙碎片拍攝 | 本人拍攝 | 本趟旅程自拍照（2026-12-26 改用當日集合處招牌，主檔與 `-1200`；相簿沒有玉泉洞鐘乳石洞內自拍） |
+| `day5-1200.webp` | 同上，手機寬 | 宇宙碎片拍攝 | 本人拍攝 | 由 `day5.webp` 縮出 |
 | `day6.webp` | 齋場御嶽岩隙參道 | 宇宙碎片拍攝 | 本人拍攝 | 本趟旅程自拍照（主檔與 `-1200`） |
 | `day6-1200.webp` | 同上，手機寬 | 宇宙碎片拍攝 | 本人拍攝 | 由 `day6.webp` 縮出 |
-| `food-churaumi-tank.webp` | 美麗海水族館鯨鯊缸（飲食章） | Jordy Meow | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Okinawa_Aquarium.jpg)（原 `day3.webp`；飲食主圖尚未重做） |
-| `story-shuri.webp` | 首里城正殿 | 663highland | [CC BY 2.5](https://creativecommons.org/licenses/by/2.5/) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Naha_Shuri_Castle16s5s3200.jpg) |
-| `story-naminoue.webp` | 波上宮與波之上海岸 | Zairon | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Naha_Naminoue_Beach_%26_Naminoue-gu_12.jpg) |
-| `story-kouri.webp` | 古宇利大橋 | CEphoto, Uwe Aranas | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Nago_Okinawa_Kouri-Bridge-02.jpg) |
-| `story-churaumi.webp` | 美麗海水族館鯨鯊缸 | Bernie Ongewe | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Okinawa_Churaumi_Aquarium_3.jpg) |
-| `story-sefa.webp` | 齋場御嶽參道 | Hyppolyte de Saint-Rambert | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Okinawa_Nanjo_Sefa-utaki_Gusuku_site_Yuinchi_02.jpg) |
-| `story-orion.webp` | Orion Happy Park 啤酒廠 | othree | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Orion_Happy_Park_(33884547091).jpg) |
-| `story-american.webp` | 北谷美國村 | Toshihiro Matsui | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:American_Village_-_panoramio.jpg) |
-| `food-pork-egg.webp` | 豬肉蛋飯糰 | Ocdp | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Pork_and_tamago_onigiri_001.jpg) |
-| `food-goya.webp` | 苦瓜炒肉（ゴーヤーチャンプルー） | Jpatokal | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Goya_Champuru_at_Yumenoya.jpg) |
-| `food-taco.webp` | 沖繩塔可飯 | Nelo Hotsuma | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Taco_Rice.jpg) |
-| `food-awamori.webp` | 沖繩泡盛酒瓶 | ayustety | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Kikunotsuyu_Awamori.jpg) |
+| `food-goya.webp` | 苦瓜炒肉（ゴーヤーチャンプルー） | Jpatokal | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Goya_Champuru_at_Yumenoya.jpg)（相簿無對應餐點自拍；沿用站上檔） |
+| `food-taco.webp` | 沖繩塔可飯 | Nelo Hotsuma | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Taco_Rice.jpg)（相簿無對應餐點自拍；沿用站上檔） |
 
 ## 新增圖片時的紀錄格式
 

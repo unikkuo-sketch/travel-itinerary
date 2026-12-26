@@ -859,6 +859,7 @@
       "hotelUrl": "https://www.kqzyfj.com/click-101911030-17293139?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fjp%2Fhostel-jaq-takamatsu.zh-tw.html",
       "hotelPhoto": {
         "src": "photos/jaq-hotel-entrance.webp",
+        "srcMobile": "photos/jaq-hotel-entrance-1200.webp",
         "alt": "Hostel JAQ Takamatsu 入口暖簾",
         "credit": "宇宙碎片拍攝"
       },
@@ -890,6 +891,7 @@
       "hotelUrl": "https://www.kqzyfj.com/click-101911030-17293139?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fjp%2Fhostel-jaq-takamatsu.zh-tw.html",
       "hotelPhoto": {
         "src": "photos/jaq-hotel-entrance.webp",
+        "srcMobile": "photos/jaq-hotel-entrance-1200.webp",
         "alt": "Hostel JAQ Takamatsu 入口暖簾",
         "credit": "宇宙碎片拍攝"
       },
@@ -1508,8 +1510,9 @@
       ],
       "photo": {
         "src": "photos/day8.webp",
-        "alt": "瀬戸大橋（南備讃瀬戸大橋）",
-        "credit": "Kanchi1979 / CC BY-SA 4.0"
+        "srcMobile": "photos/day8-1200.webp",
+        "alt": "高松機場空橋與 TAKAMATSU 字樣",
+        "credit": "宇宙碎片拍攝"
       }
     }
   ],

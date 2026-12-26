@@ -164,9 +164,9 @@
       },
       "photo": {
         "src": "photos/story-shuri.webp",
+        "srcMobile": "photos/story-shuri-1200.webp",
         "alt": "首里城正殿",
-        "credit": "663highland / CC BY 2.5",
-        "objectPosition": "center 40%"
+        "credit": "宇宙碎片拍攝"
       }
     },
     {
@@ -180,9 +180,9 @@
       },
       "photo": {
         "src": "photos/story-naminoue.webp",
-        "alt": "波上宮與波之上海岸",
-        "credit": "Zairon / CC BY 4.0",
-        "objectPosition": "center 45%"
+        "srcMobile": "photos/story-naminoue-1200.webp",
+        "alt": "波上宮本殿與注連繩",
+        "credit": "宇宙碎片拍攝"
       }
     },
     {
@@ -196,9 +196,9 @@
       },
       "photo": {
         "src": "photos/story-kouri.webp",
-        "alt": "古宇利大橋",
-        "credit": "CEphoto, Uwe Aranas / CC BY-SA 3.0",
-        "objectPosition": "center 50%"
+        "srcMobile": "photos/story-kouri-1200.webp",
+        "alt": "古宇利大橋與對岸島岩",
+        "credit": "宇宙碎片拍攝"
       }
     },
     {
@@ -212,9 +212,9 @@
       },
       "photo": {
         "src": "photos/story-churaumi.webp",
+        "srcMobile": "photos/story-churaumi-1200.webp",
         "alt": "美麗海水族館鯨鯊缸",
-        "credit": "Bernie Ongewe / CC BY-SA 4.0",
-        "objectPosition": "center 40%"
+        "credit": "宇宙碎片拍攝"
       }
     },
     {
@@ -228,9 +228,9 @@
       },
       "photo": {
         "src": "photos/story-sefa.webp",
-        "alt": "齋場御嶽參道",
-        "credit": "Hyppolyte de Saint-Rambert / CC BY 4.0",
-        "objectPosition": "center 45%"
+        "srcMobile": "photos/story-sefa-1200.webp",
+        "alt": "齋場御嶽岩隙參道",
+        "credit": "宇宙碎片拍攝"
       }
     },
     {
@@ -244,9 +244,9 @@
       },
       "photo": {
         "src": "photos/story-orion.webp",
-        "alt": "Orion Happy Park 啤酒廠",
-        "credit": "othree / CC BY 2.0",
-        "objectPosition": "center 40%"
+        "srcMobile": "photos/story-orion-1200.webp",
+        "alt": "Orion Happy Park 充填線",
+        "credit": "宇宙碎片拍攝"
       }
     },
     {
@@ -260,9 +260,9 @@
       },
       "photo": {
         "src": "photos/story-american.webp",
-        "alt": "北谷美國村",
-        "credit": "Toshihiro Matsui / CC BY-SA 3.0",
-        "objectPosition": "center 45%"
+        "srcMobile": "photos/story-american-1200.webp",
+        "alt": "北谷美國村摩天輪與商店街",
+        "credit": "宇宙碎片拍攝"
       }
     }
   ],
@@ -278,9 +278,9 @@
       },
       "photo": {
         "src": "photos/food-pork-egg.webp",
+        "srcMobile": "photos/food-pork-egg-1200.webp",
         "alt": "豬肉蛋飯糰",
-        "credit": "Ocdp / CC0",
-        "objectPosition": "center center"
+        "credit": "宇宙碎片拍攝"
       }
     },
     {
@@ -325,10 +325,10 @@
         "url": "https://www.itoman-gyokyo.or.jp/"
       },
       "photo": {
-        "src": "photos/food-churaumi-tank.webp",
-        "alt": "美麗海水族館（海洋主題）",
-        "credit": "Jordy Meow / CC BY-SA 3.0",
-        "objectPosition": "center 40%"
+        "src": "photos/food-seafood-set.webp",
+        "srcMobile": "photos/food-seafood-set-1200.webp",
+        "alt": "宜野灣午餐的海鮮丼",
+        "credit": "宇宙碎片拍攝"
       }
     },
     {
@@ -342,9 +342,9 @@
       },
       "photo": {
         "src": "photos/food-awamori.webp",
-        "alt": "沖繩泡盛酒瓶",
-        "credit": "ayustety / CC BY-SA 2.0",
-        "objectPosition": "center center"
+        "srcMobile": "photos/food-awamori-1200.webp",
+        "alt": "嘉例山房泡盛茶與配果",
+        "credit": "宇宙碎片拍攝"
       }
     }
   ],
@@ -824,8 +824,9 @@
       ],
       "photo": {
         "src": "photos/day5.webp",
-        "alt": "玉泉洞鐘乳石洞穴",
-        "credit": "Suicasmo / CC BY-SA 4.0"
+        "srcMobile": "photos/day5-1200.webp",
+        "alt": "南之島洞窟探險集合處招牌",
+        "credit": "宇宙碎片拍攝"
       }
     },
     {
