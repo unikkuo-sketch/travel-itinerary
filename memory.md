@@ -5,7 +5,6 @@
 ## 待辦
 
 - 2018 與沖繩風土／飲食已改 essay，待作者看過
-- Grok Bot 技能同步（作者記到週一）
 - `npm run check:jsonld` 仍失敗：檢查只看 img src，預渲染把手機檔放在 src
 
 ## 進行中 / 已知問題
@@ -31,6 +30,7 @@
 
 ## 近期
 
+- 2026-12-27：作者已完成 Grok Bot 技能 `universum-travel-article` 同步，對齊 repo 的 `.cursor/skills/universum-travel-article/`。
 - 2026-12-27：沖繩「帶長輩怎麼安排」拿掉 65 歲以上與高血壓病史，其餘句子維持。四國行程頁補 `pageTitle` 與 `pageTitleLines`，h1 改與既有搜尋標題「四國自駕 8 日路線｜高松・松山・高知觀光列車實錄」相同。搜尋標題與說明未改。
 - 2026-12-26：沖繩風土 7 章、飲食 4 章改走 essay。正文、標題、來源、`visit` 未改。沒有相關圖，各章主圖加 `photo.objectFit: "contain"`。嘉例山房與 Orion 原本已因 `visit` 走 essay。
 - 2026-12-26：2018 風土／飲食 9 章改走 essay。正文、標題、來源未改。這趟沒有相關圖，各章主圖加 `photo.objectFit: "contain"` 只為選版面。
