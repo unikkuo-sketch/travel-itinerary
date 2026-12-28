@@ -549,6 +549,37 @@ export function faqSectionHtml(faq) {
         </section>`;
 }
 
+/** Optional lead paragraphs above the overview; intentionally has no heading. */
+export function introHtml(intro) {
+  if (!Array.isArray(intro)) return '';
+  const paras = intro
+    .filter((line) => typeof line === 'string' && line.trim())
+    .map((line) => `<p>${esc(line)}</p>`)
+    .join('');
+  return paras ? `<div id="trip-intro" class="trip-intro">${paras}</div>` : '';
+}
+
+/** Optional quick facts. Only in-page anchors are accepted as links. */
+export function quickFactsSectionHtml(quickFacts) {
+  if (!Array.isArray(quickFacts)) return '';
+  const rows = quickFacts
+    .filter((fact) => fact?.label && fact?.value)
+    .map((fact) => {
+      const linked = typeof fact.href === 'string' && fact.href.startsWith('#');
+      const value = linked ? `<a href="${esc(fact.href)}">${esc(fact.value)}</a>` : esc(fact.value);
+      return `<div class="quick-facts-row"><dt>${esc(fact.label)}</dt><dd>${value}</dd></div>`;
+    })
+    .join('');
+  if (!rows) return '';
+  return `<section id="quick-facts" class="section quick-facts" aria-labelledby="quick-facts-title">
+            <div class="section-header section-header--editorial">
+                <span class="section-eyebrow">Quick Facts</span>
+                <h2 id="quick-facts-title">懶人包</h2>
+            </div>
+            <dl class="quick-facts-list">${rows}</dl>
+        </section>`;
+}
+
 /** Optional note block; only trips with elderGuide render this section. */
 export function elderGuideSectionHtml(guide) {
   const title = guide?.title;
@@ -565,6 +596,14 @@ export function elderGuideSectionHtml(guide) {
               </div>
             </div>
         </section>`;
+}
+
+function renderLead(data) {
+  document.getElementById('trip-intro')?.remove();
+  document.getElementById('quick-facts')?.remove();
+  document
+    .getElementById('overview')
+    ?.insertAdjacentHTML('beforebegin', introHtml(data.intro) + quickFactsSectionHtml(data.quickFacts));
 }
 
 function renderElderGuide(guide) {
@@ -711,6 +750,7 @@ export function renderItinerary(data, tripId = data.meta?.slug || '') {
     mountTicketStatusControls(ticketsEl, tripId);
   }
 
+  renderLead(data);
   mountOverviewHeader();
   if (overviewEl) overviewEl.innerHTML = renderOverview(data.overview || []);
   renderFaq(data.faq);
