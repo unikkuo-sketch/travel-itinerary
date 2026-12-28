@@ -1,10 +1,12 @@
 # memory — Travel Hub
 
-最後更新：2026-12-27
+最後更新：2026-12-28
 
 ## 待辦
 
 - 2018 與沖繩風土／飲食已改 essay，待作者看過
+- 沖繩開頭 3 行／懶人包／新大標的預覽 PR 待作者看預覽、待 Grok Bot 驗收；未合併
+- 技能 10 條合併後，Grok Bot 的同名技能需再同步一次（`SKILL.md`「同步」段）
 
 ## 進行中 / 已知問題
 
@@ -29,6 +31,7 @@
 
 ## 近期
 
+- 2026-12-28：沖繩行程頁加 `intro`（開頭 3 行）與 `quickFacts`（懶人包 6 列），位置在導覽列下方、行程總覽上方，欄位選填（規則見 `AGENTS.md`）。懶人包「預算等級」寫「每人約 NT$29,857」，以 `href: "#budget"` 連到預算總覽。大標與 `meta.seo.title` 改為「沖繩恩納自駕 6 日｜帶爸媽玩，首日搭單軌、隔日取車」，description 未改。大標第二行在「帶爸媽玩，」後分段，375 寬以下才不會切字。同一 PR 套入技能 10 條與 `check:jsonld` 讀 `srcset` 的修正。
 - 2026-12-27：作者已完成 Grok Bot 技能 `universum-travel-article` 同步，對齊 repo 的 `.cursor/skills/universum-travel-article/`。
 - 2026-12-27：沖繩「帶長輩怎麼安排」拿掉 65 歲以上與高血壓病史，其餘句子維持。四國行程頁補 `pageTitle` 與 `pageTitleLines`，h1 改與既有搜尋標題「四國自駕 8 日路線｜高松・松山・高知觀光列車實錄」相同。搜尋標題與說明未改。
 - 2026-12-26：沖繩風土 7 章、飲食 4 章改走 essay。正文、標題、來源、`visit` 未改。沒有相關圖，各章主圖加 `photo.objectFit: "contain"`。嘉例山房與 Orion 原本已因 `visit` 走 essay。

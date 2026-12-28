@@ -49,6 +49,7 @@ ATTRIBUTIONS.md         照片素材授權紀錄（新增圖片必須補列）
 - 2026-11-08 靜態導航（不改版面）：建置輸出的初始 HTML 必須已有既有導航的 `<a href>`，不依賴 JS 才插入。範圍只含首頁行程卡 → `/trips/{id}/`，以及同一趟主頁 sticky 導航、風土／飲食 hero「返回行程」。當時不新增可見區塊；2026-12-23 作者同意後，風土／飲食頁首下方加上兩頁互連與章節目錄（`#chapter-nav`，共用 `js/chapters.js`，同樣須在初始 HTML）。外觀、位置、文章、title、description 維持；JS 仍可原位更新，不可變成第二條導航。hydration 逾時必須失敗，且不能用初始 HTML 已有的 href 當客戶端初始化證據。驗收見 `memory.md`
 - 全站 UI token 在 `styles.css` `:root`（Palette 1：`#D0B8AC` → `#FBFEFB` 蜜桃奶油系；字級 `--text-*`、行距 `--leading-*`）
 - 改行程內容：只編輯 `trips/{id}/itinerary.json`
+- 開頭 3 行與懶人包（選填，`itinerary.json` 最上層）：`intro` 是字串陣列；`quickFacts` 是 `{ label, value, href? }` 陣列。行程頁位置在導覽列下方、`#overview` 上方（開頭 3 行 → 懶人包 → 行程總覽）；開頭 3 行無標題，懶人包標題「懶人包」；不加導覽項目。沒填、非陣列或空陣列就整塊不輸出，只填一塊只顯示那一塊；空字串與缺 `label`／`value` 的列略過。`href` 只接受 `#` 開頭的頁內錨點（預算用 `#budget`）。`js/render.js` 的 `introHtml`／`quickFactsSectionHtml` 由前端與預渲染共用
 - 新增行程：複製 `_template`、更新 `manifest.json`（見 docs/add-trip.md）；`npm run build` 會重跑 gen-seo＋預渲染
 - 購物清單 localStorage：`travelShoppingList:{tripId}`
 - `trips/` 由 vite 插件在 dev/build 時提供靜態 JSON；dev 亦把 `/trips/{id}/` 映到頁殼
