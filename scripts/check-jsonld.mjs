@@ -91,7 +91,19 @@ function assertDates(node, dates, label) {
 }
 
 function imgSrcs(html) {
-  return [...html.matchAll(/<img\b[^>]*\bsrc="([^"]+)"/g)].map((m) => m[1]);
+  const urls = [];
+  for (const [tag] of html.matchAll(/<img\b[^>]*>/g)) {
+    const src = /\ssrc="([^"]+)"/.exec(tag)?.[1];
+    if (src) urls.push(src);
+    const srcset = /\ssrcset="([^"]+)"/.exec(tag)?.[1];
+    if (srcset) {
+      for (const cand of srcset.split(',')) {
+        const u = cand.trim().split(/\s+/)[0];
+        if (u) urls.push(u);
+      }
+    }
+  }
+  return urls;
 }
 
 function imageOnPage(imageUrl, html) {

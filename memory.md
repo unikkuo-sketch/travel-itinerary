@@ -5,7 +5,6 @@
 ## 待辦
 
 - 2018 與沖繩風土／飲食已改 essay，待作者看過
-- `npm run check:jsonld` 仍失敗：檢查只看 img src，預渲染把手機檔放在 src
 
 ## 進行中 / 已知問題
 
