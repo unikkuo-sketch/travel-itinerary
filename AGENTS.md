@@ -59,6 +59,7 @@ ATTRIBUTIONS.md         照片素材授權紀錄（新增圖片必須補列）
 - 正式站文案：對外參考站口徑；OG／sitemap 用 `js/site.js` `SITE_ORIGIN`
 - GA4：gtag `G-S3N7T50JZN` 緊接各頁 `<head>` 後方，每頁一組（含 `privacy.html`、`public/404.html`）；預渲染沿用頁殼、勿再插一次。進站即載入，不做同意視窗。說明頁 `/privacy.html`，各頁頁尾連結；選擇退出連到 Google 的 Analytics opt-out
 - 安全標頭在 `vercel.json` `headers`（全路徑）：CSP、HSTS、`X-Content-Type-Options`、`Referrer-Policy`、`X-Frame-Options`＋CSP `frame-ancestors`、`Permissions-Policy`。CSP 需放行 gtag、Google Fonts、`tiles.openfreemap.org`；inline gtag 與圖片 `onload` 使用 `script-src 'unsafe-inline'`
+- 「其他帶長輩旅程」：只在有 `elderGuide` 的行程頁，位於「實用 APP 推薦」與水溝蓋之間，列其他有 `elderGuide` 的趟次（`sortTrips` 順序、首頁卡 `tripCardHtml`），手機橫滑、桌機兩欄。`relatedElderSectionHtml` 由預渲染與前端共用；前端只在頁面沒有預渲染區塊時（dev、legacy 頁殼）才抓資料補上
 - 每日 `days[].tips`：先 `esc()` 再只還原成對的 `<strong>`（行程 JSON 現有粗體）。`day.id` 進 HTML 前同樣 `esc()`
 - 預算：`budget.partySize`（換算用、不顯示）+ `budget.fx`（台銀即期賣出月平均）+ `categories`／`total.amount` 一律每人 `NT$` 字串
 - 地圖點：`map.locations[]` 需 `name`、`number`、`day`、`coords`；標記與路線依 day 上色；不綁 timeline 編號

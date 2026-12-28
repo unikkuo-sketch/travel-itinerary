@@ -72,7 +72,7 @@ Cursor 與 Grok Bot 共用。正文只維護在本目錄；Grok Bot 技能 `univ
 - 飲食標題寫「店名＋品項」。來源優先日文官方站。
 - 行程頁標題：「主題 N 日｜角度」，32 字以內；description 90–140 字。
 - 住宿連結只用 Booking CJ 格式；不用 Agoda、KKday。沒有 Booking 頁就不放按鈕。
-- 不新增原本沒有的導覽或可見區塊；開頭 3 行與懶人包（intro／quickFacts）是 12/27 作者核准的例外。不手改 sitemap。
+- 不新增原本沒有的導覽或可見區塊；開頭 3 行與懶人包（intro／quickFacts）是 12/27 作者核准的例外，「其他帶長輩旅程」區塊是 12/28 作者核准的例外。不手改 sitemap。
 
 ## 同步
 

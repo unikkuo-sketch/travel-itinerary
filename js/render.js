@@ -1,6 +1,7 @@
 import { icon, iconFromEmoji, resolveTimelineIcon, stripTagEmoji } from './icons.js';
 import { esc, photoHtml, resolveTripPhoto } from './photo.js';
 import { isJapanTrip, manholeMapUrl, resolvePrefectures } from './manhole.js';
+import { sortTrips, tripCardHtml } from './hub-cards.js';
 
 const TICKET_STATUS = {
   purchased: { label: '已購', cls: 'ticket-status--purchased' },
@@ -595,6 +596,18 @@ export function elderGuideSectionHtml(guide) {
                 <p class="weather-note">${esc(body)}</p>
               </div>
             </div>
+        </section>`;
+}
+
+/** Cross-links to the other elderGuide trips; `trips` are manifest entries. */
+export function relatedElderSectionHtml(trips) {
+  if (!trips?.length) return '';
+  return `<section id="related-elder" class="section">
+            <div class="section-header">
+                <span class="section-eyebrow">More Trips</span>
+                <h2>其他帶長輩旅程</h2>
+            </div>
+            <div class="related-elder-grid">${sortTrips(trips).map(tripCardHtml).join('')}</div>
         </section>`;
 }
 

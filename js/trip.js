@@ -1,5 +1,5 @@
-import { getTripId, loadTrip } from './load-trip.js';
-import { renderItinerary } from './render.js';
+import { getTripId, loadManifest, loadTrip } from './load-trip.js';
+import { relatedElderSectionHtml, renderItinerary } from './render.js';
 import { mountNav, initNavScroll } from './nav.js';
 import { initMap } from './map.js';
 import { icon } from './icons.js';
@@ -27,6 +27,20 @@ function initTimelineAnimation() {
   );
 
   items.forEach((item) => observer.observe(item));
+}
+
+// Prerendered pages already carry the section; this covers the dev server and legacy ?trip= shells.
+async function mountRelatedElder(tripId) {
+  if (document.getElementById('related-elder')) return;
+  const { trips } = await loadManifest();
+  const related = await Promise.all(
+    trips
+      .filter((t) => t.id !== tripId)
+      .map(async (t) => ((await loadTrip(t.id)).elderGuide ? t : null))
+  );
+  document
+    .getElementById('manhole-aside')
+    ?.insertAdjacentHTML('beforebegin', relatedElderSectionHtml(related.filter(Boolean)));
 }
 
 function showError() {
@@ -73,6 +87,9 @@ async function init() {
     initTimelineAnimation();
     initAppIcons();
     initPhotoLightbox();
+    if (data.elderGuide) {
+      mountRelatedElder(tripId).catch((err) => console.warn('related trips unavailable', err));
+    }
   } catch {
     showError();
   }
