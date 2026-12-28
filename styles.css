@@ -1204,7 +1204,6 @@ a.lodging-book:active {
 
 /* Trip intro + quick facts */
 .trip-intro {
-    max-width: 46rem;
     margin-bottom: var(--space-section);
     font-size: var(--text-lg);
     line-height: var(--leading-normal);
