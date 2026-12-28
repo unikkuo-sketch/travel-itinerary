@@ -1202,6 +1202,65 @@ a.lodging-book:active {
     line-height: var(--leading-normal);
 }
 
+/* Trip intro + quick facts */
+.trip-intro {
+    margin-bottom: var(--space-section);
+    font-size: var(--text-lg);
+    line-height: var(--leading-normal);
+}
+
+.trip-intro p + p {
+    margin-top: 0.75rem;
+}
+
+.quick-facts-list {
+    display: grid;
+    grid-template-columns: 1fr;
+    margin: 0;
+}
+
+.quick-facts-row {
+    display: grid;
+    grid-template-columns: 9.5rem 1fr;
+    gap: 1rem;
+    padding: 0.875rem 0;
+}
+
+.quick-facts-row + .quick-facts-row {
+    border-top: 1px solid var(--border-soft);
+}
+
+.quick-facts-row dt {
+    color: var(--accent-dark);
+    font-weight: 500;
+}
+
+.quick-facts-row dd {
+    min-width: 0;
+    margin: 0;
+}
+
+/* Padding with a matching negative margin enlarges the tap target without moving the row. */
+.quick-facts-row a {
+    display: inline-block;
+    margin: -0.625rem 0;
+    padding: 0.625rem 0;
+    color: inherit;
+    text-decoration: underline;
+    text-underline-offset: 0.2em;
+}
+
+@media (max-width: 768px) {
+    .trip-intro p {
+        font-size: var(--text-base);
+    }
+
+    .quick-facts-row {
+        grid-template-columns: 1fr;
+        gap: 0.25rem;
+    }
+}
+
 /* Ticket Cards */
 .ticket-grid {
     display: grid;

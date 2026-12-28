@@ -15,7 +15,13 @@ import {
   navSectionAnchorsHtml,
   sectionIsVisible,
 } from '../js/nav.js';
-import { elderGuideSectionHtml, faqSectionHtml, tripHeroTitleHtml } from '../js/render.js';
+import {
+  elderGuideSectionHtml,
+  faqSectionHtml,
+  introHtml,
+  quickFactsSectionHtml,
+  tripHeroTitleHtml,
+} from '../js/render.js';
 import { mobileRelFromMaster, photoHtml, responsivePhotoAttrs } from '../js/photo.js';
 const DIST = 'dist';
 
@@ -433,6 +439,14 @@ function writeTripPages(tripId, data, templates, dates) {
       /<tbody id="overview-body"><\/tbody>/,
       `<tbody id="overview-body">${overviewRows(data.overview)}</tbody>`
     );
+    const leadHtml = [introHtml(data.intro), quickFactsSectionHtml(data.quickFacts)]
+      .filter(Boolean)
+      .join('\n        ');
+    if (leadHtml) {
+      const overviewOpen = '<section id="overview" class="section">';
+      if (!html.includes(overviewOpen)) throw new Error('prerender: overview section not found');
+      html = html.replace(overviewOpen, () => `${leadHtml}\n        ${overviewOpen}`);
+    }
     const faqHtml = faqSectionHtml(data.faq);
     if (faqHtml) {
       const highlightsOpen = '<section id="highlights" class="section" hidden>';
