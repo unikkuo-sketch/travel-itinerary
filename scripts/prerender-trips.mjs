@@ -20,6 +20,7 @@ import {
   faqSectionHtml,
   introHtml,
   quickFactsSectionHtml,
+  relatedElderSectionHtml,
   tripHeroTitleHtml,
 } from '../js/render.js';
 import { mobileRelFromMaster, photoHtml, responsivePhotoAttrs } from '../js/photo.js';
@@ -416,7 +417,7 @@ function setBodyTheme(html, theme) {
   });
 }
 
-function writeTripPages(tripId, data, templates, dates) {
+function writeTripPages(tripId, data, templates, dates, relatedElder) {
   const meta = data.meta || {};
   const enc = encodeURIComponent(tripId);
   const dir = join(DIST, 'trips', tripId);
@@ -463,6 +464,12 @@ function writeTripPages(tripId, data, templates, dates) {
       /<div id="days-root"><\/div>/,
       `<div id="days-root">${daySections(data.days, tripId)}</div>`
     );
+    const relatedElderHtml = relatedElderSectionHtml(relatedElder);
+    if (relatedElderHtml) {
+      const manholeOpen = '<section id="manhole-aside"';
+      if (!html.includes(manholeOpen)) throw new Error('prerender: manhole-aside section not found');
+      html = html.replace(manholeOpen, () => `${relatedElderHtml}\n        ${manholeOpen}`);
+    }
     html = injectTripNav(html, tripId, data);
     {
       const lang = htmlLang(html);
@@ -592,17 +599,18 @@ function main() {
   };
 
   const manifest = JSON.parse(readFileSync('trips/manifest.json', 'utf8'));
-  let n = 0;
-  for (const t of manifest.trips) {
-    const id = t.id;
-    const path = join('trips', id, 'itinerary.json');
+  const loaded = manifest.trips.flatMap((trip) => {
+    const path = join('trips', trip.id, 'itinerary.json');
     if (!existsSync(path)) {
       console.warn('prerender: skip missing', path);
-      continue;
+      return [];
     }
-    const data = JSON.parse(readFileSync(path, 'utf8'));
-    writeTripPages(id, data, templates, t.dates);
-    n += 1;
+    return [{ trip, data: JSON.parse(readFileSync(path, 'utf8')) }];
+  });
+  const elderTrips = loaded.filter(({ data }) => data.elderGuide).map(({ trip }) => trip);
+  for (const { trip, data } of loaded) {
+    const relatedElder = data.elderGuide ? elderTrips.filter((t) => t.id !== trip.id) : [];
+    writeTripPages(trip.id, data, templates, trip.dates, relatedElder);
   }
   const indexPath = join(DIST, 'index.html');
   if (!existsSync(indexPath)) throw new Error('prerender: dist/index.html missing');
@@ -613,7 +621,7 @@ function main() {
     indexHtml = injectJsonLd(indexHtml, [webSiteNode({ description, lang })]);
   }
   writeFileSync(indexPath, indexHtml);
-  console.log('prerender: wrote trip/stories/food HTML for', n, 'trips');
+  console.log('prerender: wrote trip/stories/food HTML for', loaded.length, 'trips');
 }
 
 main();
