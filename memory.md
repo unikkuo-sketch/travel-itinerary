@@ -32,7 +32,8 @@
 
 ## 近期
 
-- 2026-12-29：北陸風土頁 `meta.seo.stories`、東北美食頁 `meta.seo.food` 依 12/27 作者「兩頁都照稿改」更新搜尋標題與說明。對應 `dates.stories.modified`／`dates.food.modified` 改為 12/29。預覽 PR，未合併。
+- 2026-12-29：北陸風土頁 `meta.seo.stories`、東北美食頁 `meta.seo.food` 依 12/27 作者「兩頁都照稿改」更新搜尋標題與說明。對應 `dates.stories.modified`／`dates.food.modified` 改為 12/29。PR #73 已於 2026-12-29 合併（4c97ec2）。
+- 2026-12-29：北陸風土 5 章、東北美食 12 章依作者確認文字稿寫入 `reflection`、正文與 `visit`；東北飲食章標題依稿改為店名＋品項（含已定案的 #01／#05／#11），#11 kicker 改為秋田・角館，#04 主圖改清酒瓶。搜尋標題與說明未改。預覽 PR，未合併。
 - 2026-12-28：有 `elderGuide` 的行程頁在「實用 APP 推薦」與「路途上的水溝蓋」之間加「其他帶長輩旅程」（作者看樣稿定案）。列出其他有 `elderGuide` 的趟次，出發新到舊，沿用首頁旅程卡；手機橫滑、桌機兩欄。四國沒有 `elderGuide`，不顯示也不列入。資料讀 `manifest.json` 與各趟 `itinerary.json`，沒有新欄位、沒有導覽項目。這 5 趟的 `dates.trip.modified` 更新為 12/28。
 - 2026-12-28：沖繩行程頁加 `intro`（開頭 3 行）與 `quickFacts`（懶人包 6 列），位置在導覽列下方、行程總覽上方，欄位選填（規則見 `AGENTS.md`）。懶人包「預算等級」寫「每人約 NT$29,857」，以 `href: "#budget"` 連到預算總覽。大標與 `meta.seo.title` 改為「沖繩恩納自駕 6 日｜帶爸媽玩，首日搭單軌、隔日取車」，description 未改。大標第二行在「帶爸媽玩，」後分段，375 寬以下才不會切字。同一 PR 套入技能 10 條與 `check:jsonld` 讀 `srcset` 的修正。
 - 2026-12-27：作者已完成 Grok Bot 技能 `universum-travel-article` 同步，對齊 repo 的 `.cursor/skills/universum-travel-article/`。
