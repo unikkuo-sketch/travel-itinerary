@@ -163,7 +163,24 @@
         "alt": "名古屋城天守",
         "credit": "宇宙碎片拍攝",
         "objectFit": "contain"
-      }
+      },
+      "relatedPhotos": [
+        {
+          "src": "photos/story-nagoya-tora.webp",
+          "alt": "城內金箔虎之間",
+          "credit": "宇宙碎片拍攝"
+        },
+        {
+          "src": "photos/story-nagoya-crest.webp",
+          "alt": "木構上的家徽",
+          "credit": "宇宙碎片拍攝"
+        },
+        {
+          "src": "photos/story-nagoya-matcha.webp",
+          "alt": "抹茶霜淇淋",
+          "credit": "宇宙碎片拍攝"
+        }
+      ]
     },
     {
       "theme": "place",
@@ -187,7 +204,29 @@
         "alt": "高山老街木造街屋",
         "credit": "宇宙碎片拍攝",
         "objectFit": "contain"
-      }
+      },
+      "relatedPhotos": [
+        {
+          "src": "photos/story-takayama-croquette.webp",
+          "alt": "飛驒牛可樂餅攤位",
+          "credit": "宇宙碎片拍攝"
+        },
+        {
+          "src": "photos/story-takayama-torii.webp",
+          "alt": "櫻山八幡宮鳥居",
+          "credit": "宇宙碎片拍攝"
+        },
+        {
+          "src": "photos/story-takayama-sake.webp",
+          "alt": "飛驒地酒藏本店",
+          "credit": "宇宙碎片拍攝"
+        },
+        {
+          "src": "photos/story-takayama-cafe.webp",
+          "alt": "日式咖啡廳甜點與抹茶",
+          "credit": "宇宙碎片拍攝"
+        }
+      ]
     },
     {
       "theme": "culture",
@@ -212,7 +251,24 @@
         "alt": "白川鄉合掌造聚落與山景",
         "credit": "宇宙碎片拍攝",
         "objectFit": "contain"
-      }
+      },
+      "relatedPhotos": [
+        {
+          "src": "photos/story-shirakawa-view.webp",
+          "alt": "展望台俯瞰合掌村聚落",
+          "credit": "宇宙碎片拍攝"
+        },
+        {
+          "src": "photos/story-shirakawa-house.webp",
+          "alt": "樹叢間的合掌屋",
+          "credit": "宇宙碎片拍攝"
+        },
+        {
+          "src": "photos/story-shirakawa-shop.webp",
+          "alt": "改成伴手禮店的合掌屋",
+          "credit": "宇宙碎片拍攝"
+        }
+      ]
     },
     {
       "theme": "place",
@@ -237,7 +293,19 @@
         "alt": "兼六園徽軫燈籠",
         "credit": "宇宙碎片拍攝",
         "objectFit": "contain"
-      }
+      },
+      "relatedPhotos": [
+        {
+          "src": "photos/story-kenrokuen-pond.webp",
+          "alt": "池塘與紅橋",
+          "credit": "宇宙碎片拍攝"
+        },
+        {
+          "src": "photos/story-kenrokuen-teahouse.webp",
+          "alt": "池畔茶屋",
+          "credit": "宇宙碎片拍攝"
+        }
+      ]
     },
     {
       "theme": "history",
@@ -262,7 +330,24 @@
         "alt": "立山黑部雪之大谷與阿爾卑斯路線巴士",
         "credit": "宇宙碎片拍攝",
         "objectFit": "contain"
-      }
+      },
+      "relatedPhotos": [
+        {
+          "src": "photos/story-tateyama-snowwall.webp",
+          "alt": "雪牆步道",
+          "credit": "宇宙碎片拍攝"
+        },
+        {
+          "src": "photos/story-tateyama-sign.webp",
+          "alt": "「立山雪の大谷」立牌",
+          "credit": "宇宙碎片拍攝"
+        },
+        {
+          "src": "photos/story-tateyama-lake.webp",
+          "alt": "黑部湖",
+          "credit": "宇宙碎片拍攝"
+        }
+      ]
     }
   ],
   "foods": [
