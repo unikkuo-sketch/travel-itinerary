@@ -3774,6 +3774,29 @@ a.page-switch-link:hover {
     font-size: 13px;
 }
 
+.story-route-line--skip {
+    stroke: var(--text-muted);
+    stroke-dasharray: 5 4;
+}
+
+.story-route-dot--skip {
+    fill: var(--bg-surface);
+    stroke: var(--text-muted);
+    stroke-width: 2;
+}
+
+.story-route-stop--skip,
+.story-route-leg--skip,
+.story-route-detail--skip,
+.story-route-skip {
+    fill: var(--text-muted);
+}
+
+.story-route-skip {
+    font-family: var(--font-sans);
+    font-size: 12px;
+}
+
 .story-route-note,
 .story-route-source,
 .story-route-credit {

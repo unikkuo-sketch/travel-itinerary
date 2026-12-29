@@ -105,9 +105,11 @@ const TATEYAMA_LEGS = [
   { mode: '關電隧道無軌電車', detail: '16分・6.1km' },
 ];
 const TATEYAMA_NOTE = '這趟最遠到扇澤，原路折返回富山，全日來回約 9 小時';
-const TATEYAMA_SOURCE = '時間與距離依立山黑部阿爾卑斯路線官方導覽摺頁';
+const TATEYAMA_SOURCE =
+  '時間與距離依立山黑部阿爾卑斯路線官方導覽摺頁。扇澤至信濃大町的時間與距離依官方網站交通方式頁；信濃大町至長野僅標站名。';
+const TATEYAMA_SKIP = '這趟沒走';
 const TATEYAMA_ALT =
-  '立山黑部阿爾卑斯路線圖：富山→（富山地方鐵道 65分・31.3km）→立山→（立山纜車 7分・1.3km）→美女平→（立山高原巴士 50分・23km）→室堂→（立山隧道無軌電車 10分・3.7km）→大觀峰→（立山空中纜車 7分・1.7km）→黑部平→（黑部纜車 5分・0.8km）→黑部湖→（步行 約15分）→黑部水壩→（關電隧道無軌電車 16分・6.1km）→扇澤。這趟最遠到扇澤，原路折返回富山，全日來回約 9 小時。時間與距離依立山黑部阿爾卑斯路線官方導覽摺頁。';
+  '立山黑部阿爾卑斯路線圖：富山→（富山地方鐵道 65分・31.3km）→立山→（立山纜車 7分・1.3km）→美女平→（立山高原巴士 50分・23km）→室堂→（立山隧道無軌電車 10分・3.7km）→大觀峰→（立山空中纜車 7分・1.7km）→黑部平→（黑部纜車 5分・0.8km）→黑部湖→（步行 約15分）→黑部水壩→（關電隧道無軌電車 16分・6.1km）→扇澤。這趟最遠到扇澤，原路折返回富山，全日來回約 9 小時。扇澤之後為這趟沒走的長野側：扇澤→（路線巴士 40分・18km）→信濃大町→（特急巴士）→長野。時間與距離依立山黑部阿爾卑斯路線官方導覽摺頁。扇澤至信濃大町的時間與距離依官方網站交通方式頁；信濃大町至長野僅標站名。';
 
 function tateyamaWideSvg() {
   const row1 = [78, 228, 378, 528, 678];
@@ -147,12 +149,24 @@ function tateyamaWideSvg() {
     hLeg(row2[1], row2[2], y2, TATEYAMA_LEGS[6]),
     hLeg(row2[2], row2[3], y2, TATEYAMA_LEGS[7]),
   ].join('');
-  return `<svg class="story-route-svg story-route-svg--wide" viewBox="0 0 820 300" role="img" aria-labelledby="tateyama-route-title-wide tateyama-route-desc-wide">
+  const skip = `
+      <path class="story-route-line story-route-line--skip" d="M228 ${y2 + 10} V368"></path>
+      <text class="story-route-skip" x="78" y="318">${esc(TATEYAMA_SKIP)}</text>
+      <text class="story-route-leg story-route-leg--skip" x="78" y="336">路線巴士</text>
+      <text class="story-route-detail story-route-detail--skip" x="78" y="352">40分・18km</text>
+      <circle class="story-route-dot story-route-dot--skip" cx="228" cy="378" r="7"></circle>
+      <text class="story-route-stop story-route-stop--skip" x="228" y="408" text-anchor="middle">信濃大町</text>
+      <line class="story-route-line story-route-line--skip" x1="238" y1="378" x2="430" y2="378"></line>
+      <text class="story-route-leg story-route-leg--skip" x="334" y="362" text-anchor="middle">特急巴士</text>
+      <circle class="story-route-dot story-route-dot--skip" cx="448" cy="378" r="7"></circle>
+      <text class="story-route-stop story-route-stop--skip" x="448" y="408" text-anchor="middle">長野</text>`;
+  return `<svg class="story-route-svg story-route-svg--wide" viewBox="0 0 820 430" role="img" aria-labelledby="tateyama-route-title-wide tateyama-route-desc-wide">
       <title id="tateyama-route-title-wide">立山黑部阿爾卑斯路線圖</title>
       <desc id="tateyama-route-desc-wide">${esc(TATEYAMA_ALT)}</desc>
-      <rect class="story-route-bg" x="0" y="0" width="820" height="300" rx="12"></rect>
+      <rect class="story-route-bg" x="0" y="0" width="820" height="430" rx="12"></rect>
       ${legs}
       ${stopMarks}
+      ${skip}
     </svg>`;
 }
 
@@ -173,7 +187,20 @@ function tateyamaNarrowSvg() {
       parts.push(`<text class="story-route-detail" x="${x + 18}" y="${y + 48}">${esc(leg.detail)}</text>`);
     }
   });
-  const height = startY + (TATEYAMA_STOPS.length - 1) * gap + 28;
+  const ogiY = startY + (TATEYAMA_STOPS.length - 1) * gap;
+  const omachiY = ogiY + gap;
+  const naganoY = omachiY + gap;
+  parts.push(`<line class="story-route-line story-route-line--skip" x1="${x}" y1="${ogiY + 10}" x2="${x}" y2="${omachiY - 10}"></line>`);
+  parts.push(`<text class="story-route-skip" x="${x + 18}" y="${ogiY + 28}">${esc(TATEYAMA_SKIP)}</text>`);
+  parts.push(`<text class="story-route-leg story-route-leg--skip" x="${x + 18}" y="${ogiY + 46}">路線巴士</text>`);
+  parts.push(`<text class="story-route-detail story-route-detail--skip" x="${x + 18}" y="${ogiY + 62}">40分・18km</text>`);
+  parts.push(`<circle class="story-route-dot story-route-dot--skip" cx="${x}" cy="${omachiY}" r="7"></circle>`);
+  parts.push(`<text class="story-route-stop story-route-stop--skip" x="${x + 18}" y="${omachiY + 5}">信濃大町</text>`);
+  parts.push(`<line class="story-route-line story-route-line--skip" x1="${x}" y1="${omachiY + 10}" x2="${x}" y2="${naganoY - 10}"></line>`);
+  parts.push(`<text class="story-route-leg story-route-leg--skip" x="${x + 18}" y="${omachiY + 36}">特急巴士</text>`);
+  parts.push(`<circle class="story-route-dot story-route-dot--skip" cx="${x}" cy="${naganoY}" r="7"></circle>`);
+  parts.push(`<text class="story-route-stop story-route-stop--skip" x="${x + 18}" y="${naganoY + 5}">長野</text>`);
+  const height = naganoY + 28;
   return `<svg class="story-route-svg story-route-svg--narrow" viewBox="0 0 360 ${height}" role="img" aria-labelledby="tateyama-route-title-narrow tateyama-route-desc-narrow">
       <title id="tateyama-route-title-narrow">立山黑部阿爾卑斯路線圖</title>
       <desc id="tateyama-route-desc-narrow">${esc(TATEYAMA_ALT)}</desc>
