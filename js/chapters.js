@@ -106,10 +106,10 @@ const TATEYAMA_LEGS = [
 ];
 const TATEYAMA_NOTE = '這趟最遠到扇澤，原路折返回富山，全日來回約 9 小時';
 const TATEYAMA_SOURCE =
-  '時間與距離依立山黑部阿爾卑斯路線官方導覽摺頁。扇澤至信濃大町的時間與距離依官方網站交通方式頁；扇澤至長野的特急巴士僅標站名。';
+  '時間與距離依立山黑部阿爾卑斯路線官方導覽摺頁。扇澤至信濃大町、扇澤至長野兩條支線的時間與距離依官方網站交通方式頁。';
 const TATEYAMA_SKIP = '這趟沒走';
 const TATEYAMA_ALT =
-  '立山黑部阿爾卑斯路線圖：富山→（富山地方鐵道 65分・31.3km）→立山→（立山纜車 7分・1.3km）→美女平→（立山高原巴士 50分・23km）→室堂→（立山隧道無軌電車 10分・3.7km）→大觀峰→（立山空中纜車 7分・1.7km）→黑部平→（黑部纜車 5分・0.8km）→黑部湖→（步行 約15分）→黑部水壩→（關電隧道無軌電車 16分・6.1km）→扇澤。這趟最遠到扇澤，原路折返回富山，全日來回約 9 小時。扇澤之後為這趟沒走的兩條支線：扇澤→（路線巴士 40分・18km）→信濃大町；扇澤→（特急巴士）→長野。時間與距離依立山黑部阿爾卑斯路線官方導覽摺頁。扇澤至信濃大町的時間與距離依官方網站交通方式頁；扇澤至長野僅標站名。';
+  '立山黑部阿爾卑斯路線圖：富山→（富山地方鐵道 65分・31.3km）→立山→（立山纜車 7分・1.3km）→美女平→（立山高原巴士 50分・23km）→室堂→（立山隧道無軌電車 10分・3.7km）→大觀峰→（立山空中纜車 7分・1.7km）→黑部平→（黑部纜車 5分・0.8km）→黑部湖→（步行 約15分）→黑部水壩→（關電隧道無軌電車 16分・6.1km）→扇澤。這趟最遠到扇澤，原路折返回富山，全日來回約 9 小時。扇澤之後為這趟沒走的兩條支線：扇澤→（路線巴士 40分・18km）→信濃大町；扇澤→（特急巴士 100分・61km）→長野。時間與距離依立山黑部阿爾卑斯路線官方導覽摺頁。扇澤至信濃大町、扇澤至長野兩條支線的時間與距離依官方網站交通方式頁。';
 
 function tateyamaWideSvg() {
   const row1 = [78, 228, 378, 528, 678];
@@ -158,7 +158,8 @@ function tateyamaWideSvg() {
       <text class="story-route-detail story-route-detail--skip" x="52" y="338">40分・18km</text>
       <circle class="story-route-dot story-route-dot--skip" cx="140" cy="356" r="7"></circle>
       <text class="story-route-stop story-route-stop--skip" x="140" y="386" text-anchor="middle">信濃大町</text>
-      <text class="story-route-leg story-route-leg--skip" x="368" y="308" text-anchor="middle">特急巴士</text>
+      <text class="story-route-leg story-route-leg--skip" x="368" y="296" text-anchor="middle">特急巴士</text>
+      <text class="story-route-detail story-route-detail--skip" x="368" y="310" text-anchor="middle">100分・61km</text>
       <circle class="story-route-dot story-route-dot--skip" cx="464" cy="356" r="7"></circle>
       <text class="story-route-stop story-route-stop--skip" x="464" y="386" text-anchor="middle">長野</text>`;
   return `<svg class="story-route-svg story-route-svg--wide" viewBox="0 0 820 410" role="img" aria-labelledby="tateyama-route-title-wide tateyama-route-desc-wide">
@@ -198,7 +199,8 @@ function tateyamaNarrowSvg() {
   parts.push(`<circle class="story-route-dot story-route-dot--skip" cx="${x}" cy="${branchY}" r="7"></circle>`);
   parts.push(`<text class="story-route-stop story-route-stop--skip" x="${x + 18}" y="${branchY + 5}">信濃大町</text>`);
   parts.push(`<path class="story-route-line story-route-line--skip" d="M${x + 58} ${ogiY} H${naganoX} V${branchY - 10}"></path>`);
-  parts.push(`<text class="story-route-leg story-route-leg--skip" x="${(x + 58 + naganoX) / 2}" y="${ogiY - 10}" text-anchor="middle">特急巴士</text>`);
+  parts.push(`<text class="story-route-leg story-route-leg--skip" x="${naganoX + 14}" y="${ogiY + 36}">特急巴士</text>`);
+  parts.push(`<text class="story-route-detail story-route-detail--skip" x="${naganoX + 14}" y="${ogiY + 52}">100分・61km</text>`);
   parts.push(`<circle class="story-route-dot story-route-dot--skip" cx="${naganoX}" cy="${branchY}" r="7"></circle>`);
   parts.push(`<text class="story-route-stop story-route-stop--skip" x="${naganoX + 16}" y="${branchY + 5}">長野</text>`);
   const height = branchY + 44;
