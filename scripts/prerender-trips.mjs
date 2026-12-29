@@ -6,7 +6,7 @@ import { readFileSync, writeFileSync, existsSync, mkdirSync } from 'node:fs';
 import { join } from 'node:path';
 import { SITE_ORIGIN as ORIGIN, SITE_NAME } from '../js/site.js';
 import { tripPageMeta } from '../js/seo.js';
-import { bodyHtml, chapterId, chapterNavHtml, hasEssayLayout, visitHtml } from '../js/chapters.js';
+import { bodyHtml, chapterId, chapterNavHtml, diagramHtml, hasEssayLayout, visitHtml } from '../js/chapters.js';
 import { tripUrl } from '../js/load-trip.js';
 import { sortTrips, tripIsPast, tripCardHtml } from '../js/hub-cards.js';
 import {
@@ -236,6 +236,7 @@ function chaptersHtml(items, tripId, themeMap, page) {
         ${reflection}
         ${grid}
         ${bodyHtml(story.body)}
+        ${diagramHtml(story)}
         ${visitHtml(story.visit, page)}
         ${source}
       </div>
