@@ -3716,6 +3716,106 @@ a.page-switch-link:hover {
     color: var(--text-primary);
 }
 
+.story-route {
+    margin: 1.35rem 0;
+    padding: 0.85rem 0.75rem 0.7rem;
+    border: 1px solid var(--border-soft);
+    border-radius: var(--radius-sm);
+    background: var(--bg-muted);
+}
+
+@media (min-width: 769px) {
+    .story-chapter--essay .story-route {
+        width: min(52rem, calc(100vw - 2.5rem));
+        margin-left: 50%;
+        transform: translateX(-50%);
+    }
+}
+
+.story-route-svg {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.story-route-svg--narrow {
+    display: none;
+}
+
+.story-route-bg {
+    fill: var(--bg-surface);
+}
+
+.story-route-line {
+    fill: none;
+    stroke: var(--accent);
+    stroke-width: 2;
+}
+
+.story-route-dot {
+    fill: var(--accent-dark);
+}
+
+.story-route-stop {
+    fill: var(--text-primary);
+    font-family: var(--font-serif);
+    font-size: 18px;
+}
+
+.story-route-leg {
+    fill: var(--text-secondary);
+    font-family: var(--font-sans);
+    font-size: 13px;
+}
+
+.story-route-detail {
+    fill: var(--text-muted);
+    font-family: var(--font-sans);
+    font-size: 13px;
+}
+
+.story-route-line--skip {
+    stroke: var(--text-muted);
+    stroke-dasharray: 5 4;
+}
+
+.story-route-dot--skip {
+    fill: var(--bg-surface);
+    stroke: var(--text-muted);
+    stroke-width: 2;
+}
+
+.story-route-stop--skip,
+.story-route-leg--skip,
+.story-route-detail--skip,
+.story-route-skip {
+    fill: var(--text-muted);
+}
+
+.story-route-skip {
+    font-family: var(--font-sans);
+    font-size: 12px;
+}
+
+.story-route-note,
+.story-route-source,
+.story-route-credit {
+    margin: 0.55rem 0.35rem 0;
+    font-family: var(--font-sans);
+    line-height: var(--leading-snug);
+}
+
+.story-route-note {
+    color: var(--text-primary);
+    font-size: var(--text-sm);
+}
+
+.story-route-source,
+.story-route-credit {
+    color: var(--text-secondary);
+    font-size: var(--text-xs);
+}
+
 .story-chapter--essay .story-chapter-source {
     color: var(--accent-dark);
     border-bottom-color: color-mix(in srgb, var(--accent) 35%, transparent);
@@ -3791,6 +3891,25 @@ a.page-switch-link:hover {
 
     .story-related-grid--3 > :nth-child(3) {
         grid-column: 1 / -1;
+    }
+}
+
+@media (max-width: 768px) {
+    .story-route-svg--wide {
+        display: none;
+    }
+
+    .story-route-svg--narrow {
+        display: block;
+    }
+
+    .story-route-stop {
+        font-size: 16px;
+    }
+
+    .story-route-leg,
+    .story-route-detail {
+        font-size: 13px;
     }
 }
 

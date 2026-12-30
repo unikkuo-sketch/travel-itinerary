@@ -1,6 +1,7 @@
 import {
   bodyHtml,
   chapterId,
+  diagramHtml,
   hasEssayLayout,
   mountChapterNav,
   scrollToChapterHash,
@@ -143,6 +144,7 @@ function renderEssayChapter(story, index, tripId) {
         ${reflection}
         ${relatedGridHtml(story, index, tripId, zoomGroup)}
         ${bodyHtml(story.body)}
+        ${diagramHtml(story)}
         ${visitHtml(story.visit, 'stories')}
         ${sourceHtml(story)}
       </div>
