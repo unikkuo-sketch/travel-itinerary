@@ -310,7 +310,7 @@
       "kicker": "那霸・首里",
       "body": "抵達首日下午，在首里的嘉例山房體驗泡盛茶（ぶくぶく茶）。",
       "visit": {
-        "when": "Day 1 下午",
+        "when": "Day 1",
         "ordered": "泡盛茶（ぶくぶく茶）",
         "paid": "¥400/人"
       },
@@ -345,7 +345,7 @@
       "kicker": "名護・東江",
       "body": "Day 4 上午去名護的 Orion Happy Park。這張是當時桌上的 Orion 杯，旁邊還有 Orion Clear Free。",
       "visit": {
-        "when": "Day 4 上午",
+        "when": "Day 4",
         "tip": "啤酒廠需預約"
       },
       "source": {

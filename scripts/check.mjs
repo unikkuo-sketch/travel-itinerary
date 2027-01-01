@@ -3,6 +3,8 @@
  * Upgrade: add cases here; do not introduce a test framework.
  */
 import assert from 'node:assert/strict';
+import { readdirSync, readFileSync } from 'node:fs';
+import { join } from 'node:path';
 import { bodyHtml, chapterNavHtml, hasEssayLayout, visitHtml } from '../js/chapters.js';
 import { tripIdFromPath, tripUrl } from '../js/load-trip.js';
 import { isJapanTrip, manholeMapUrl, resolvePrefectures } from '../js/manhole.js';
@@ -132,5 +134,53 @@ assert.equal(
   ''
 );
 assert.equal(resolveTripPhoto({ src: 'photos/day1.webp' }, 'x').srcMobile, undefined);
+
+/** visit.when must be `Day N` or `Day 3、Day 4`. Author-written exceptions stay until the author confirms. */
+const VISIT_WHEN_RE = /^Day \d+(、Day \d+)*$/;
+const VISIT_WHEN_AUTHOR_EXCEPTIONS = [
+  {
+    tripId: '2026_日本青森仙台秋田_家族旅遊',
+    collection: 'foods',
+    title: '善治郎 厚切牛舌',
+    when: '第一天晚餐',
+    note: '12/27 作者 Notion 留言原句，待作者確認後再改成 Day 1',
+  },
+];
+
+assert.equal(VISIT_WHEN_RE.test('Day 1'), true);
+assert.equal(VISIT_WHEN_RE.test('Day 3、Day 4'), true);
+assert.equal(VISIT_WHEN_RE.test('Day 1 下午'), false);
+assert.equal(VISIT_WHEN_RE.test('2018/06 Day 1（06/02）14:30'), false);
+assert.equal(VISIT_WHEN_RE.test('第一天晚餐'), false);
+
+const tripsRoot = 'trips';
+for (const tripId of readdirSync(tripsRoot)) {
+  const itineraryPath = join(tripsRoot, tripId, 'itinerary.json');
+  let raw;
+  try {
+    raw = readFileSync(itineraryPath, 'utf8');
+  } catch {
+    continue;
+  }
+  const data = JSON.parse(raw);
+  for (const collection of ['stories', 'foods']) {
+    for (const item of data[collection] ?? []) {
+      const when = item?.visit?.when;
+      if (when == null || String(when).trim() === '') continue;
+      const value = String(when).trim();
+      const allowed = VISIT_WHEN_AUTHOR_EXCEPTIONS.some(
+        (ex) =>
+          ex.tripId === tripId &&
+          ex.collection === collection &&
+          ex.title === item.title &&
+          ex.when === value
+      );
+      assert.ok(
+        allowed || VISIT_WHEN_RE.test(value),
+        `${itineraryPath} ${collection}「${item.title}」visit.when 必須符合 ${VISIT_WHEN_RE}，目前是 ${JSON.stringify(value)}`
+      );
+    }
+  }
+}
 
 console.log('check: ok');
