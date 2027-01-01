@@ -36,7 +36,7 @@
 | 內容正確性 | 文字和作者確認過的文字稿一致 | 逐段比對 |
 | 風土／飲食 | 標題對得上照片，飲食章看得出店名 | 逐章看標題、照片、`alt` |
 | 風土／飲食 | 新章都走 essay，相關圖不超過 4 張 | 看 JSON |
-| 風土／飲食 | `visit.when` 若有填，只寫 `Day N` 或跨天 `Day 3、Day 4`；作者親寫未改的例外見 `scripts/check.mjs` 白名單 | `npm run check`；看 JSON |
+| 風土／飲食 | `visit.when` 若有填，只寫 `Day N` 或跨天 `Day 3、Day 4` | `npm run check`；看 JSON |
 | SEO | title、og:title、twitter:title 同一句，和定稿一字不差 | 看預覽頁原始碼 |
 | SEO | 行程頁 description 和定稿一字不差，90–140 字（含標點） | 數字數 |
 | SEO | h1 在「｜」後換行 | 看預覽頁 h1 結構 |
