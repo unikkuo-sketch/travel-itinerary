@@ -370,7 +370,14 @@
         "alt": "しら河鰻魚飯三吃定食",
         "credit": "宇宙碎片拍攝",
         "objectFit": "contain"
-      }
+      },
+      "relatedPhotos": [
+        {
+          "src": "photos/food-hitsumabushi-close.webp",
+          "alt": "木桶鰻魚飯與寫著ひつまぶし的筷套",
+          "credit": "宇宙碎片拍攝"
+        }
+      ]
     },
     {
       "theme": "food",
@@ -412,7 +419,29 @@
         "alt": "近江町市場海鮮丼",
         "credit": "宇宙碎片拍攝",
         "objectFit": "contain"
-      }
+      },
+      "relatedPhotos": [
+        {
+          "src": "photos/food-omicho-entrance.webp",
+          "alt": "近江町市場入口圓形招牌",
+          "credit": "宇宙碎片拍攝"
+        },
+        {
+          "src": "photos/food-omicho-crab.webp",
+          "alt": "近江町市場蟹與干物攤",
+          "credit": "宇宙碎片拍攝"
+        },
+        {
+          "src": "photos/food-omicho-stall.webp",
+          "alt": "近江町市場蟹、蝦與貝類攤位",
+          "credit": "宇宙碎片拍攝"
+        },
+        {
+          "src": "photos/food-omicho-aisle.webp",
+          "alt": "近江町市場走道與兩側攤位",
+          "credit": "宇宙碎片拍攝"
+        }
+      ]
     },
     {
       "theme": "food",
@@ -433,7 +462,24 @@
         "alt": "東茶屋街格子店面與暖簾",
         "credit": "宇宙碎片拍攝",
         "objectFit": "contain"
-      }
+      },
+      "relatedPhotos": [
+        {
+          "src": "photos/food-higashi-goldleaf.webp",
+          "alt": "貼滿金箔的霜淇淋甜筒",
+          "credit": "宇宙碎片拍攝"
+        },
+        {
+          "src": "photos/food-higashi-matcha.webp",
+          "alt": "抹茶與黃色和菓子",
+          "credit": "宇宙碎片拍攝"
+        },
+        {
+          "src": "photos/food-higashi-gold-shop.webp",
+          "alt": "金箔屋さくだ店招與入口",
+          "credit": "宇宙碎片拍攝"
+        }
+      ]
     }
   ],
   "tickets": [
