@@ -370,8 +370,8 @@
 | `story-furano-hills-valley.webp` | 富良野盆地綠黃田塊與遠山丘陵全景 | 宇宙碎片拍攝 | 本人拍攝 | 本趟旅程自拍照（`stories[].photo`；2026-12-26 由同景原檔重出，主檔與 `-1200`） |
 | `story-furano-hills-bridge.webp` | 富良野橋上遠望谷地綠意與遠山 | 宇宙碎片拍攝 | 本人拍攝 | 本趟旅程自拍照（`stories[].relatedPhotos`） |
 | `food-letao-strawberry-hero.webp` | 小樽 LeTAO 草莓塔（圓塔置中） | 宇宙碎片拍攝 | 本人拍攝 | 本趟旅程自拍照（`foods[].photo`／day3 gallery；2026-12-26 由直式原檔裁 4:3，草莓塔置中，主檔與 `-1200`） |
-| `food-letao-double-fromage-hero.webp` | 小樽 LeTAO 雙層起司蛋糕（Double Fromage） | 宇宙碎片拍攝 | 本人拍攝 | 本趟旅程自拍照（`foods[].relatedPhotos`；構圖待重裁，本輪不作主圖） |
-| `food-letao-montblanc-plate.webp` | 小樽 LeTAO 本店盤面：蒙布朗、雙層起司蛋糕與水果果凍杯 | 宇宙碎片拍攝 | 本人拍攝 | 本趟旅程自拍照（`foods[].relatedPhotos`） |
+| `food-letao-cheesecake-tart.webp` | 小樽 LeTAO 起司蛋糕與草莓塔 | 宇宙碎片拍攝 | 本人拍攝 | 本趟旅程自拍照（`foods[].relatedPhotos`；來源 `PXL_20230829_063237009`，裁 4:3、1200×900） |
+| `food-letao-montblanc-full.webp` | 小樽 LeTAO 蒙布朗與果凍杯 | 宇宙碎片拍攝 | 本人拍攝 | 本趟旅程自拍照（`foods[].relatedPhotos`；來源 `PXL_20230829_063316036`，裁 4:3、1200×900） |
 | `food-kani-legs.webp` | 開陽亭蟹腳與蟹鉗盤 | 宇宙碎片拍攝 | 本人拍攝 | 本趟旅程自拍照（`foods[].photo`／day4 gallery；2026-12-26 由同景原檔重出，主檔與 `-1200`） |
 | `food-kani-kegani.webp` | 開陽亭毛蟹盤（蟹肉與蟹味噌） | 宇宙碎片拍攝 | 本人拍攝 | 本趟旅程自拍照（`foods[].relatedPhotos`） |
 | `food-kani-sashimi.webp` | 開陽亭刺身拼盤：蝦、雲丹與白身 | 宇宙碎片拍攝 | 本人拍攝 | 本趟旅程自拍照（`foods[].relatedPhotos`） |
